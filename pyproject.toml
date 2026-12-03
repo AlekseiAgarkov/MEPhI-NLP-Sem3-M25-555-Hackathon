@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=82.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "MEPhI-NLP-Sem3-M25-555-Hackathon"
+version = "0.1.0"
+description = ""
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+
+
+dependencies = [
+    "pandas>=3.0.1",
+    "numpy<=2.4",
+    "seaborn==0.13.2",
+    "statsmodels>=0.14.6",
+    "scikit-learn>=1.8.0",
+    "ruff>=0.15.2",
+    "notebook>=7.5.6",
+    "kaggle>=2.1.2",
+    "kagglehub==1.0.3",
+    "transformers==5.23.0",
+    "accelerate==1.16.0",
+    "nltk==3.10.4"
+]
