@@ -72,10 +72,10 @@ cd MEPhI-NLP-Sem3-M25-555-Hackathon
 
 Установите uv: [Installing uv](https://docs.astral.sh/uv/getting-started/installation/)
 
-Запустите:
+Создайте окружение и установите зависимости (версии зафиксированы в `uv.lock`):
 
 ```shell
-uv venv --python 3.11
+uv sync
 ```
 
 Активация Linux/Mac:
@@ -90,11 +90,13 @@ source .venv/bin/activate
 .venv\Scripts\activate
 ```
 
-Установите зависимости:
+Запуск ноутбуков:
 
 ```shell
-uv pip install -r pyproject.toml
+uv run jupyter notebook
 ```
+
+Код из `src` импортируется из любой папки: `from src.config import DATA_DIR, SEED, set_seed`.
 
 ## Цели
 
