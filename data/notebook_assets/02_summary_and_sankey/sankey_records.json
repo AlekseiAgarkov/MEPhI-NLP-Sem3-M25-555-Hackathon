@@ -1,0 +1,181 @@
+[
+  {
+    "conversation_id": "0025ac937cb341fab1f834569a049079",
+    "client_request_keywords": [
+      "blockchain wallet access",
+      "password reset",
+      "error message"
+    ],
+    "agent_processing_keywords": [
+      "identity verification",
+      "email request",
+      "password reset",
+      "escalation to engineering"
+    ],
+    "resolved_keywords": [
+      "password reset"
+    ],
+    "cancelled_keywords": [
+      "blockchain wallet access",
+      "error message"
+    ]
+  },
+  {
+    "conversation_id": "005503d751c14798a5eb2a5acaa0b2b5",
+    "client_request_keywords": [
+      "plan cancellation"
+    ],
+    "agent_processing_keywords": [
+      "identity verification",
+      "contact number provision"
+    ],
+    "resolved_keywords": [
+      "plan cancellation"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "007eb7786bd14cc29ae91ddd4d4de122",
+    "client_request_keywords": [
+      "pairing error"
+    ],
+    "agent_processing_keywords": [
+      "troubleshooting",
+      "restart devices",
+      "exclude device",
+      "add device",
+      "schedule technician visit",
+      "provide alternative support number"
+    ],
+    "resolved_keywords": [
+      "pairing error"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "00860c6617ff4d9e8f4c7f43e5971f03",
+    "client_request_keywords": [
+      "app settings not saving",
+      "unsupported file types"
+    ],
+    "agent_processing_keywords": [
+      "identity verification",
+      "network status check",
+      "escalation to engineering",
+      "transfer to support line"
+    ],
+    "resolved_keywords": [
+      "app settings not saving",
+      "unsupported file types"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "0088b54e063d421c8cbb3ecf24b3809d",
+    "client_request_keywords": [
+      "public Wi-Fi connectivity issue"
+    ],
+    "agent_processing_keywords": [
+      "device restart",
+      "network settings reset",
+      "device reboot",
+      "network test"
+    ],
+    "resolved_keywords": [
+      "public Wi-Fi connectivity issue"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "00c8ecd443b64c53b09cfec5b4832021",
+    "client_request_keywords": [
+      "smart tv connectivity",
+      "streaming device buffering"
+    ],
+    "agent_processing_keywords": [
+      "remote access",
+      "router firmware update"
+    ],
+    "resolved_keywords": [
+      "smart tv connectivity",
+      "streaming device buffering"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "00dead53cea74b37a54e45e8cf593b9d",
+    "client_request_keywords": [
+      "device setup",
+      "data transfer"
+    ],
+    "agent_processing_keywords": [
+      "identity verification",
+      "sim card installation",
+      "mobile transfer service activation",
+      "verbal instructions"
+    ],
+    "resolved_keywords": [
+      "data transfer"
+    ],
+    "cancelled_keywords": [
+      "device setup"
+    ]
+  },
+  {
+    "conversation_id": "00e8f0d852b44e1591f4e8df7a887c7d",
+    "client_request_keywords": [
+      "low-latency connection issues"
+    ],
+    "agent_processing_keywords": [
+      "troubleshooting steps",
+      "account verification",
+      "technician visit"
+    ],
+    "resolved_keywords": [
+      "low-latency connection issues"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "0109636285d24d61b222db3484a73169",
+    "client_request_keywords": [
+      "phone case",
+      "new phone plan",
+      "device purchase",
+      "service cancellation"
+    ],
+    "agent_processing_keywords": [
+      "device model identification",
+      "case options presentation",
+      "identity verification",
+      "order processing",
+      "home delivery arrangement",
+      "repair appointment scheduling",
+      "data transfer offer",
+      "service cancellation processing",
+      "equipment return instructions"
+    ],
+    "resolved_keywords": [
+      "phone case",
+      "service cancellation"
+    ],
+    "cancelled_keywords": [
+      "new phone plan",
+      "device purchase"
+    ]
+  },
+  {
+    "conversation_id": "0114ee05c8b14f2eb727a7c4cece956b",
+    "client_request_keywords": [
+      "billing cycle change"
+    ],
+    "agent_processing_keywords": [
+      "identity verification",
+      "billing cycle change"
+    ],
+    "resolved_keywords": [
+      "billing cycle change"
+    ],
+    "cancelled_keywords": []
+  }
+]
