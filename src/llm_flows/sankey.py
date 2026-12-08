@@ -1,5 +1,6 @@
 import json
 import re
+from typing import Callable
 
 import pandas as pd
 import plotly.graph_objects as go
@@ -50,8 +51,48 @@ Conversation summary:
 JSON:"""
 
 
-def summarize_to_sankey(model, tokenizer, conversation_id: str, summary: str) -> dict:
-    prompt = build_sankey_prompt(summary)
+def build_sankey_prompt_from_agent_replies(summary: str) -> str:
+    return f"""You are a telecom support analyst. Read the summary below. Extract the flow of keywords from client request to final state.
+
+Output JSON only. No text outside JSON.
+
+JSON schema:
+{{
+  "conversation_id": "<string>",
+  "agent_processing_keywords": ["<string>", ...],
+  "resolved_keywords": ["<string>", ...],
+  "cancelled_keywords": ["<string>", ...]
+}}
+
+Rules:
+- Use ASD-STE100 Simplified Technical English. Use short sentences. Use approved technical nouns.
+- agent_processing_keywords: List each action the agent took or offered. Use one keyword per action. Examples: "identity verification", "network status check", "software update", "network mode switch", "network settings reset", "network booster", "data boost", "bill discount", "escalation to engineering", "transfer to support line".
+- resolved_keywords: List the request keywords that the agent resolved or addressed in this conversation.
+- cancelled_keywords: List the request keywords that the agent did not resolve in this conversation.
+- Every item in agent_processing_keywords must appear in exactly one of resolved_keywords or cancelled_keywords.
+- Use lowercase. Use the same wording in all lists.
+- If the conversation ended without a clear resolution, put the unresolved keywords in cancelled_keywords.
+
+Example input:
+Agent response: Agent verified identity. Agent checked network status. Agent found a network outage. Agent escalated to engineering. Agent offered a data boost.
+Resolution: Client accepted the data boost. Network issue remained open.
+
+Example output:
+{{
+  "conversation_id": "98a6dbc997614ceb8e0734dda38b2524",
+  "agent_processing_keywords": ["identity verification", "network status check", "escalation to engineering", "data boost"],
+  "resolved_keywords": ["slow data"],
+  "cancelled_keywords": ["dropped calls"]
+}}
+
+Conversation summary:
+{summary}
+
+JSON:"""
+
+
+def summarize_to_sankey(model, tokenizer, conversation_id: str, summary: str, prompt_constructor: Callable) -> dict:
+    prompt = prompt_constructor(summary)
 
     messages = [
         {"role": "system", "content": "You are TelecomGPT-R1. Output JSON only. Follow ASD-STE100 rules."},
@@ -89,6 +130,9 @@ def summarize_to_sankey(model, tokenizer, conversation_id: str, summary: str) ->
         }
     data["conversation_id"] = conversation_id
     return data
+
+
+
 
 
 def build_sankey_flows(sankey_records: list[dict]) -> pd.DataFrame:
