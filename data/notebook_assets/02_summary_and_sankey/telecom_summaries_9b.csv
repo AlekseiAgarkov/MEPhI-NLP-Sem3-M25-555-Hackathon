@@ -1,0 +1,143 @@
+conversation_id,summary
+0025ac937cb341fab1f834569a049079,"**Technical Summary (ASD-STE100)**
+
+**1. Client Initial Request**
+The client contacted Union Mobile regarding blockchain service issues. The client reported inability to access the blockchain wallet. The client received error messages stating the password was incorrect. The client attempted multiple password resets without success. The client requested assistance to resolve the access issue.
+
+**2. Agent Response**
+The agent verified the client's account number (1234567890). The agent identified the issue as a potential account authentication failure. The agent requested the client's email address to facilitate a password reset. The agent sent a new password via email to the provided address ([preston@email.com](mailto:preston@email.com)). The agent instructed the client to check the spam folder. The agent escalated the issue to the technical team for further resolution.
+
+**3. Resolution**
+The agent provided a new password via email. The client confirmed receipt of the email. The agent escalated the authentication issue to the technical team.
+
+**4. Customer Intent Description**
+The client intended to access their blockchain wallet but was blocked by authentication errors. The client required a password reset to regain access to their funds.
+
+**5. Keywords for Services and Problems**
+*   Blockchain services
+*   Blockchain wallet
+*   Account authentication
+*   Password reset
+*   Error message
+*   Account access
+"
+005503d751c14798a5eb2a5acaa0b2b5,"**Technical Summary**
+
+The customer, Delores Smith, requested cancellation of her streaming plan. The agent requested identity verification using the account PIN or credit card details. The customer could not provide these credentials. The agent informed the customer that account modifications require verified identity. The agent provided the customer service department number for further assistance. The customer expressed frustration regarding the verification requirement. The agent reiterated security protocols and provided the contact number again. The customer accepted the instructions and ended the call.
+
+**Customer Intent:** Cancel streaming plan.
+
+**Keywords:** Streaming plan, Account verification, Identity verification, Plan cancellation, Customer service department.
+"
+007eb7786bd14cc29ae91ddd4d4de122,"**Technical Summary**
+
+The customer contacted Union Mobile regarding a Smart thermostat that fails to pair with a Samsung SmartThings hub. The agent guided the client through troubleshooting steps, including restarting devices and excluding/re-adding the thermostat from the network. These actions did not resolve the pairing error. The agent scheduled a technician visit for next Wednesday to inspect the hardware. The call disconnected, so the agent called back to confirm the appointment. The agent informed the client that further remote troubleshooting is unavailable and provided a separate support number for Smart thermostat issues. The client accepted the alternative support number and closed the call.
+
+**Customer Intent**
+The customer seeks resolution for a Smart thermostat pairing failure with a SmartThings hub.
+
+**Keywords**
+Smart thermostat, Samsung SmartThings hub, pairing error, technician visit, disconnection, alternative support number.
+"
+00860c6617ff4d9e8f4c7f43e5971f03,"**Technical Summary (ASD-STE100)**
+
+**1. Client Initial Request**
+The client reported an inability to customize the mobile application. The client stated that settings could not be changed as desired. Specifically, the client could not upload a custom logo, and the system rejected both JPEG and PNG file formats. Additionally, the color scheme changes did not persist.
+
+**2. Agent Response**
+The agent acknowledged the client's frustration and identified potential compatibility issues. The agent requested the file type used for the logo upload. The agent informed the client that reports of unsupported logo file types exist. The agent suggested using a GG file format as an alternative. The agent reported the issue to the development team for investigation. The agent followed up with the client to confirm the resolution.
+
+**3. Resolution**
+The development team implemented a fix for the logo upload and color scheme persistence issues. The client confirmed that the application customization functions correctly after the fix. The client expressed satisfaction with the resolution and the agent's service.
+
+**4. Customer Intent Description**
+The client intended to personalize the mobile application by adding a custom logo and changing the color scheme. The client sought assistance to resolve technical errors preventing these customizations.
+
+**5. Keywords for Services and Problems**
+*   **Services:** Mobile application customization, logo upload, color scheme, file format support, customer service.
+*   **Problems:** App settings not saving, unsupported file types (JPEG, PNG), customization errors, compatibility issues.
+"
+0088b54e063d421c8cbb3ecf24b3809d,"**Technical Summary**
+
+Client Warren calls Union Mobile regarding inability to connect to public Wi-Fi hotspots. Agent Peggy confirms client has restarted device and tested multiple hotspots without success. Agent instructs client to forget the specific network and reconnect. Client attempts this step but reports failure. Agent suggests rebooting device after recent iOS update. Client performs reboot but issue persists. Agent reconnects client and asks client to test alternative public Wi-Fi networks. Client successfully connects to a different network. Agent confirms issue was isolated to the original network. Client resolves problem and ends call.
+
+**Customer Intent**
+Client seeks resolution for Wi-Fi connectivity failure on iPhone 12.
+
+**Keywords**
+Union Mobile, iPhone 12, public Wi-Fi, hotspot, forget network, reboot, connectivity issue.
+"
+00c8ecd443b64c53b09cfec5b4832021,"**Technical Summary**
+
+**Client Initial Request**
+Client Fabian reported connectivity issues with home entertainment devices. He could not connect his smart TV to the Wi-Fi network. His streaming device also experienced persistent buffering.
+
+**Agent Response**
+Agent Cornelia verified that basic troubleshooting, including router/modem restarts and device configuration checks, failed. She requested remote access to the client's system. After the client installed the remote support tool and followed the link, Cornelia identified the root cause. She guided the client through updating the router firmware via the web interface.
+
+**Resolution**
+The router firmware update completed successfully. The client reconnected the smart TV and streaming device. Both devices connected without buffering. The client confirmed the issue was resolved during the initial call and again during a follow-up call.
+
+**Customer Intent Description**
+Client intended to resolve Wi-Fi connectivity problems for his smart TV and streaming device. He sought assistance to restore proper functionality to his home entertainment setup.
+
+**Keywords**
+Smart TV, Streaming device, Wi-Fi, Buffering, Router, Firmware, Remote access, Connectivity
+"
+00dead53cea74b37a54e45e8cf593b9d,"**Technical Summary (ASD-STE100)**
+
+**1. Client Initial Request**
+The client requested assistance with setting up a new mobile device and transferring data from the old device.
+
+**2. Agent Response**
+The agent verified the client's identity using the provided account number. The agent explained that physical device setup requires manual steps. The agent guided the client through SIM card installation instructions. The agent enabled the ""Mobile Transfer"" service to facilitate data migration.
+
+**3. Resolution**
+The agent provided verbal instructions for SIM installation and data transfer. The agent confirmed that the ""Mobile Transfer"" service was activated. The client received a text message containing detailed instructions for completing the data transfer.
+
+**4. Customer Intent Description**
+The client intended to activate a new mobile device and migrate personal data (contacts, photos) from the previous device. The client expressed frustration regarding the inability to have the agent perform physical device setup remotely.
+
+**5. Keywords**
+*   **Services:** Mobile Transfer, SIM card installation, Data transfer, Device setup, Account verification.
+*   **Problems:** SIM card installation, Data migration, Remote assistance limitations.
+"
+00e8f0d852b44e1591f4e8df7a887c7d,"**Technical Summary**
+
+Client Lenny reported persistent low-latency connection issues in downtown Los Angeles. Agent Isabel confirmed troubleshooting steps failed, including device restarts, software updates, and frequency band changes. Agent identified potential network congestion and requested account verification. Client declined having a PIN. Agent verified identity via security questions and billing/phone number details. Agent scheduled a technician visit to resolve network connectivity problems. Technician arrives within two hours.
+"
+0109636285d24d61b222db3484a73169,"**Technical Summary (ASD-STE100)**
+
+**1. Client Initial Request**
+The client requested a new phone case for a Samsung Galaxy S21. The client also requested a new phone plan and device, and later requested a service cancellation.
+
+**2. Agent Response**
+The agent identified the client's device model and presented three case options: basic plastic, premium leather, and rugged. The agent selected the basic plastic case based on the client's preference for the lowest price. The agent verified the client's identity using the last four digits of their social security number. The agent processed the order and arranged for home delivery. The agent scheduled a repair appointment for a device under warranty. The agent offered data transfer services for a new phone purchase. The agent processed a service cancellation after verifying account details.
+
+**3. Resolution**
+The agent fulfilled the request for a phone case and shipped it to the client's home address. The agent scheduled a repair appointment for the device under warranty. The agent provided information on data transfer services for a new device purchase. The agent successfully processed the service cancellation and provided instructions for equipment return.
+
+**4. Customer Intent Description**
+The client intended to purchase a protective accessory for an existing device. The client intended to upgrade to a new smartphone and select a specific service plan. The client intended to terminate their current service contract.
+
+**5. Keywords for Services and Problems**
+*   **Services:** Phone case, home delivery, identity verification, social security number, repair appointment, warranty, data transfer, service cancellation, equipment return.
+*   **Problems:** None identified.
+"
+0114ee05c8b14f2eb727a7c4cece956b,"**Technical Summary**
+
+**Client Initial Request**
+Client Ula requested a change from monthly to quarterly billing for her mobile plan.
+
+**Agent Response**
+Agent Carol verified Ula's account PIN. Agent confirmed quarterly billing was available. Agent processed the billing cycle change effective for the next cycle.
+
+**Resolution**
+Billing cycle successfully changed to quarterly.
+
+**Customer Intent Description**
+Client intended to modify payment frequency to reduce monthly financial burden.
+
+**Keywords**
+Billing cycle, mobile plan, quarterly payments, account PIN, Union Mobile.
+"

@@ -1,0 +1,37 @@
+source,target,keyword,value
+Client initial request,app settings not saving,app settings not saving,1
+Client initial request,billing cycle change,billing cycle change,1
+Client initial request,blockchain wallet access,blockchain wallet access,1
+Client initial request,data transfer,data transfer,1
+Client initial request,device purchase,device purchase,1
+Client initial request,device setup,device setup,1
+Client initial request,error message,error message,1
+Client initial request,low-latency connection issues,low-latency connection issues,1
+Client initial request,new phone plan,new phone plan,1
+Client initial request,pairing error,pairing error,1
+Client initial request,password reset,password reset,1
+Client initial request,phone case,phone case,1
+Client initial request,plan cancellation,plan cancellation,1
+Client initial request,public Wi-Fi connectivity issue,public Wi-Fi connectivity issue,1
+Client initial request,service cancellation,service cancellation,1
+Client initial request,smart tv connectivity,smart tv connectivity,1
+Client initial request,streaming device buffering,streaming device buffering,1
+Client initial request,unsupported file types,unsupported file types,1
+app settings not saving,Resolved,app settings not saving,1
+billing cycle change,Resolved,billing cycle change,1
+blockchain wallet access,Cancelled,blockchain wallet access,1
+data transfer,Resolved,data transfer,1
+device purchase,Cancelled,device purchase,1
+device setup,Cancelled,device setup,1
+error message,Cancelled,error message,1
+low-latency connection issues,Resolved,low-latency connection issues,1
+new phone plan,Cancelled,new phone plan,1
+pairing error,Resolved,pairing error,1
+password reset,Resolved,password reset,1
+phone case,Resolved,phone case,1
+plan cancellation,Resolved,plan cancellation,1
+public Wi-Fi connectivity issue,Resolved,public Wi-Fi connectivity issue,1
+service cancellation,Resolved,service cancellation,1
+smart tv connectivity,Resolved,smart tv connectivity,1
+streaming device buffering,Resolved,streaming device buffering,1
+unsupported file types,Resolved,unsupported file types,1
