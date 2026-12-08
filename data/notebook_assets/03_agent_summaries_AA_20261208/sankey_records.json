@@ -1,0 +1,6030 @@
+[
+  {
+    "conversation_id": "00547c0f210b4519827b65bf626c47b1",
+    "agent_processing_keywords": [
+      "identity verification",
+      "plan feature explanation",
+      "plan change processing"
+    ],
+    "resolved_keywords": [
+      "plan change"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "0064d6329bd643e0b6408ef4df9618bd",
+    "agent_processing_keywords": [
+      "identity verification",
+      "transfer to technical support"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "identity verification"
+    ]
+  },
+  {
+    "conversation_id": "009dce5c31474c40b73330d22fff81b5",
+    "agent_processing_keywords": [
+      "identity verification",
+      "device tracking",
+      "Find My Device"
+    ],
+    "resolved_keywords": [
+      "Union Mobile",
+      "mobile app",
+      "Find My Device",
+      "device tracking",
+      "lost phone"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "00b40f50ffab4b118b42bf4d99fc5dfb",
+    "agent_processing_keywords": [
+      "transfer to support line"
+    ],
+    "resolved_keywords": [
+      "international roaming"
+    ],
+    "cancelled_keywords": [
+      "account access"
+    ]
+  },
+  {
+    "conversation_id": "00ba1bf39b774856a554603f764e4c2e",
+    "agent_processing_keywords": [
+      "identity verification",
+      "network status check",
+      "software update",
+      "network mode switch",
+      "network settings reset",
+      "network booster",
+      "data boost",
+      "bill discount",
+      "escalation to engineering",
+      "transfer to support line"
+    ],
+    "resolved_keywords": [
+      "secure messaging"
+    ],
+    "cancelled_keywords": [
+      "compatibility issue"
+    ]
+  },
+  {
+    "conversation_id": "00cd8b2b7cf3475592e26bbcfebb922f",
+    "agent_processing_keywords": [
+      "identity verification",
+      "network status check",
+      "escalation to engineering",
+      "complimentary month",
+      "service discount"
+    ],
+    "resolved_keywords": [
+      "business-grade messaging",
+      "outage",
+      "service disruption",
+      "complimentary month",
+      "service discount"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "00d583916131477d86ae893dd94a4090",
+    "agent_processing_keywords": [
+      "identity verification",
+      "network status check",
+      "software update",
+      "network mode switch",
+      "network settings reset",
+      "network booster",
+      "data boost",
+      "bill discount",
+      "escalation to engineering",
+      "transfer to support line"
+    ],
+    "resolved_keywords": [
+      "identity verification",
+      "unauthorized access",
+      "account PIN",
+      "security measures",
+      "verification code",
+      "SMS"
+    ],
+    "cancelled_keywords": [
+      "Union Mobile",
+      "suspicious activity"
+    ]
+  },
+  {
+    "conversation_id": "00d65c965f8546ef8f23b3929d1e4ae4",
+    "agent_processing_keywords": [
+      "identity verification",
+      "charge reversal",
+      "account freeze",
+      "SIM card offer"
+    ],
+    "resolved_keywords": [
+      "fraudulent charge",
+      "unauthorized activity"
+    ],
+    "cancelled_keywords": [
+      "new SIM card"
+    ]
+  },
+  {
+    "conversation_id": "00ddde3719a94e53b3ea19bd7cc2450b",
+    "agent_processing_keywords": [
+      "account details request",
+      "device specifications request",
+      "compatibility check",
+      "cleaning instruction",
+      "replacement offer",
+      "expedited shipping arrangement",
+      "discount application"
+    ],
+    "resolved_keywords": [
+      "phone mounts",
+      "holders"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "00e94a149658411ca6e1ae17f7654a99",
+    "agent_processing_keywords": [
+      "device model request",
+      "symptoms request",
+      "hard reset instruction",
+      "SIM tray ejection guidance",
+      "battery disconnection instruction",
+      "battery reconnection instruction",
+      "safe mode boot instruction",
+      "hardware fault identification",
+      "repair appointment scheduling",
+      "customer feedback request"
+    ],
+    "resolved_keywords": [
+      "device failure"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "00eef3cfeacc4abdb3823f5f95aaac44",
+    "agent_processing_keywords": [
+      "identity verification",
+      "network status check",
+      "network mode switch",
+      "data limit increase",
+      "international roaming package"
+    ],
+    "resolved_keywords": [
+      "slow speeds",
+      "connectivity issues"
+    ],
+    "cancelled_keywords": [
+      "international roaming package"
+    ]
+  },
+  {
+    "conversation_id": "00f72b9c359f49dab29c1323c48888d3",
+    "agent_processing_keywords": [
+      "identity verification",
+      "network status check",
+      "data boost"
+    ],
+    "resolved_keywords": [
+      "slow speeds",
+      "data boost"
+    ],
+    "cancelled_keywords": [
+      "network outage"
+    ]
+  },
+  {
+    "conversation_id": "01513da06fbb49c2a9e85b25cd4228ed",
+    "agent_processing_keywords": [
+      "software configuration check",
+      "troubleshooting guidance",
+      "iot platform verification",
+      "protocol settings verification",
+      "factory reset"
+    ],
+    "resolved_keywords": [
+      "iot platform",
+      "factory reset",
+      "device connection",
+      "software issue",
+      "protocol settings"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "01c9b1b8e548466ab04da16f02853c9e",
+    "agent_processing_keywords": [
+      "identity verification",
+      "insurance line transfer"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "policy number",
+      "device tracking",
+      "claim filing"
+    ]
+  },
+  {
+    "conversation_id": "01d8a75d66ac4ed9980807551a79dcb0",
+    "agent_processing_keywords": [
+      "identity verification",
+      "service cancellation",
+      "final bill",
+      "equipment return",
+      "store",
+      "mailing address",
+      "account number"
+    ],
+    "resolved_keywords": [
+      "service cancellation",
+      "final bill",
+      "equipment return",
+      "store",
+      "mailing address",
+      "account number"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "01dd91fe3b364fcaa7513fb563ac565a",
+    "agent_processing_keywords": [
+      "identity verification",
+      "payee removal",
+      "offer further assistance"
+    ],
+    "resolved_keywords": [
+      "payee removal"
+    ],
+    "cancelled_keywords": [
+      "offer further assistance"
+    ]
+  },
+  {
+    "conversation_id": "01f4ec576547495e9702d31354406398",
+    "agent_processing_keywords": [
+      "identity verification",
+      "device restart",
+      "technical difficulties",
+      "call back"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "policy number",
+      "device restart",
+      "technical difficulties",
+      "system error",
+      "call back"
+    ]
+  },
+  {
+    "conversation_id": "020c473f83fa44f180944fc9ef3573b0",
+    "agent_processing_keywords": [
+      "account details verification",
+      "plan setup error confirmation",
+      "complimentary data package offer",
+      "plan update"
+    ],
+    "resolved_keywords": [
+      "additional charges",
+      "plan setup error",
+      "complimentary data package"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "025a4ab4819c48c68031a3980f780b31",
+    "agent_processing_keywords": [
+      "software update",
+      "network settings reset",
+      "replacement device"
+    ],
+    "resolved_keywords": [
+      "software update",
+      "network settings reset"
+    ],
+    "cancelled_keywords": [
+      "replacement device"
+    ]
+  },
+  {
+    "conversation_id": "02786a8dcb654d8982aaae3ab217b359",
+    "agent_processing_keywords": [
+      "identity verification",
+      "educational plan offer",
+      "account update"
+    ],
+    "resolved_keywords": [
+      "identity verification",
+      "educational plan offer",
+      "account update"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "02aef3362ac54009b62602a142c4c563",
+    "agent_processing_keywords": [
+      "identity verification",
+      "transfer to support line"
+    ],
+    "resolved_keywords": [
+      "iot devices"
+    ],
+    "cancelled_keywords": [
+      "technical difficulties"
+    ]
+  },
+  {
+    "conversation_id": "03039370e5fc4b389dd6a5f74291ffa0",
+    "agent_processing_keywords": [
+      "international data plan",
+      "plan options presentation",
+      "hotspot usage confirmation",
+      "data deduction policy confirmation",
+      "identity verification",
+      "plan addition",
+      "service registration confirmation"
+    ],
+    "resolved_keywords": [
+      "international data plan"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "030e951839004451bf02297d4afcc4b6",
+    "agent_processing_keywords": [
+      "identity verification",
+      "network status check",
+      "mobile hotspot",
+      "escalation to engineering"
+    ],
+    "resolved_keywords": [
+      "mobile hotspot"
+    ],
+    "cancelled_keywords": [
+      "iot",
+      "connectivity issues",
+      "network difficulties",
+      "escalation to engineering"
+    ]
+  },
+  {
+    "conversation_id": "0312547ab0ab41a2b6969fc84c106132",
+    "agent_processing_keywords": [
+      "identity verification",
+      "power off instruction",
+      "button hold instruction",
+      "network selection instruction",
+      "password entry instruction",
+      "connection confirmation",
+      "further assistance offer"
+    ],
+    "resolved_keywords": [
+      "iot",
+      "thermostat",
+      "wifi",
+      "connectivity",
+      "setup"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "031ba322260f46d7b25e096be03432fa",
+    "agent_processing_keywords": [
+      "identity verification",
+      "software update",
+      "software patch",
+      "remote access",
+      "arming",
+      "disarming"
+    ],
+    "resolved_keywords": [
+      "false alarms"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "031c570ced0944e18a8c9df8dad6f11a",
+    "agent_processing_keywords": [
+      "account verification",
+      "network status check",
+      "transfer to support line"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "mobile hotspot",
+      "data security",
+      "high data usage"
+    ]
+  },
+  {
+    "conversation_id": "03257cbdfb33481cbfc82f7fb6d7b93a",
+    "agent_processing_keywords": [
+      "identity verification",
+      "price match offer",
+      "goodwill credit",
+      "cancellation instructions"
+    ],
+    "resolved_keywords": [
+      "price match offer"
+    ],
+    "cancelled_keywords": [
+      "cancellation request"
+    ]
+  },
+  {
+    "conversation_id": "0399e0a1f215483cbbfc1c7e62c048e0",
+    "agent_processing_keywords": [
+      "account verification",
+      "device upgrade",
+      "iPhone",
+      "Samsung Galaxy",
+      "accessory bundle"
+    ],
+    "resolved_keywords": [
+      "accessory bundle"
+    ],
+    "cancelled_keywords": [
+      "mobile device procurement",
+      "account verification",
+      "device upgrade",
+      "iPhone",
+      "Samsung Galaxy"
+    ]
+  },
+  {
+    "conversation_id": "03a30639168844019ec144e39042f81d",
+    "agent_processing_keywords": [
+      "order number request",
+      "proof of purchase request",
+      "manufacturing defect verification",
+      "replacement case shipment",
+      "discount application",
+      "account credit",
+      "resolution confirmation"
+    ],
+    "resolved_keywords": [
+      "battery failure",
+      "Union Mobile phone case",
+      "replacement",
+      "discount",
+      "account credit"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "03aaa803a87e4f7884890cbd8b7f91e1",
+    "agent_processing_keywords": [
+      "identity verification",
+      "third-party repair",
+      "upgrade program",
+      "repair timeframe confirmation"
+    ],
+    "resolved_keywords": [
+      "upgrade program"
+    ],
+    "cancelled_keywords": [
+      "third-party repair"
+    ]
+  },
+  {
+    "conversation_id": "03c6456d1f8a4cf1a2d4fc2f33952c13",
+    "agent_processing_keywords": [
+      "manual apn configuration",
+      "mobile networks selection",
+      "network operators selection",
+      "apn and mmsc values provision",
+      "device restart instruction"
+    ],
+    "resolved_keywords": [
+      "iot devices",
+      "union mobile",
+      "apn",
+      "mmsc",
+      "mobile networks",
+      "network operators",
+      "wireless & networks",
+      "remote access"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "03d958baf5b34de887c2da4369666b3b",
+    "agent_processing_keywords": [
+      "device model request",
+      "software version request",
+      "software update recommendation",
+      "data restart instruction"
+    ],
+    "resolved_keywords": [
+      "data connection",
+      "connectivity issue"
+    ],
+    "cancelled_keywords": [
+      "iOS 14.4",
+      "Union Mobile"
+    ]
+  },
+  {
+    "conversation_id": "03f1dda9ca8d47609d17cd6aa17a5589",
+    "agent_processing_keywords": [
+      "account number request",
+      "previous case identification",
+      "signal strength check advice",
+      "SIM card insertion verification",
+      "troubleshooting guide provision"
+    ],
+    "resolved_keywords": [
+      "troubleshooting guide"
+    ],
+    "cancelled_keywords": [
+      "iot connectivity",
+      "signal strength",
+      "sim card"
+    ]
+  },
+  {
+    "conversation_id": "04313d44395d4160bd91de5954ed643c",
+    "agent_processing_keywords": [
+      "identity verification",
+      "network status check",
+      "plan upgrade offer",
+      "service restoration"
+    ],
+    "resolved_keywords": [
+      "slow speeds"
+    ],
+    "cancelled_keywords": [
+      "tower outage"
+    ]
+  },
+  {
+    "conversation_id": "0445da84b1af40eaa452974128022970",
+    "agent_processing_keywords": [
+      "device type request",
+      "destination request",
+      "location request",
+      "gps app installation verification",
+      "restart suggestion",
+      "mapping data identification",
+      "app update",
+      "premium gps subscription offer"
+    ],
+    "resolved_keywords": [
+      "gps navigation",
+      "connectivity issues",
+      "mapping data",
+      "app update",
+      "premium gps service"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "045fa51b7a37488eb2d8a4132dd28655",
+    "agent_processing_keywords": [
+      "identity verification",
+      "charge reversal",
+      "credit"
+    ],
+    "resolved_keywords": [
+      "billing dispute",
+      "incorrect charges"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "04c39c1efc2340869d17b885bba3cb39",
+    "agent_processing_keywords": [
+      "identity verification",
+      "billing information check",
+      "escalation to technical billing",
+      "online payment portal instruction"
+    ],
+    "resolved_keywords": [
+      "pay bill"
+    ],
+    "cancelled_keywords": [
+      "text-to-pay",
+      "billing information error",
+      "payment error"
+    ]
+  },
+  {
+    "conversation_id": "054de8ab2793400cbc1d5f7e728dd5af",
+    "agent_processing_keywords": [
+      "identity verification",
+      "software version check",
+      "resolution adjustment",
+      "frame rate adjustment"
+    ],
+    "resolved_keywords": [
+      "ar device display settings",
+      "resolution",
+      "frame rate"
+    ],
+    "cancelled_keywords": [
+      "lag"
+    ]
+  },
+  {
+    "conversation_id": "0577759f6592430c9c9dfbdfac32044b",
+    "agent_processing_keywords": [
+      "account access",
+      "backup plan confirmation",
+      "backup frequency change",
+      "technical support transfer"
+    ],
+    "resolved_keywords": [
+      "backup settings",
+      "backup frequency"
+    ],
+    "cancelled_keywords": [
+      "file exclusions"
+    ]
+  },
+  {
+    "conversation_id": "05f4ce91a48740d99869b47f5a8609f6",
+    "agent_processing_keywords": [
+      "account number request",
+      "network status check",
+      "equipment check suggestion",
+      "fee disclosure",
+      "technician visit scheduling"
+    ],
+    "resolved_keywords": [
+      "service call",
+      "technician visit"
+    ],
+    "cancelled_keywords": [
+      "equipment malfunction",
+      "network issue"
+    ]
+  },
+  {
+    "conversation_id": "0638c4a5d1fa46a4b38f2a18d5ab4a6f",
+    "agent_processing_keywords": [
+      "charging port check",
+      "accessory fault assessment",
+      "transfer to accessory support"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "repair",
+      "replacement"
+    ]
+  },
+  {
+    "conversation_id": "063aab3686d441048fbfb81c1e380a72",
+    "agent_processing_keywords": [
+      "account number request",
+      "authentication requirement",
+      "rate breakdown review",
+      "international calling plans",
+      "plan options presentation",
+      "transfer to billing department"
+    ],
+    "resolved_keywords": [
+      "Plan B"
+    ],
+    "cancelled_keywords": [
+      "Union Mobile",
+      "account number",
+      "billing department",
+      "international calling plans"
+    ]
+  },
+  {
+    "conversation_id": "063db110c9264139b5bd5c66d873b41c",
+    "agent_processing_keywords": [
+      "identity verification",
+      "complimentary visit offer",
+      "appointment scheduling"
+    ],
+    "resolved_keywords": [
+      "complimentary visit"
+    ],
+    "cancelled_keywords": [
+      "vr headset",
+      "fit",
+      "comfort",
+      "technician",
+      "appointment"
+    ]
+  },
+  {
+    "conversation_id": "06523007ec7f47f791fd06e5722213c9",
+    "agent_processing_keywords": [
+      "data usage explanation",
+      "pro gamer plan offer",
+      "courtesy credit application"
+    ],
+    "resolved_keywords": [
+      "pro gamer plan",
+      "courtesy credit"
+    ],
+    "cancelled_keywords": [
+      "data usage explanation"
+    ]
+  },
+  {
+    "conversation_id": "066c496fc53e49a182794cc0bb60c4ad",
+    "agent_processing_keywords": [
+      "power cycle",
+      "escalation to technical support",
+      "transfer to specialist team"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "new phone activation"
+    ]
+  },
+  {
+    "conversation_id": "0678ea6f489b427da3b8abe981f1c0fb",
+    "agent_processing_keywords": [
+      "identity verification",
+      "system error identification",
+      "account credit",
+      "data waiver",
+      "technical escalation",
+      "follow-up email confirmation"
+    ],
+    "resolved_keywords": [
+      "data throttling"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "06a91aa8b3074376a9cc2bc38ebd74ac",
+    "agent_processing_keywords": [
+      "replacement suction cup",
+      "car service appointment",
+      "technician visit",
+      "installation instructions"
+    ],
+    "resolved_keywords": [
+      "car mount",
+      "suction cup",
+      "adhesion"
+    ],
+    "cancelled_keywords": [
+      "dashboard",
+      "car service"
+    ]
+  },
+  {
+    "conversation_id": "06be8af61318437a9ec1ba51b38f7052",
+    "agent_processing_keywords": [
+      "identity verification",
+      "billing address request",
+      "credit card digits request",
+      "application restart instruction",
+      "server status check",
+      "web-based backup solution offer",
+      "premium cloud storage offer",
+      "subscription setup"
+    ],
+    "resolved_keywords": [
+      "cloud backup for iot devices failure",
+      "server technical difficulties",
+      "web-based backup solution",
+      "premium cloud storage",
+      "subscription setup"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "06c71b9011d24e938314e89e75535015",
+    "agent_processing_keywords": [
+      "identity verification",
+      "data tracking guidance",
+      "plan change",
+      "plan switch"
+    ],
+    "resolved_keywords": [
+      "data usage",
+      "plan change"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "06d130e3f14448b3b75e0150fe795733",
+    "agent_processing_keywords": [
+      "troubleshooting",
+      "restart device",
+      "software update",
+      "hardware issue",
+      "transfer to technical support"
+    ],
+    "resolved_keywords": [
+      "troubleshooting"
+    ],
+    "cancelled_keywords": [
+      "software update",
+      "hardware issue"
+    ]
+  },
+  {
+    "conversation_id": "070d731b63df4367bb3108a47553b6ae",
+    "agent_processing_keywords": [
+      "identity verification",
+      "plan change explanation",
+      "dedicated line call offer",
+      "verification assistance offer"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "plan change",
+      "7GB plan",
+      "10GB plan",
+      "account PIN",
+      "dedicated line"
+    ]
+  },
+  {
+    "conversation_id": "0714c919da6f4b57bc9310df580950df",
+    "agent_processing_keywords": [
+      "international data roaming",
+      "data plan",
+      "account verification",
+      "billing information"
+    ],
+    "resolved_keywords": [
+      "international data roaming"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "0734d000d5694f468261c20632e4fab6",
+    "agent_processing_keywords": [
+      "account pin verification",
+      "plan change",
+      "750 minutes",
+      "unlimited data",
+      "10 percent discount"
+    ],
+    "resolved_keywords": [
+      "plan change",
+      "750 minutes",
+      "unlimited data",
+      "10 percent discount"
+    ],
+    "cancelled_keywords": [
+      "account pin"
+    ]
+  },
+  {
+    "conversation_id": "075f9492c4f4457bb15ed77881b9d804",
+    "agent_processing_keywords": [
+      "settings menu navigation",
+      "health section navigation",
+      "view history navigation"
+    ],
+    "resolved_keywords": [
+      "sleep tracking",
+      "heart rate",
+      "settings menu",
+      "sleep goal",
+      "health section",
+      "view history"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "07bb62de8e81473fb2a811ba16801766",
+    "agent_processing_keywords": [
+      "identity verification",
+      "equalizer adjustments",
+      "software update",
+      "replacement order"
+    ],
+    "resolved_keywords": [
+      "sound quality"
+    ],
+    "cancelled_keywords": [
+      "hardware failure"
+    ]
+  },
+  {
+    "conversation_id": "07c8492be5cf456e92fb8faa50d54aaa",
+    "agent_processing_keywords": [
+      "location services disable",
+      "location privacy adjust",
+      "location-based alerts disable"
+    ],
+    "resolved_keywords": [
+      "location-based alerts"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "07d97c5e8380462aa1a7b7def847af10",
+    "agent_processing_keywords": [
+      "security guidance",
+      "device hardening advice",
+      "vpn recommendation"
+    ],
+    "resolved_keywords": [
+      "security",
+      "suspicious activity",
+      "privacy"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "07f826e310744d9b97abd2a8f75b9bfa",
+    "agent_processing_keywords": [
+      "app update"
+    ],
+    "resolved_keywords": [
+      "augmented reality",
+      "display issues"
+    ],
+    "cancelled_keywords": [
+      "data connection"
+    ]
+  },
+  {
+    "conversation_id": "08368013af5a41199d5d70bca380817a",
+    "agent_processing_keywords": [
+      "identity verification",
+      "password reset",
+      "two-factor authentication"
+    ],
+    "resolved_keywords": [
+      "unauthorized access",
+      "suspicious charges"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "08396df65dad41a196b91efca0e7658a",
+    "agent_processing_keywords": [
+      "device model request",
+      "serial number request",
+      "software interference identification",
+      "safe mode restart instruction",
+      "speakerphone test instruction",
+      "callback scheduling",
+      "email provision",
+      "resolution plan confirmation"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "audio quality",
+      "software issue",
+      "safe mode",
+      "speakerphone",
+      "callback",
+      "troubleshooting",
+      "replacement"
+    ]
+  },
+  {
+    "conversation_id": "083f55f112964d59a979597aca61dac9",
+    "agent_processing_keywords": [
+      "identity verification",
+      "router restart",
+      "technician visit"
+    ],
+    "resolved_keywords": [
+      "technician visit"
+    ],
+    "cancelled_keywords": [
+      "5G",
+      "connection issues",
+      "router restart"
+    ]
+  },
+  {
+    "conversation_id": "085d11e883d444c7b053600663f05152",
+    "agent_processing_keywords": [
+      "identity verification",
+      "network status check",
+      "service restoration confirmation",
+      "data pass offer",
+      "data pass activation"
+    ],
+    "resolved_keywords": [
+      "outage",
+      "maintenance",
+      "data pass"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "085e11e71cee405ea75d8c5a3660d586",
+    "agent_processing_keywords": [
+      "identity verification",
+      "repair request",
+      "appointment scheduling"
+    ],
+    "resolved_keywords": [
+      "repair request",
+      "appointment scheduling"
+    ],
+    "cancelled_keywords": [
+      "identity verification"
+    ]
+  },
+  {
+    "conversation_id": "08aeb90c4ffa4eaeab31095f1c7d8577",
+    "agent_processing_keywords": [
+      "identity verification",
+      "plan verification",
+      "plan tier explanation",
+      "rate breakdown"
+    ],
+    "resolved_keywords": [
+      "international roaming",
+      "rates"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "08c5cc4e763548e89aebf2bc27703d1c",
+    "agent_processing_keywords": [
+      "plan change",
+      "usage assessment",
+      "plan switch"
+    ],
+    "resolved_keywords": [
+      "plan change"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "08c71434a1a74ea2a9c5d6e6257b78eb",
+    "agent_processing_keywords": [
+      "device type request",
+      "operating system request",
+      "device restart",
+      "app reopening",
+      "account information request",
+      "software confirmation",
+      "out of scope notification",
+      "app developer contact"
+    ],
+    "resolved_keywords": [
+      "messaging app"
+    ],
+    "cancelled_keywords": [
+      "device restart",
+      "app reopening",
+      "account information request",
+      "software confirmation",
+      "out of scope notification",
+      "app developer contact"
+    ]
+  },
+  {
+    "conversation_id": "08ed0c3c99ba45f687625dff17b99926",
+    "agent_processing_keywords": [
+      "storage verification",
+      "network settings reset",
+      "escalation to engineering"
+    ],
+    "resolved_keywords": [
+      "storage verification",
+      "network settings reset"
+    ],
+    "cancelled_keywords": [
+      "escalation to engineering"
+    ]
+  },
+  {
+    "conversation_id": "09203017022e4372a630f36a7529f34c",
+    "agent_processing_keywords": [
+      "identity verification",
+      "replacement device",
+      "warranty",
+      "shipping address confirmation",
+      "payment method confirmation",
+      "order placement"
+    ],
+    "resolved_keywords": [
+      "replacement device",
+      "warranty",
+      "shipping address confirmation",
+      "payment method confirmation",
+      "order placement"
+    ],
+    "cancelled_keywords": [
+      "identity verification"
+    ]
+  },
+  {
+    "conversation_id": "0922b0c14dbb4810b2f1c3ad58a3d361",
+    "agent_processing_keywords": [
+      "order number request",
+      "troubleshooting steps request",
+      "order status investigation",
+      "device return",
+      "expedited shipment",
+      "account discount application",
+      "complimentary accessory pack offer",
+      "discount confirmation",
+      "call closure"
+    ],
+    "resolved_keywords": [
+      "order delay",
+      "shipping carrier error",
+      "delivery failure",
+      "expedited shipment",
+      "account discount"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "0948c13eb04f42eea072c510518dba2d",
+    "agent_processing_keywords": [
+      "software update",
+      "repair",
+      "replacement"
+    ],
+    "resolved_keywords": [
+      "hardware issue"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "097e724fe1dc46e8a5c2ef2b36edd8de",
+    "agent_processing_keywords": [
+      "data usage settings check",
+      "background apps identification",
+      "plan upgrade"
+    ],
+    "resolved_keywords": [
+      "data usage",
+      "5GB plan",
+      "10GB shared plan"
+    ],
+    "cancelled_keywords": [
+      "background apps",
+      "mobile settings"
+    ]
+  },
+  {
+    "conversation_id": "0990a2404a5b4d1baf4c7e645741531d",
+    "agent_processing_keywords": [
+      "identity verification",
+      "mobile application",
+      "device dispatch"
+    ],
+    "resolved_keywords": [
+      "telemedicine",
+      "remote monitoring"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "09a0f6ea561a43af9643f20a992a92a4",
+    "agent_processing_keywords": [
+      "identity verification",
+      "data plan upgrade",
+      "free line promotion",
+      "account PIN verification"
+    ],
+    "resolved_keywords": [
+      "data plan upgrade",
+      "free line promotion"
+    ],
+    "cancelled_keywords": [
+      "data limit inquiry"
+    ]
+  },
+  {
+    "conversation_id": "0a36a7847b054d8d99562ecedcb334f5",
+    "agent_processing_keywords": [
+      "identity verification",
+      "credit limit increase",
+      "account review",
+      "data usage tips"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "credit limit increase"
+    ]
+  },
+  {
+    "conversation_id": "0a6acadd78ae49999527ad86766f5b88",
+    "agent_processing_keywords": [
+      "bluetooth troubleshooting",
+      "software update",
+      "hardware defect",
+      "replacement order",
+      "shipping address"
+    ],
+    "resolved_keywords": [
+      "bluetooth troubleshooting",
+      "software update",
+      "hardware defect",
+      "replacement order",
+      "shipping address"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "0a78d4d2927a4b6e8b9844067422c28f",
+    "agent_processing_keywords": [
+      "account details request",
+      "problem clarification",
+      "app restart suggestion",
+      "software update suggestion",
+      "escalation to technical team",
+      "client satisfaction verification"
+    ],
+    "resolved_keywords": [
+      "auto-renewal"
+    ],
+    "cancelled_keywords": [
+      "app restart",
+      "software update"
+    ]
+  },
+  {
+    "conversation_id": "0ab11f85324e4265b7cb886e5930d0f0",
+    "agent_processing_keywords": [
+      "identity verification",
+      "escalation to technical support"
+    ],
+    "resolved_keywords": [
+      "iot integration",
+      "device configuration"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "0b1546cb945941adbe6b258a12378d22",
+    "agent_processing_keywords": [
+      "network settings reset"
+    ],
+    "resolved_keywords": [
+      "login",
+      "email",
+      "social media"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "0b1a4b42b0124b059d26533eab9f759b",
+    "agent_processing_keywords": [
+      "identity verification",
+      "firmware update verification",
+      "VPN configuration correction",
+      "IP address type verification",
+      "static IP update",
+      "reconnection test"
+    ],
+    "resolved_keywords": [
+      "IoT device",
+      "VPN",
+      "firmware update",
+      "remote access",
+      "VPN configuration",
+      "static IP",
+      "connectivity"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "0b6287d7c6114286bb881749508b24af",
+    "agent_processing_keywords": [
+      "device restart",
+      "software update",
+      "identity verification",
+      "replacement card"
+    ],
+    "resolved_keywords": [
+      "gift card",
+      "activation error"
+    ],
+    "cancelled_keywords": [
+      "account loading"
+    ]
+  },
+  {
+    "conversation_id": "0b9aa413110b4da4b65982b728c29fd0",
+    "agent_processing_keywords": [
+      "identity verification",
+      "network status check",
+      "network extender",
+      "network mode switch"
+    ],
+    "resolved_keywords": [
+      "slow data speeds"
+    ],
+    "cancelled_keywords": [
+      "network extender",
+      "4G",
+      "LTE",
+      "signal strength"
+    ]
+  },
+  {
+    "conversation_id": "0bc3a9fc9eba47d2ae64a37658df9839",
+    "agent_processing_keywords": [
+      "identity verification",
+      "payment method change",
+      "payment date change"
+    ],
+    "resolved_keywords": [
+      "payment method change",
+      "payment date change"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "0be233d38bca4c29aa9bf548ad8f1640",
+    "agent_processing_keywords": [
+      "account PIN verification",
+      "data usage enablement",
+      "device restart instruction"
+    ],
+    "resolved_keywords": [
+      "data usage",
+      "connectivity issue"
+    ],
+    "cancelled_keywords": [
+      "account PIN",
+      "device restart"
+    ]
+  },
+  {
+    "conversation_id": "0c1c38c41ca84eb29cc221a66a3cc968",
+    "agent_processing_keywords": [
+      "identity verification",
+      "system glitch identification",
+      "account update"
+    ],
+    "resolved_keywords": [
+      "error message"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "0c7f49a19e8a4878ab5288135db99539",
+    "agent_processing_keywords": [
+      "account details request",
+      "account status verification",
+      "lens replacement request processing",
+      "shipping details notification"
+    ],
+    "resolved_keywords": [
+      "lens replacement"
+    ],
+    "cancelled_keywords": [
+      "camera repair"
+    ]
+  },
+  {
+    "conversation_id": "0ca538cba3e44d2b963ec07d95884e30",
+    "agent_processing_keywords": [
+      "account verification",
+      "transfer to technical support"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "call recording"
+    ]
+  },
+  {
+    "conversation_id": "0ccac074aa3542aba8de972aa6014ceb",
+    "agent_processing_keywords": [
+      "identity verification",
+      "network settings reset",
+      "international calling card activation"
+    ],
+    "resolved_keywords": [
+      "international roaming"
+    ],
+    "cancelled_keywords": [
+      "settings"
+    ]
+  },
+  {
+    "conversation_id": "0cd0ee3b526047e19b7f97fb929b9736",
+    "agent_processing_keywords": [
+      "device type request",
+      "troubleshooting steps request",
+      "identity verification",
+      "network status check",
+      "replacement hotspot dispatch",
+      "data add-on offer"
+    ],
+    "resolved_keywords": [
+      "mobilespot",
+      "wifi network",
+      "account pin",
+      "replacement hotspot",
+      "data add-on",
+      "connectivity issue"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "0cf4ecb1a3024c73a6ea7b839aacd2a8",
+    "agent_processing_keywords": [
+      "identity verification",
+      "repair request lookup",
+      "store appointment scheduling",
+      "replacement phone offer",
+      "repair turnaround time explanation",
+      "survey request"
+    ],
+    "resolved_keywords": [
+      "camera malfunction"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "0d0600d5befc4669ba18ecae769e0a5a",
+    "agent_processing_keywords": [
+      "malware identification",
+      "device model request",
+      "scanning tool link",
+      "scan instruction",
+      "safe app advice"
+    ],
+    "resolved_keywords": [
+      "pop-ups"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "0d3085b3ab424a06b2b54cfd6d04a838",
+    "agent_processing_keywords": [
+      "insurance verification",
+      "claim filing",
+      "loaner device offer"
+    ],
+    "resolved_keywords": [
+      "device replacement"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "0d4042f0f77d4c52b59590132d8f1795",
+    "agent_processing_keywords": [
+      "account status verification",
+      "international data roaming enablement",
+      "transfer to support line",
+      "survey availability information",
+      "survey delivery confirmation"
+    ],
+    "resolved_keywords": [
+      "international data roaming"
+    ],
+    "cancelled_keywords": [
+      "device compatibility"
+    ]
+  },
+  {
+    "conversation_id": "0dd0b1ef79be4ce38ce4102f6915e697",
+    "agent_processing_keywords": [
+      "identity verification",
+      "escalation to engineering",
+      "call blocking",
+      "unwanted calls"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "call blocking",
+      "unknown number",
+      "contact list",
+      "escalation",
+      "unwanted calls"
+    ]
+  },
+  {
+    "conversation_id": "0dfe2307c36043ae97c192b95eddda94",
+    "agent_processing_keywords": [
+      "identity verification",
+      "international roaming enablement",
+      "data package addition",
+      "SMS instructions provision"
+    ],
+    "resolved_keywords": [
+      "international roaming",
+      "data package"
+    ],
+    "cancelled_keywords": [
+      "voice calls",
+      "text messages",
+      "data usage"
+    ]
+  },
+  {
+    "conversation_id": "0e2c236c622946379ef2398efbb95ce0",
+    "agent_processing_keywords": [
+      "business iot plan",
+      "proposal"
+    ],
+    "resolved_keywords": [
+      "business iot plan",
+      "proposal"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "0e7e4020ca0e4b40a324de9de7bd0569",
+    "agent_processing_keywords": [
+      "identity verification",
+      "transfer to support line"
+    ],
+    "resolved_keywords": [
+      "technical support"
+    ],
+    "cancelled_keywords": [
+      "iot cloud services"
+    ]
+  },
+  {
+    "conversation_id": "0e81e5b60b2242329a6c482033c4b11c",
+    "agent_processing_keywords": [
+      "identity verification",
+      "plan assessment",
+      "plan upgrade offer",
+      "streaming optimization tips",
+      "plan confirmation"
+    ],
+    "resolved_keywords": [
+      "video streaming",
+      "standard plan",
+      "premium plan",
+      "data upgrade"
+    ],
+    "cancelled_keywords": [
+      "wifi",
+      "resolution settings"
+    ]
+  },
+  {
+    "conversation_id": "0ed5b2a8d2d74856bb7059359c8fb4ef",
+    "agent_processing_keywords": [
+      "plan details",
+      "data usage settings",
+      "software update",
+      "device restart",
+      "escalation to engineering"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "data connectivity"
+    ]
+  },
+  {
+    "conversation_id": "0ee791c1897a449492632835c7383f8d",
+    "agent_processing_keywords": [
+      "account verification",
+      "data plan update"
+    ],
+    "resolved_keywords": [
+      "data plan"
+    ],
+    "cancelled_keywords": [
+      "network congestion",
+      "app access",
+      "game access"
+    ]
+  },
+  {
+    "conversation_id": "0f148d73554446f2a013b2fbaff6d3c9",
+    "agent_processing_keywords": [
+      "account verification",
+      "plan upgrade",
+      "call conferencing"
+    ],
+    "resolved_keywords": [
+      "plan upgrade",
+      "call conferencing"
+    ],
+    "cancelled_keywords": [
+      "account verification",
+      "troubleshooting"
+    ]
+  },
+  {
+    "conversation_id": "0f26f6305aa24dff92bcb8592a1e3e10",
+    "agent_processing_keywords": [
+      "device compatibility verification",
+      "roaming verification"
+    ],
+    "resolved_keywords": [
+      "device compatibility",
+      "roaming"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "0f4d8fb00e924f7ea95c64c362c79528",
+    "agent_processing_keywords": [
+      "identity verification",
+      "service switch guidance",
+      "data transfer initiation"
+    ],
+    "resolved_keywords": [
+      "email",
+      "calendar"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "0f8397fd502943ffaae6aa0bf54ac2cd",
+    "agent_processing_keywords": [
+      "plan details verification",
+      "account check",
+      "troubleshooting steps",
+      "technician visit scheduling"
+    ],
+    "resolved_keywords": [
+      "data connection"
+    ],
+    "cancelled_keywords": [
+      "apn settings",
+      "data roaming"
+    ]
+  },
+  {
+    "conversation_id": "0fa596b554ae40b8ba929b2409982c87",
+    "agent_processing_keywords": [
+      "identity verification",
+      "service termination"
+    ],
+    "resolved_keywords": [
+      "service cancellation"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "0fa5bf77641e4439a1a1dda663521266",
+    "agent_processing_keywords": [
+      "account access attempt",
+      "identity verification",
+      "PIN explanation",
+      "callback advice"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "roaming rates",
+      "voice",
+      "text",
+      "data"
+    ]
+  },
+  {
+    "conversation_id": "100492cecfb14c51a45508ba290a55ca",
+    "agent_processing_keywords": [
+      "account status verification",
+      "VPN installation guidance",
+      "data usage tracker recommendation"
+    ],
+    "resolved_keywords": [
+      "data privacy",
+      "security",
+      "VPN",
+      "data usage tracker"
+    ],
+    "cancelled_keywords": [
+      "account status"
+    ]
+  },
+  {
+    "conversation_id": "1076d8313359415f9f260b2aae878a2f",
+    "agent_processing_keywords": [
+      "device restart",
+      "network maintenance check",
+      "upgrade rental offer"
+    ],
+    "resolved_keywords": [
+      "weak signal"
+    ],
+    "cancelled_keywords": [
+      "device restart"
+    ]
+  },
+  {
+    "conversation_id": "10ff73aee5c64e97a6689e7c5b071c7b",
+    "agent_processing_keywords": [
+      "reset wifi network",
+      "verify internet plan",
+      "move device",
+      "use extender",
+      "check firmware update",
+      "request serial number",
+      "guide app installation",
+      "update device"
+    ],
+    "resolved_keywords": [
+      "iot connectivity",
+      "nest thermostat",
+      "firmware update",
+      "connectivity"
+    ],
+    "cancelled_keywords": [
+      "union mobile"
+    ]
+  },
+  {
+    "conversation_id": "117f5cce18554387978fd1a3b5648914",
+    "agent_processing_keywords": [
+      "identity verification",
+      "network status check",
+      "network settings reset",
+      "network booster"
+    ],
+    "resolved_keywords": [
+      "connection stability"
+    ],
+    "cancelled_keywords": [
+      "gaming",
+      "streaming",
+      "wireless connection",
+      "interference"
+    ]
+  },
+  {
+    "conversation_id": "11dd0b40f8ed4f93a533826364070975",
+    "agent_processing_keywords": [
+      "software update identification",
+      "vpn settings reset",
+      "vpn app guidance",
+      "vpn reconnection"
+    ],
+    "resolved_keywords": [
+      "vpn",
+      "connection issues"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "121ed419f98241719c543abd06da9b9e",
+    "agent_processing_keywords": [
+      "identity verification",
+      "configuration error identification",
+      "technician visit scheduling",
+      "device recommendation",
+      "complimentary service offer"
+    ],
+    "resolved_keywords": [
+      "vpn for business",
+      "connectivity issue"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "123797fd87c9477786909c503664db80",
+    "agent_processing_keywords": [
+      "identity verification",
+      "account records check",
+      "settings correction"
+    ],
+    "resolved_keywords": [
+      "data backup",
+      "restore",
+      "settings"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "124d7dfc38554ce394ac00b545222cf1",
+    "agent_processing_keywords": [
+      "identity verification",
+      "billing information modification",
+      "address confirmation",
+      "billing data access restriction",
+      "transfer to billing department"
+    ],
+    "resolved_keywords": [
+      "identity verification",
+      "billing information modification"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "1262a9c22a234343a0b86ed95a849f90",
+    "agent_processing_keywords": [
+      "identity verification",
+      "billing address verification",
+      "payment processing"
+    ],
+    "resolved_keywords": [
+      "login failure",
+      "account update"
+    ],
+    "cancelled_keywords": [
+      "temporary password"
+    ]
+  },
+  {
+    "conversation_id": "1296e04b1fd849b5af31974771eaebf9",
+    "agent_processing_keywords": [
+      "identity verification",
+      "software update check",
+      "remote troubleshooting",
+      "uninstall",
+      "reinstall",
+      "escalation to technical support"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "smart glasses",
+      "AR features",
+      "software bug"
+    ]
+  },
+  {
+    "conversation_id": "130a23170b344dcabaac5d2524471ff4",
+    "agent_processing_keywords": [
+      "account verification",
+      "feature availability check",
+      "plan upgrade referral"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "bandwidth optimization"
+    ]
+  },
+  {
+    "conversation_id": "1356891370ec4af7bb517bd21b28d973",
+    "agent_processing_keywords": [
+      "identity verification",
+      "network status check",
+      "troubleshooting guidance",
+      "call closure"
+    ],
+    "resolved_keywords": [
+      "gps"
+    ],
+    "cancelled_keywords": [
+      "location accuracy",
+      "mapping app",
+      "satellite signal",
+      "connectivity"
+    ]
+  },
+  {
+    "conversation_id": "138443fe686c491cbae137340e508974",
+    "agent_processing_keywords": [
+      "service cancellation",
+      "contact mint mobile for new account setup",
+      "contact mint mobile for number porting",
+      "contact mint mobile for device activation"
+    ],
+    "resolved_keywords": [
+      "service cancellation"
+    ],
+    "cancelled_keywords": [
+      "mint mobile",
+      "number porting",
+      "device activation"
+    ]
+  },
+  {
+    "conversation_id": "13c6882d88df4ea4b514a8d4008aa84f",
+    "agent_processing_keywords": [
+      "identity verification",
+      "device upgrade",
+      "eligible models",
+      "XYZ Phone",
+      "ABC Phone",
+      "DEF Phone",
+      "GHI Phone",
+      "JKL Phone",
+      "MNO Phone",
+      "cart",
+      "promotions department",
+      "transfer"
+    ],
+    "resolved_keywords": [
+      "device upgrade",
+      "XYZ Phone",
+      "GHI Phone",
+      "cart"
+    ],
+    "cancelled_keywords": [
+      "ABC Phone",
+      "DEF Phone",
+      "JKL Phone",
+      "MNO Phone",
+      "promotions department",
+      "transfer"
+    ]
+  },
+  {
+    "conversation_id": "13d49c9780b048ec80ff650564ebedc4",
+    "agent_processing_keywords": [
+      "cloud storage recommendation",
+      "encryption explanation",
+      "2FA explanation",
+      "call closure"
+    ],
+    "resolved_keywords": [
+      "cloud storage security"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "13fc622d06c847f5ae964c3db5e5e546",
+    "agent_processing_keywords": [
+      "identity verification",
+      "balance status check",
+      "data top-up",
+      "5GB top-up"
+    ],
+    "resolved_keywords": [
+      "data top-up"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "141f76e6ee374208985d354f83834459",
+    "agent_processing_keywords": [
+      "identity verification",
+      "account number",
+      "security protocols",
+      "Union Mobile"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "identity verification",
+      "account number",
+      "security protocols",
+      "Union Mobile"
+    ]
+  },
+  {
+    "conversation_id": "1493a9e4234f41c1bbc4858b5f67e766",
+    "agent_processing_keywords": [
+      "identity verification",
+      "manual backup",
+      "troubleshooting guide"
+    ],
+    "resolved_keywords": [
+      "backup process"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "14d673e45df34915b158b71c77bdbe73",
+    "agent_processing_keywords": [
+      "identity verification",
+      "trade-in program",
+      "discount",
+      "order processing"
+    ],
+    "resolved_keywords": [
+      "discount",
+      "order processing"
+    ],
+    "cancelled_keywords": [
+      "trade-in program"
+    ]
+  },
+  {
+    "conversation_id": "1503cdd2cc6e45c89238dd3030b6396d",
+    "agent_processing_keywords": [
+      "software update",
+      "firmware update",
+      "USB connection",
+      "firmware download"
+    ],
+    "resolved_keywords": [
+      "software update",
+      "firmware update"
+    ],
+    "cancelled_keywords": [
+      "known issue",
+      "USB connection",
+      "firmware download"
+    ]
+  },
+  {
+    "conversation_id": "1521909b09bb43cab08bc96b903ee015",
+    "agent_processing_keywords": [
+      "opt-out instruction",
+      "spam reporting advice",
+      "complaint filing advice"
+    ],
+    "resolved_keywords": [
+      "opt-out"
+    ],
+    "cancelled_keywords": [
+      "marketing messages"
+    ]
+  },
+  {
+    "conversation_id": "15389d0808bf4d02b08484cb07245d3e",
+    "agent_processing_keywords": [
+      "identity verification",
+      "network status check",
+      "software update",
+      "network mode switch",
+      "network settings reset",
+      "network booster",
+      "data boost",
+      "bill discount",
+      "escalation to engineering",
+      "transfer to support line"
+    ],
+    "resolved_keywords": [
+      "internet"
+    ],
+    "cancelled_keywords": [
+      "connectivity issues"
+    ]
+  },
+  {
+    "conversation_id": "154b158aabb94acfa291e9d4558c2392",
+    "agent_processing_keywords": [
+      "service credit policy restriction",
+      "gift options",
+      "accessories",
+      "promotional items",
+      "bulk purchase discounts",
+      "free shipping",
+      "order placement"
+    ],
+    "resolved_keywords": [
+      "gift options",
+      "accessories",
+      "promotional items",
+      "free shipping",
+      "order placement"
+    ],
+    "cancelled_keywords": [
+      "service credit policy restriction",
+      "bulk purchase discounts"
+    ]
+  },
+  {
+    "conversation_id": "155ffaf844494346827b3f0154b08494",
+    "agent_processing_keywords": [
+      "account verification",
+      "data throttling settings adjustment"
+    ],
+    "resolved_keywords": [
+      "data throttling",
+      "streaming quality"
+    ],
+    "cancelled_keywords": [
+      "device restart"
+    ]
+  },
+  {
+    "conversation_id": "15be034a583346adadf2292cb68083e1",
+    "agent_processing_keywords": [
+      "device settings reset",
+      "file sharing verification",
+      "identity verification",
+      "escalation to engineering"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "device sync"
+    ]
+  },
+  {
+    "conversation_id": "15cbfb7128fd4840b61fd6d0bb00030d",
+    "agent_processing_keywords": [
+      "identity verification",
+      "data rollover activation"
+    ],
+    "resolved_keywords": [
+      "data rollover activation"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "16119667578b4149814f828ab1d39c57",
+    "agent_processing_keywords": [
+      "identity verification",
+      "billing discrepancy resolution",
+      "escalation to specialized team",
+      "24-hour update"
+    ],
+    "resolved_keywords": [
+      "billing discrepancy"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "16173d43efa9471f91462b87b4087071",
+    "agent_processing_keywords": [
+      "identity verification",
+      "account status review",
+      "account error fix"
+    ],
+    "resolved_keywords": [
+      "login"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "167d949d978c4d768c20018eaff3bd80",
+    "agent_processing_keywords": [
+      "identity verification",
+      "account status review",
+      "data plan configuration",
+      "email instructions"
+    ],
+    "resolved_keywords": [
+      "excessive data usage"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "168ba606e6b04433b71239cefbed1907",
+    "agent_processing_keywords": [
+      "identity verification",
+      "transfer to support line"
+    ],
+    "resolved_keywords": [
+      "international roaming",
+      "account settings"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "16b2a8a6c18842ce82e399c38eef25ad",
+    "agent_processing_keywords": [
+      "device model request",
+      "software version request",
+      "power cycle advice",
+      "account verification",
+      "technical support transfer"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "dropped calls",
+      "poor signal strength"
+    ]
+  },
+  {
+    "conversation_id": "170534a57a664101b9f2a712ad410750",
+    "agent_processing_keywords": [
+      "basic plan offer",
+      "device promotion",
+      "device options presentation",
+      "order processing",
+      "shipment confirmation",
+      "tracking information provision",
+      "order status verification",
+      "order completion confirmation"
+    ],
+    "resolved_keywords": [
+      "basic plan",
+      "free device",
+      "XYZ phone",
+      "order processing",
+      "shipment",
+      "tracking information"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "172c57344e0f4844aa4ddf4ed7d94fe6",
+    "agent_processing_keywords": [
+      "identity verification",
+      "accessibility services transfer"
+    ],
+    "resolved_keywords": [
+      "accessibility services"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "1732c0ec34da48d19f732e91374a9d57",
+    "agent_processing_keywords": [
+      "account status check",
+      "mobile service verification",
+      "bank routing number request",
+      "account number request",
+      "client name verification",
+      "address verification",
+      "automatic payment configuration"
+    ],
+    "resolved_keywords": [
+      "automatic payments"
+    ],
+    "cancelled_keywords": [
+      "mobile service",
+      "bank routing number",
+      "account verification"
+    ]
+  },
+  {
+    "conversation_id": "17a79f07d39a4ce2b753d1c527f2070e",
+    "agent_processing_keywords": [
+      "international data package",
+      "international roaming",
+      "technical support",
+      "roaming settings",
+      "call volume",
+      "account verification",
+      "device settings"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "international data package",
+      "international roaming",
+      "technical support",
+      "roaming settings",
+      "call volume",
+      "account verification",
+      "device settings"
+    ]
+  },
+  {
+    "conversation_id": "17b3a555118646bdbead4607afb3811d",
+    "agent_processing_keywords": [
+      "device settings check",
+      "location confirmation",
+      "service unavailability notification",
+      "local SIM card offer",
+      "Wi-Fi hotspot offer",
+      "international data pass offer",
+      "email provision",
+      "interaction closure"
+    ],
+    "resolved_keywords": [
+      "local SIM card"
+    ],
+    "cancelled_keywords": [
+      "international data roaming",
+      "device settings",
+      "Germany",
+      "Wi-Fi hotspot",
+      "international data pass",
+      "Union Mobile"
+    ]
+  },
+  {
+    "conversation_id": "17c51691f7584051a86c2c28a95ef101",
+    "agent_processing_keywords": [
+      "identity verification",
+      "replacement request",
+      "shipping"
+    ],
+    "resolved_keywords": [
+      "lost item",
+      "charging cable",
+      "charger"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "1803e31415a844a797cc0df9d89dd0ef",
+    "agent_processing_keywords": [
+      "soft reset",
+      "os update status check",
+      "os version rollback",
+      "factory reset",
+      "data backup"
+    ],
+    "resolved_keywords": [
+      "touchscreen unresponsiveness"
+    ],
+    "cancelled_keywords": [
+      "soft reset",
+      "os update status check",
+      "os version rollback",
+      "factory reset",
+      "data backup"
+    ]
+  },
+  {
+    "conversation_id": "186cfe06d76340a7a90eff49b0a5430c",
+    "agent_processing_keywords": [
+      "software update",
+      "premium support"
+    ],
+    "resolved_keywords": [
+      "app performance"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "18744b323ce5458da2eb5a6f001596d7",
+    "agent_processing_keywords": [
+      "carrier switch",
+      "free iphone",
+      "discounted line"
+    ],
+    "resolved_keywords": [
+      "coverage"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "188193130108426da1285dc3f0905dd6",
+    "agent_processing_keywords": [
+      "identity verification",
+      "on-site support",
+      "callback"
+    ],
+    "resolved_keywords": [
+      "technical support"
+    ],
+    "cancelled_keywords": [
+      "on-site support"
+    ]
+  },
+  {
+    "conversation_id": "1884c8bae7f7423783f1cb8466c66c10",
+    "agent_processing_keywords": [
+      "identity verification",
+      "policy number request",
+      "full name request",
+      "date of birth request",
+      "ID request",
+      "utility bill request",
+      "damage assessment offer",
+      "repair offer",
+      "replacement offer"
+    ],
+    "resolved_keywords": [
+      "store visit"
+    ],
+    "cancelled_keywords": [
+      "device insurance",
+      "identity verification",
+      "policy number",
+      "ID",
+      "utility bill",
+      "damage assessment",
+      "repair",
+      "replacement"
+    ]
+  },
+  {
+    "conversation_id": "188680a437e9417daaf35555ad6a707a",
+    "agent_processing_keywords": [
+      "identity verification",
+      "upgrade eligibility check",
+      "device model presentation",
+      "contract plan offer",
+      "protective case offer",
+      "order confirmation"
+    ],
+    "resolved_keywords": [
+      "upgrade eligibility",
+      "Google Pixel selection",
+      "3-year contract",
+      "10GB data",
+      "protective case"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "18ca6adad19f4d6e85655f48e2eb3b3e",
+    "agent_processing_keywords": [
+      "identity verification",
+      "additional identification request",
+      "billing address request",
+      "device type request",
+      "resolution denial",
+      "offer to assist with other questions"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "iot integration"
+    ]
+  },
+  {
+    "conversation_id": "18e2cd42acc4489da5f55ec309e42ffa",
+    "agent_processing_keywords": [
+      "identity verification",
+      "usage assessment",
+      "plan upgrade",
+      "data allowance",
+      "premium plan",
+      "10GB",
+      "network settings reset"
+    ],
+    "resolved_keywords": [
+      "plan upgrade",
+      "data allowance",
+      "premium plan",
+      "10GB"
+    ],
+    "cancelled_keywords": [
+      "usage assessment"
+    ]
+  },
+  {
+    "conversation_id": "1911ba7499754e2c8cd2fbc6d72dbed3",
+    "agent_processing_keywords": [
+      "identity verification",
+      "plan status check",
+      "plan upgrade offer",
+      "plan upgrade confirmation"
+    ],
+    "resolved_keywords": [
+      "pro plan",
+      "basic plan",
+      "data upgrade"
+    ],
+    "cancelled_keywords": [
+      "account pin"
+    ]
+  },
+  {
+    "conversation_id": "1923c9729fcc4f69b7b47005e690d5f8",
+    "agent_processing_keywords": [
+      "content filtering settings identification",
+      "software update offer",
+      "update steps guidance"
+    ],
+    "resolved_keywords": [
+      "website access"
+    ],
+    "cancelled_keywords": [
+      "content filtering",
+      "device settings"
+    ]
+  },
+  {
+    "conversation_id": "19f6f43380d64f83a77b45b3b0289afd",
+    "agent_processing_keywords": [
+      "international roaming analysis",
+      "local SIM card offer",
+      "SIM order processing",
+      "data pass activation"
+    ],
+    "resolved_keywords": [
+      "international roaming",
+      "connectivity failure"
+    ],
+    "cancelled_keywords": [
+      "data pass"
+    ]
+  },
+  {
+    "conversation_id": "1a0c3e1d29a544ac82672114bbf38869",
+    "agent_processing_keywords": [
+      "account details request",
+      "call blocking settings reset",
+      "software update installation",
+      "call blocking functionality test"
+    ],
+    "resolved_keywords": [
+      "call blocking"
+    ],
+    "cancelled_keywords": [
+      "software update",
+      "wifi"
+    ]
+  },
+  {
+    "conversation_id": "1a212480616d4537876fe53a2693a6c4",
+    "agent_processing_keywords": [
+      "plan suitability check",
+      "transfer to business specialist"
+    ],
+    "resolved_keywords": [
+      "transfer to business specialist"
+    ],
+    "cancelled_keywords": [
+      "customized solution"
+    ]
+  },
+  {
+    "conversation_id": "1a30aada291f4e628f041b6bd94a54f6",
+    "agent_processing_keywords": [
+      "identity verification",
+      "device make and model request",
+      "power cycle",
+      "account status check",
+      "data plan correction"
+    ],
+    "resolved_keywords": [
+      "data plan",
+      "mobile hotspot"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "1a6821b6d4f841bba3ff7b6750514110",
+    "agent_processing_keywords": [
+      "router restart",
+      "account verification",
+      "network outage check",
+      "transfer to specialized support"
+    ],
+    "resolved_keywords": [
+      "iot connectivity"
+    ],
+    "cancelled_keywords": [
+      "network outage",
+      "router restart",
+      "account verification"
+    ]
+  },
+  {
+    "conversation_id": "1b38bafddda44f5d87a2169a91967680",
+    "agent_processing_keywords": [
+      "identity verification",
+      "order processing"
+    ],
+    "resolved_keywords": [
+      "union mobile",
+      "mint mobile",
+      "iphone",
+      "new line",
+      "unlimited talk",
+      "text",
+      "data",
+      "$30 monthly",
+      "4g network",
+      "customer service",
+      "order processing",
+      "identity verification",
+      "automatic payments"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "1b61ca2fd6db4404b9f5f1678f6f3563",
+    "agent_processing_keywords": [
+      "compatibility check",
+      "power reset",
+      "replacement unit delivery",
+      "troubleshooting steps"
+    ],
+    "resolved_keywords": [
+      "projector malfunction"
+    ],
+    "cancelled_keywords": [
+      "store policy"
+    ]
+  },
+  {
+    "conversation_id": "1b78759a3ac8456092f62469afb14804",
+    "agent_processing_keywords": [
+      "account access verification",
+      "plan change execution",
+      "account credit",
+      "plan downgrade"
+    ],
+    "resolved_keywords": [
+      "plan change",
+      "billing",
+      "account credit"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "1ba066375444444cbd44e9a4a7fe26b5",
+    "agent_processing_keywords": [
+      "proactive support disable",
+      "app blocking removal",
+      "allowed list addition",
+      "identity verification"
+    ],
+    "resolved_keywords": [
+      "proactive support",
+      "app blocking",
+      "allowed list"
+    ],
+    "cancelled_keywords": [
+      "false positive",
+      "union mobile"
+    ]
+  },
+  {
+    "conversation_id": "1bff588239d248258a60d4d723394222",
+    "agent_processing_keywords": [
+      "identity verification",
+      "settings reset"
+    ],
+    "resolved_keywords": [
+      "international data"
+    ],
+    "cancelled_keywords": [
+      "roaming",
+      "coverage",
+      "account PIN"
+    ]
+  },
+  {
+    "conversation_id": "1c07c233073b44408bff01da81b37559",
+    "agent_processing_keywords": [
+      "account details request",
+      "system restart instruction",
+      "technical support escalation",
+      "identity verification request",
+      "credit card verification request",
+      "security policy explanation",
+      "no further assistance offer"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "smart home security system troubleshooting",
+      "system restart",
+      "technical support escalation",
+      "identity verification",
+      "account verification",
+      "security policy"
+    ]
+  },
+  {
+    "conversation_id": "1c70a87e582e44b9b27d4c1b110a0098",
+    "agent_processing_keywords": [
+      "device details request",
+      "browser switch suggestion",
+      "operating system update advice",
+      "security tips delivery",
+      "further assistance offer"
+    ],
+    "resolved_keywords": [
+      "internet access",
+      "security"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "1c9a62c36bd24e22889b954d89526deb",
+    "agent_processing_keywords": [
+      "identity verification",
+      "warranty claim processing",
+      "replacement unit"
+    ],
+    "resolved_keywords": [
+      "power bank",
+      "warranty",
+      "replacement"
+    ],
+    "cancelled_keywords": [
+      "hardware defect",
+      "union mobile"
+    ]
+  },
+  {
+    "conversation_id": "1d830faf1f5349f69556964407eb3963",
+    "agent_processing_keywords": [
+      "software update",
+      "iMessage",
+      "settings",
+      "temporary solution"
+    ],
+    "resolved_keywords": [
+      "text-to-pay",
+      "software update",
+      "iMessage",
+      "settings",
+      "temporary solution"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "1d86d46a91e6474cb796b645439f38d4",
+    "agent_processing_keywords": [
+      "identity verification",
+      "network status check",
+      "software update",
+      "network mode switch",
+      "network settings reset",
+      "network booster",
+      "data boost",
+      "bill discount",
+      "escalation to engineering",
+      "transfer to support line"
+    ],
+    "resolved_keywords": [
+      "unlimited data plan",
+      "courtesy credit"
+    ],
+    "cancelled_keywords": [
+      "pay-per-use data plan"
+    ]
+  },
+  {
+    "conversation_id": "1db03ae592ea4e87b76d463939cefde4",
+    "agent_processing_keywords": [
+      "software update",
+      "network settings reset",
+      "network booster",
+      "data boost",
+      "bill discount",
+      "escalation to engineering",
+      "transfer to support line"
+    ],
+    "resolved_keywords": [
+      "software update"
+    ],
+    "cancelled_keywords": [
+      "network settings reset",
+      "network booster",
+      "data boost",
+      "bill discount",
+      "escalation to engineering",
+      "transfer to support line"
+    ]
+  },
+  {
+    "conversation_id": "1dd8179f97bf46ef873446d894463d27",
+    "agent_processing_keywords": [
+      "identity verification",
+      "policy transfer",
+      "early termination fee",
+      "policy cancellation"
+    ],
+    "resolved_keywords": [
+      "policy transfer",
+      "early termination fee",
+      "policy cancellation"
+    ],
+    "cancelled_keywords": [
+      "letter of authorization"
+    ]
+  },
+  {
+    "conversation_id": "1ddf8b3e65eb43569227c4d748896b10",
+    "agent_processing_keywords": [
+      "identity verification",
+      "search function check",
+      "app settings check",
+      "device restart",
+      "backup check",
+      "third-party software download",
+      "device scan",
+      "file restoration"
+    ],
+    "resolved_keywords": [
+      "notes recovery"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "1e5843e2a2724045a7db327587e2a615",
+    "agent_processing_keywords": [
+      "plan details",
+      "usage patterns",
+      "app restrictions",
+      "account issue",
+      "device issue",
+      "escalation to technical support"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "data usage"
+    ]
+  },
+  {
+    "conversation_id": "1e83da1fd4af432282e695a134563e04",
+    "agent_processing_keywords": [
+      "identity verification",
+      "device restart suggestion",
+      "account balance check",
+      "transfer to technical support",
+      "escalation to specialized team",
+      "alternative payment method advice"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "qr code payments"
+    ]
+  },
+  {
+    "conversation_id": "1ef48a4028f441248b0582a11db0af7d",
+    "agent_processing_keywords": [
+      "account PIN request",
+      "device IMEI request",
+      "device compatibility verification",
+      "account restriction identification",
+      "billing department referral"
+    ],
+    "resolved_keywords": [
+      "international calling failure"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "1eff937be38a48919a54a61482aefc6a",
+    "agent_processing_keywords": [
+      "identity verification",
+      "document request",
+      "device malfunction explanation",
+      "manufacturer contact provision",
+      "interaction closure"
+    ],
+    "resolved_keywords": [
+      "identity verification",
+      "manufacturer contact provision"
+    ],
+    "cancelled_keywords": [
+      "augmented reality issue",
+      "device malfunction"
+    ]
+  },
+  {
+    "conversation_id": "1f5ea5b745c847cfbc8cfd45d41b2ad1",
+    "agent_processing_keywords": [
+      "default password change",
+      "guest network setup",
+      "VPN recommendation",
+      "VPN provider list"
+    ],
+    "resolved_keywords": [
+      "data privacy",
+      "home internet",
+      "router",
+      "default password",
+      "guest network",
+      "Virtual Private Network (VPN)",
+      "encryption",
+      "public Wi-Fi"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "1f6f5b98b124411d9aa1099335f6f949",
+    "agent_processing_keywords": [
+      "identity verification",
+      "password reset",
+      "troubleshooting"
+    ],
+    "resolved_keywords": [
+      "cloud storage",
+      "authentication",
+      "password reset",
+      "identity verification",
+      "troubleshooting"
+    ],
+    "cancelled_keywords": [
+      "cache",
+      "cookies",
+      "software update"
+    ]
+  },
+  {
+    "conversation_id": "1fce306011924682b42f648610719e4c",
+    "agent_processing_keywords": [
+      "add-on usage problems",
+      "international calling plan",
+      "account setup"
+    ],
+    "resolved_keywords": [
+      "add-on usage problems",
+      "international calling plan",
+      "account setup"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "1ff3c3529f3f47a8b0c55b518a83134e",
+    "agent_processing_keywords": [
+      "warranty status verification",
+      "replacement offer",
+      "refund offer",
+      "replacement order processing",
+      "delivery time notification",
+      "discount offer"
+    ],
+    "resolved_keywords": [
+      "screen protector replacement"
+    ],
+    "cancelled_keywords": [
+      "refund"
+    ]
+  },
+  {
+    "conversation_id": "202940c973f447ebaf79b7fa47b2b91a",
+    "agent_processing_keywords": [
+      "identity verification",
+      "device eligibility check",
+      "plan upgrade offer",
+      "device purchase offer",
+      "discount application",
+      "order processing",
+      "shipment confirmation"
+    ],
+    "resolved_keywords": [
+      "plan upgrade",
+      "device purchase",
+      "order processing",
+      "shipment"
+    ],
+    "cancelled_keywords": [
+      "trade-in",
+      "device ineligibility"
+    ]
+  },
+  {
+    "conversation_id": "20f2e54426e44ed98f6ce58b88f2b6ac",
+    "agent_processing_keywords": [
+      "device type request",
+      "software version request",
+      "hold for verification",
+      "configuration issue identification",
+      "network interference identification",
+      "factory reset instruction",
+      "private network settings check",
+      "router configuration adjustment",
+      "router settings access steps",
+      "manufacturer contact suggestion",
+      "callback offer"
+    ],
+    "resolved_keywords": [
+      "factory reset",
+      "private network",
+      "router settings"
+    ],
+    "cancelled_keywords": [
+      "configuration",
+      "interference",
+      "battery drain",
+      "poor performance"
+    ]
+  },
+  {
+    "conversation_id": "212ea83f62e148b99ecd13901ffcea36",
+    "agent_processing_keywords": [
+      "device setup details",
+      "troubleshooting steps",
+      "checking device pairings",
+      "resetting the smart speaker",
+      "verify Wi-Fi connection",
+      "pair the device via the Sonos app",
+      "reset the speaker to factory settings",
+      "factory reset"
+    ],
+    "resolved_keywords": [
+      "smart speaker",
+      "connectivity",
+      "Wi-Fi",
+      "Sonos app",
+      "factory reset",
+      "pairing",
+      "music playback"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "216784928efd4af0b0803dc7110df46b",
+    "agent_processing_keywords": [
+      "software update",
+      "factory reset",
+      "physical damage assessment",
+      "technical support transfer",
+      "account status verification",
+      "hardware repair assessment"
+    ],
+    "resolved_keywords": [
+      "technical support transfer"
+    ],
+    "cancelled_keywords": [
+      "software update",
+      "factory reset",
+      "physical damage assessment",
+      "hardware repair assessment"
+    ]
+  },
+  {
+    "conversation_id": "22193c13e5d34fe4bcd0e09c948e0753",
+    "agent_processing_keywords": [
+      "identity verification",
+      "network status check",
+      "device restart",
+      "billing discount"
+    ],
+    "resolved_keywords": [
+      "billing discount"
+    ],
+    "cancelled_keywords": [
+      "network outage",
+      "connectivity loss",
+      "device restart"
+    ]
+  },
+  {
+    "conversation_id": "222acf5de8b840bebdc0d406e53370c7",
+    "agent_processing_keywords": [
+      "identity verification",
+      "service suspension",
+      "replacement device"
+    ],
+    "resolved_keywords": [
+      "lost device",
+      "stolen device",
+      "service suspension",
+      "replacement device"
+    ],
+    "cancelled_keywords": [
+      "claim processing"
+    ]
+  },
+  {
+    "conversation_id": "22642b97509e4e7bb10dea539e32c827",
+    "agent_processing_keywords": [
+      "identity verification",
+      "union mobile security app download",
+      "malware scan",
+      "device security tips"
+    ],
+    "resolved_keywords": [
+      "mobile device security"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "22a393455c53461782d0d88c79beb21c",
+    "agent_processing_keywords": [
+      "identity verification",
+      "plan upgrade",
+      "international calling configuration"
+    ],
+    "resolved_keywords": [
+      "premium global travel",
+      "international calling rates"
+    ],
+    "cancelled_keywords": [
+      "global roving",
+      "data limit"
+    ]
+  },
+  {
+    "conversation_id": "22ccc28b979c4f318a548a4c783031ce",
+    "agent_processing_keywords": [
+      "identity verification",
+      "device restart",
+      "account status check",
+      "technical team escalation",
+      "complimentary month",
+      "bill discount"
+    ],
+    "resolved_keywords": [
+      "complimentary month",
+      "bill discount"
+    ],
+    "cancelled_keywords": [
+      "On Demand service",
+      "connectivity issues",
+      "technical team"
+    ]
+  },
+  {
+    "conversation_id": "2339f338b5b048a584e8031fd343e66e",
+    "agent_processing_keywords": [
+      "account details",
+      "device information",
+      "router failure",
+      "technician visit"
+    ],
+    "resolved_keywords": [
+      "internet connection",
+      "router",
+      "service restoration"
+    ],
+    "cancelled_keywords": [
+      "appointment"
+    ]
+  },
+  {
+    "conversation_id": "23930fe154c344f6bc7af67c2db0484b",
+    "agent_processing_keywords": [
+      "device model request",
+      "software version request",
+      "software update",
+      "network settings reset",
+      "location services toggle",
+      "maps app reinstall"
+    ],
+    "resolved_keywords": [
+      "location tracking"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "239613a972924315a3e22661e5579099",
+    "agent_processing_keywords": [
+      "account identity verification",
+      "account PIN request",
+      "plan review",
+      "usage inquiry",
+      "data settings guidance"
+    ],
+    "resolved_keywords": [
+      "account identity verification",
+      "data usage"
+    ],
+    "cancelled_keywords": [
+      "plan verification",
+      "new device"
+    ]
+  },
+  {
+    "conversation_id": "23cc9d81963d4097a8f12ebd070d9c86",
+    "agent_processing_keywords": [
+      "identity verification",
+      "data usage check",
+      "plan change",
+      "resolution confirmation"
+    ],
+    "resolved_keywords": [
+      "data throttling"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "24f2ac089f1d45b299122deffb86585d",
+    "agent_processing_keywords": [
+      "identity verification",
+      "network status check",
+      "technical support transfer"
+    ],
+    "resolved_keywords": [
+      "connection delays"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "2523b0daa03644f298f0ac2205c85e08",
+    "agent_processing_keywords": [
+      "order verification",
+      "replacement offer",
+      "discount application",
+      "replacement processing"
+    ],
+    "resolved_keywords": [
+      "phone case",
+      "compatibility",
+      "replacement",
+      "discount"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "25cf082e30954d5db6eb6bb10b191eeb",
+    "agent_processing_keywords": [
+      "identity verification",
+      "account information",
+      "store visit",
+      "valid id"
+    ],
+    "resolved_keywords": [
+      "identity verification"
+    ],
+    "cancelled_keywords": [
+      "account information",
+      "store visit",
+      "valid id"
+    ]
+  },
+  {
+    "conversation_id": "25fa69051fdc45598414ff0f9f70202a",
+    "agent_processing_keywords": [
+      "outlook app synchronization issue identification",
+      "outlook app disable and re-enable",
+      "sync settings reset",
+      "escalation to technical support",
+      "web version recommendation"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "synchronization issue",
+      "outlook app conflict",
+      "device sync failure"
+    ]
+  },
+  {
+    "conversation_id": "260a501155054d6d9fbc32532665006e",
+    "agent_processing_keywords": [
+      "background apps identification",
+      "settings guidance"
+    ],
+    "resolved_keywords": [
+      "data usage"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "263949202e9a4b92b782824b52354736",
+    "agent_processing_keywords": [
+      "troubleshooting steps",
+      "restart",
+      "headphones",
+      "transfer to technical support"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "device issue",
+      "restart",
+      "headphones"
+    ]
+  },
+  {
+    "conversation_id": "267cbe4c6f84494e8eb4d8412803c03a",
+    "agent_processing_keywords": [
+      "identity verification",
+      "plan configuration",
+      "device configuration",
+      "activation confirmation"
+    ],
+    "resolved_keywords": [
+      "basic plan",
+      "500MB data",
+      "device discount",
+      "activation"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "26bf8b3fefaf42588463c877571f1f34",
+    "agent_processing_keywords": [
+      "geofencing malfunction",
+      "thermostat model request",
+      "software version request",
+      "troubleshooting guidance",
+      "thermostat restart",
+      "location services verification",
+      "geofencing disable and re-enable",
+      "geofencing test",
+      "geofencing confirmation",
+      "apology",
+      "further assistance offer",
+      "call closure"
+    ],
+    "resolved_keywords": [
+      "geofencing malfunction"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "276ef9847b6b4cec8e932046d925dcdc",
+    "agent_processing_keywords": [
+      "identity verification",
+      "billing address verification",
+      "phone number verification",
+      "data limit adjustment"
+    ],
+    "resolved_keywords": [
+      "data limit adjustment"
+    ],
+    "cancelled_keywords": [
+      "identity verification"
+    ]
+  },
+  {
+    "conversation_id": "277144d249a84fedb5cebc70a797c7ae",
+    "agent_processing_keywords": [
+      "account verification",
+      "call forwarding",
+      "technical support"
+    ],
+    "resolved_keywords": [
+      "call forwarding"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "279ff725c5d74ea28e96de68082ba074",
+    "agent_processing_keywords": [
+      "device model check",
+      "software version check",
+      "local signal strength verification",
+      "signal booster offer",
+      "device delivery confirmation",
+      "device reboot advice",
+      "call closure"
+    ],
+    "resolved_keywords": [
+      "weak signal"
+    ],
+    "cancelled_keywords": [
+      "area coverage"
+    ]
+  },
+  {
+    "conversation_id": "27a1f07e2e574d6bb605692aa1a280b7",
+    "agent_processing_keywords": [
+      "wi-fi encryption",
+      "virtual private network",
+      "mobile data",
+      "antivirus software",
+      "biometric authentication"
+    ],
+    "resolved_keywords": [
+      "wi-fi encryption",
+      "virtual private network"
+    ],
+    "cancelled_keywords": [
+      "mobile data",
+      "antivirus software",
+      "biometric authentication"
+    ]
+  },
+  {
+    "conversation_id": "27cc61b08b3d42e597198638883c857d",
+    "agent_processing_keywords": [
+      "identity verification",
+      "security layer addition"
+    ],
+    "resolved_keywords": [
+      "security verification",
+      "phishing"
+    ],
+    "cancelled_keywords": [
+      "billing information"
+    ]
+  },
+  {
+    "conversation_id": "27e98981efc14d66ade36fcd8293b0c0",
+    "agent_processing_keywords": [
+      "identity verification",
+      "data pack",
+      "plan upgrade",
+      "data add-on"
+    ],
+    "resolved_keywords": [
+      "data pack"
+    ],
+    "cancelled_keywords": [
+      "plan upgrade",
+      "data add-on"
+    ]
+  },
+  {
+    "conversation_id": "27f145064eb9426b9689d290dcba84bc",
+    "agent_processing_keywords": [
+      "smart home connectivity troubleshooting",
+      "august door lock reset"
+    ],
+    "resolved_keywords": [
+      "smart home connectivity failure"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "286b1407fec74fcfafce41274b153837",
+    "agent_processing_keywords": [
+      "device type inquiry",
+      "troubleshooting steps request",
+      "restart suggestion",
+      "network settings reset suggestion",
+      "escalation to technical support"
+    ],
+    "resolved_keywords": [
+      "device issue"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "288a6213af6548a8953d2155d6b2d8ee",
+    "agent_processing_keywords": [
+      "device model request",
+      "troubleshooting steps request",
+      "compatibility issue identification",
+      "transfer to specialized support team"
+    ],
+    "resolved_keywords": [
+      "device incompatibility"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "2923b0486ca9477bb6d57f35bc5b26b0",
+    "agent_processing_keywords": [
+      "account verification",
+      "escalation to engineering",
+      "troubleshooting steps",
+      "reference note"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "cybersecurity",
+      "malware",
+      "account settings"
+    ]
+  },
+  {
+    "conversation_id": "2a28e83aaaca4ec9bdcf32df152685b9",
+    "agent_processing_keywords": [
+      "identity verification",
+      "data usage check",
+      "plan upgrade offer"
+    ],
+    "resolved_keywords": [
+      "identity verification",
+      "streaming plan"
+    ],
+    "cancelled_keywords": [
+      "data usage"
+    ]
+  },
+  {
+    "conversation_id": "2a87ef9a26e7449d84edd5272071d5ab",
+    "agent_processing_keywords": [
+      "identity verification",
+      "network status check",
+      "software update",
+      "network mode switch",
+      "network settings reset",
+      "network booster",
+      "data boost",
+      "bill discount",
+      "escalation to engineering",
+      "transfer to support line"
+    ],
+    "resolved_keywords": [
+      "device insurance",
+      "accidental damage coverage",
+      "claim submission"
+    ],
+    "cancelled_keywords": [
+      "screen damage"
+    ]
+  },
+  {
+    "conversation_id": "2afb5f004487488b9e45f6a175fd9b57",
+    "agent_processing_keywords": [
+      "account details request",
+      "device information request",
+      "international roaming enablement",
+      "network settings reset",
+      "power cycle instruction",
+      "escalation to technical support"
+    ],
+    "resolved_keywords": [
+      "international roaming",
+      "network settings"
+    ],
+    "cancelled_keywords": [
+      "no connection",
+      "connectivity issues"
+    ]
+  },
+  {
+    "conversation_id": "2b4195d2cdae411da6d871de7769dfa7",
+    "agent_processing_keywords": [
+      "identity verification",
+      "plan migration"
+    ],
+    "resolved_keywords": [
+      "data throttling",
+      "slow data speeds"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "2c70628ba95941ffa2a5eb2b56ca78db",
+    "agent_processing_keywords": [
+      "identity verification",
+      "gps location",
+      "remote lock",
+      "remote wipe"
+    ],
+    "resolved_keywords": [
+      "lost device"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "2dac695419134aa795cad4d83bfe1754",
+    "agent_processing_keywords": [
+      "identity verification",
+      "business account status check",
+      "plan explanation",
+      "promotion offer",
+      "device specification review",
+      "device purchase assistance",
+      "survey link provision"
+    ],
+    "resolved_keywords": [
+      "business account",
+      "iPhone 13 Pro",
+      "device purchase",
+      "promotion",
+      "auto-pay"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "2f8d0fb007c5433791d9078bf52cef90",
+    "agent_processing_keywords": [
+      "identity verification",
+      "plan selection",
+      "plan addition"
+    ],
+    "resolved_keywords": [
+      "international sms"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "31bf7435679e459bb409ed260f58e6af",
+    "agent_processing_keywords": [
+      "identity verification",
+      "device restart",
+      "escalation to engineering",
+      "support ticket creation"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "mobile wallet linking"
+    ]
+  },
+  {
+    "conversation_id": "323c3034951049a8a928607d72f053c6",
+    "agent_processing_keywords": [
+      "device details request",
+      "bluetooth enablement suggestion",
+      "bluetooth reset",
+      "os update inquiry",
+      "os rollback suggestion",
+      "restart suggestion",
+      "hardware issue identification",
+      "imei request",
+      "escalation to technical support"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "bluetooth pairing",
+      "bluetooth reset",
+      "os update",
+      "restart",
+      "hardware issue",
+      "imei request"
+    ]
+  },
+  {
+    "conversation_id": "33398e28a47c4cb28dcaea8661c91aa0",
+    "agent_processing_keywords": [
+      "identity verification",
+      "charging",
+      "hardware issue",
+      "transfer"
+    ],
+    "resolved_keywords": [
+      "transfer"
+    ],
+    "cancelled_keywords": [
+      "charging",
+      "hardware issue"
+    ]
+  },
+  {
+    "conversation_id": "340b34d192a94cef95b9a0002b7a66c3",
+    "agent_processing_keywords": [
+      "repair process explanation",
+      "coverage details explanation",
+      "expedited shipping offer",
+      "transfer to sales team"
+    ],
+    "resolved_keywords": [
+      "repair process",
+      "coverage details",
+      "expedited shipping"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "34671ca1077747d89ef4ca81da51b46b",
+    "agent_processing_keywords": [
+      "identity verification",
+      "network status check",
+      "software update",
+      "network mode switch",
+      "network settings reset",
+      "network booster",
+      "data boost",
+      "bill discount",
+      "escalation to engineering",
+      "transfer to support line"
+    ],
+    "resolved_keywords": [
+      "premium plan",
+      "roaming data usage",
+      "network settings"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "35e15dd2d1594ec595f63ec05e9e6cce",
+    "agent_processing_keywords": [
+      "identity verification",
+      "incompatible device check",
+      "alternative product offer",
+      "order processing"
+    ],
+    "resolved_keywords": [
+      "phone case"
+    ],
+    "cancelled_keywords": [
+      "Xiaomi Redmi Note 9 Pro"
+    ]
+  },
+  {
+    "conversation_id": "3763308cb5784e72a702fd973549042f",
+    "agent_processing_keywords": [
+      "account verification",
+      "compatibility check",
+      "iot feature activation",
+      "app download guidance",
+      "setup verification"
+    ],
+    "resolved_keywords": [
+      "iot integration",
+      "nest thermostat",
+      "philips hue bulbs",
+      "device setup",
+      "account activation"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "37b9f850ad1246758aa65dfa7d7e3f58",
+    "agent_processing_keywords": [
+      "antivirus software",
+      "vpn service",
+      "setup instructions"
+    ],
+    "resolved_keywords": [
+      "antivirus software",
+      "vpn service",
+      "setup instructions"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "37db76c6b68d499ba7b607da81cab89d",
+    "agent_processing_keywords": [
+      "account verification",
+      "safe mode restart",
+      "uninstall apps",
+      "factory reset",
+      "data backup",
+      "support article"
+    ],
+    "resolved_keywords": [
+      "device software"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "38f48136ec454624879d0f50283b6385",
+    "agent_processing_keywords": [
+      "device details request",
+      "connection details request",
+      "troubleshooting guidance",
+      "account status verification",
+      "signal boost deployment",
+      "escalation to technical team",
+      "complimentary service offer"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "gaming disconnections",
+      "signal boost",
+      "escalation",
+      "complimentary service"
+    ]
+  },
+  {
+    "conversation_id": "39448a71feb845c08a66e8cb4a6fe263",
+    "agent_processing_keywords": [
+      "thermostat settings adjustment",
+      "transfer to technical support"
+    ],
+    "resolved_keywords": [
+      "thermostat settings adjustment"
+    ],
+    "cancelled_keywords": [
+      "air quality changes"
+    ]
+  },
+  {
+    "conversation_id": "3984122474024cef8508a62c8ecedad4",
+    "agent_processing_keywords": [
+      "identity verification",
+      "account verification",
+      "call waiting",
+      "phone settings",
+      "troubleshooting",
+      "escalation to technical support"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "account verification",
+      "call waiting",
+      "phone settings",
+      "troubleshooting"
+    ]
+  },
+  {
+    "conversation_id": "39bbcd2ee25149ecb77f15bddf425492",
+    "agent_processing_keywords": [
+      "international calling rate information",
+      "discount plan availability",
+      "loyalty program enrollment",
+      "call connectivity confirmation",
+      "post-call survey request"
+    ],
+    "resolved_keywords": [
+      "international calling rate information",
+      "call connectivity confirmation"
+    ],
+    "cancelled_keywords": [
+      "discount plan availability",
+      "loyalty program enrollment",
+      "post-call survey request"
+    ]
+  },
+  {
+    "conversation_id": "39f5e50805414108a84c4f0ad4836359",
+    "agent_processing_keywords": [
+      "identity verification",
+      "account status check",
+      "escalation to engineering",
+      "bill delivery",
+      "complimentary month of service"
+    ],
+    "resolved_keywords": [
+      "complimentary month of service"
+    ],
+    "cancelled_keywords": [
+      "unresolved issue",
+      "account check",
+      "escalation",
+      "technical team",
+      "bill",
+      "complimentary month of service"
+    ]
+  },
+  {
+    "conversation_id": "3cb5ba0fb1d24945b11c8865a7b51056",
+    "agent_processing_keywords": [
+      "restart tablet",
+      "software update",
+      "connection verification",
+      "replacement set"
+    ],
+    "resolved_keywords": [
+      "tablet keyboard",
+      "mouse",
+      "replacement set"
+    ],
+    "cancelled_keywords": [
+      "connection"
+    ]
+  },
+  {
+    "conversation_id": "3cd8067a996b420fb0836f426d445259",
+    "agent_processing_keywords": [
+      "device model request",
+      "error details request",
+      "safe mode restart",
+      "software update check",
+      "remote access offer",
+      "file deletion",
+      "device restart",
+      "hardware diagnosis",
+      "store visit advice"
+    ],
+    "resolved_keywords": [
+      "device malfunction"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "3d89614ac4cc4523bd332a08351cbe9b",
+    "agent_processing_keywords": [
+      "identity verification",
+      "network status check",
+      "software update",
+      "network settings reset"
+    ],
+    "resolved_keywords": [
+      "iot device"
+    ],
+    "cancelled_keywords": [
+      "troubleshooting",
+      "network connectivity"
+    ]
+  },
+  {
+    "conversation_id": "3d937b5043e84fc49aa4739bdd3a3fd4",
+    "agent_processing_keywords": [
+      "power cycle",
+      "device model request",
+      "software version request",
+      "account data verification",
+      "plan upgrade offer",
+      "contract renewal requirement",
+      "plan upgrade",
+      "contract renewal",
+      "technical team escalation"
+    ],
+    "resolved_keywords": [
+      "data connectivity",
+      "data plan",
+      "plan upgrade",
+      "contract renewal"
+    ],
+    "cancelled_keywords": [
+      "technical team"
+    ]
+  },
+  {
+    "conversation_id": "3f78cf405131419896af50863cd6064e",
+    "agent_processing_keywords": [
+      "transfer to technical support"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "data connection"
+    ]
+  },
+  {
+    "conversation_id": "4006c49e6f8a4c60814e058782c80e5e",
+    "agent_processing_keywords": [
+      "identity verification",
+      "usage statement offer",
+      "escalation to data specialist"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "usage statement"
+    ]
+  },
+  {
+    "conversation_id": "409a46b2999749a08525a4ae52d5b4a9",
+    "agent_processing_keywords": [
+      "identity verification",
+      "network status check",
+      "software update",
+      "transfer to support line"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "data issue"
+    ]
+  },
+  {
+    "conversation_id": "410327a77db547f280cfb133c37aa378",
+    "agent_processing_keywords": [
+      "device model request",
+      "software version request",
+      "restart instruction",
+      "account PIN verification",
+      "account status check",
+      "bluetooth settings guidance",
+      "bluetooth enablement instruction",
+      "device pairing instruction"
+    ],
+    "resolved_keywords": [
+      "smartwatch connectivity"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "421071fbe1a04bcaba7a71cbb94299a0",
+    "agent_processing_keywords": [
+      "account verification",
+      "data settings reset"
+    ],
+    "resolved_keywords": [
+      "data connection"
+    ],
+    "cancelled_keywords": [
+      "streaming",
+      "Unlimited Data plan",
+      "troubleshooting"
+    ]
+  },
+  {
+    "conversation_id": "42584fb270b04057bb98490e2ff50c50",
+    "agent_processing_keywords": [
+      "identity verification",
+      "network status check",
+      "software update",
+      "network mode switch",
+      "network settings reset",
+      "network booster",
+      "data boost",
+      "bill discount",
+      "escalation to engineering",
+      "transfer to support line"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "phone stand",
+      "troubleshooting",
+      "loose screws",
+      "technical support",
+      "transfer"
+    ]
+  },
+  {
+    "conversation_id": "42df553822aa4136a6d22f7b436b40cd",
+    "agent_processing_keywords": [
+      "identity verification",
+      "diabetes explanation",
+      "doctor appointment scheduling",
+      "lifestyle changes advice"
+    ],
+    "resolved_keywords": [
+      "diabetes explanation",
+      "doctor appointment scheduling",
+      "lifestyle changes advice"
+    ],
+    "cancelled_keywords": [
+      "identity verification"
+    ]
+  },
+  {
+    "conversation_id": "4599eaf11b34481e893bb982396f1943",
+    "agent_processing_keywords": [
+      "identity verification",
+      "password reset",
+      "password change"
+    ],
+    "resolved_keywords": [
+      "password reset",
+      "password change"
+    ],
+    "cancelled_keywords": [
+      "account PIN",
+      "social security number"
+    ]
+  },
+  {
+    "conversation_id": "45edf3cce0144c7f9598594cbe3a00b0",
+    "agent_processing_keywords": [
+      "identity verification",
+      "device upgrade",
+      "order processing",
+      "shipping address",
+      "billing information",
+      "terms and conditions"
+    ],
+    "resolved_keywords": [
+      "device upgrade",
+      "order processing",
+      "shipping address",
+      "billing information",
+      "terms and conditions"
+    ],
+    "cancelled_keywords": [
+      "Unlimited Plan"
+    ]
+  },
+  {
+    "conversation_id": "464f3dcabb224f0cb5a83de0df80a77a",
+    "agent_processing_keywords": [
+      "account details verification",
+      "plan change confirmation",
+      "business pro plan offer",
+      "device recommendation",
+      "order processing",
+      "plan activation"
+    ],
+    "resolved_keywords": [
+      "business pro plan",
+      "5000 minutes",
+      "unlimited texts",
+      "10gb data",
+      "samsung galaxy s22 ultra",
+      "5g connectivity",
+      "plan activation"
+    ],
+    "cancelled_keywords": [
+      "account pin",
+      "credit card verification"
+    ]
+  },
+  {
+    "conversation_id": "469345b83bcb4688935b77c15c8a8723",
+    "agent_processing_keywords": [
+      "device model request",
+      "software update check",
+      "authorized service center referral",
+      "feedback offer",
+      "identity verification offer"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "speaker",
+      "microphone",
+      "hardware",
+      "software update",
+      "troubleshooting"
+    ]
+  },
+  {
+    "conversation_id": "475c1c4e40384fb896870b425f430a0a",
+    "agent_processing_keywords": [
+      "personal hotspot troubleshooting",
+      "software update",
+      "replacement phone order"
+    ],
+    "resolved_keywords": [
+      "personal hotspot troubleshooting"
+    ],
+    "cancelled_keywords": [
+      "software update",
+      "replacement phone order"
+    ]
+  },
+  {
+    "conversation_id": "4854582425fe43c79dcab03f5ff557e5",
+    "agent_processing_keywords": [
+      "factory reset",
+      "new password creation",
+      "firmware update",
+      "software update"
+    ],
+    "resolved_keywords": [
+      "unauthorized access",
+      "unexpected changes",
+      "security breach"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "486318c18a754ff7b78ef0b96d38540b",
+    "agent_processing_keywords": [
+      "software update verification",
+      "restart suggestion",
+      "pre-installed apps deletion",
+      "opt feature recommendation",
+      "hardware issue determination",
+      "transfer to technical support",
+      "website chat service redirection"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "storage"
+    ]
+  },
+  {
+    "conversation_id": "491000941a3c4825beed9ad79d217884",
+    "agent_processing_keywords": [
+      "identity verification",
+      "transfer to support line"
+    ],
+    "resolved_keywords": [
+      "international data plan"
+    ],
+    "cancelled_keywords": [
+      "account removal"
+    ]
+  },
+  {
+    "conversation_id": "4a9dff9e2c854a25bec0ae17f4e8f249",
+    "agent_processing_keywords": [
+      "identity verification",
+      "data usage check",
+      "plan upgrade",
+      "plan switch"
+    ],
+    "resolved_keywords": [
+      "slow speeds"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "4bac8f112f3e4fbbb63e1a75c5d2b03e",
+    "agent_processing_keywords": [
+      "account number request",
+      "location request",
+      "deals identification",
+      "offers identification",
+      "coupon delivery",
+      "discount validity confirmation",
+      "delivery preference request",
+      "interaction closure"
+    ],
+    "resolved_keywords": [
+      "deals",
+      "offers",
+      "coupon",
+      "discount"
+    ],
+    "cancelled_keywords": [
+      "account number",
+      "location",
+      "email",
+      "text"
+    ]
+  },
+  {
+    "conversation_id": "4bdedb9e1b294fc39b47e169d017a3d9",
+    "agent_processing_keywords": [
+      "identity verification",
+      "plan options review",
+      "plan upgrade offer",
+      "prorated credit application",
+      "text message notification"
+    ],
+    "resolved_keywords": [
+      "mobile plan upgrade",
+      "prorated credit",
+      "data limit increase",
+      "speed upgrade",
+      "text message notification"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "4bf223bd657643aa8cc47f2d4156ffd1",
+    "agent_processing_keywords": [
+      "identity verification",
+      "software update check",
+      "troubleshooting steps",
+      "transfer to support line"
+    ],
+    "resolved_keywords": [
+      "email configuration"
+    ],
+    "cancelled_keywords": [
+      "calendar synchronization"
+    ]
+  },
+  {
+    "conversation_id": "4c23d2b0df494721a9a7ac815974ea14",
+    "agent_processing_keywords": [
+      "identity verification",
+      "account access issue resolution",
+      "app download guidance"
+    ],
+    "resolved_keywords": [
+      "identity verification",
+      "account access",
+      "app download"
+    ],
+    "cancelled_keywords": [
+      "health and fitness apps",
+      "troubleshooting"
+    ]
+  },
+  {
+    "conversation_id": "503776f475a846988ac5e9add90e23c9",
+    "agent_processing_keywords": [
+      "manual reconnection",
+      "transfer to support line"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "connectivity"
+    ]
+  },
+  {
+    "conversation_id": "5170d3b1714b49998e247b2378d2bafe",
+    "agent_processing_keywords": [
+      "identity verification",
+      "password reset",
+      "access issue"
+    ],
+    "resolved_keywords": [
+      "incorrect password",
+      "password reset"
+    ],
+    "cancelled_keywords": [
+      "access issue"
+    ]
+  },
+  {
+    "conversation_id": "528be72205234b81b70984c368ce38c3",
+    "agent_processing_keywords": [
+      "identity verification",
+      "account data limits check",
+      "data allocation correction",
+      "signal boost"
+    ],
+    "resolved_keywords": [
+      "data allocation",
+      "signal boost"
+    ],
+    "cancelled_keywords": [
+      "dropped calls"
+    ]
+  },
+  {
+    "conversation_id": "52aea877f1334004a15d2d79a2c0fa91",
+    "agent_processing_keywords": [
+      "device details request",
+      "troubleshooting steps",
+      "restart device",
+      "account update",
+      "network settings reset",
+      "escalation to technical team",
+      "follow-up notification",
+      "call closure",
+      "interruption",
+      "rephrase request",
+      "calm down",
+      "transfer to supervisor"
+    ],
+    "resolved_keywords": [
+      "account update",
+      "network settings reset"
+    ],
+    "cancelled_keywords": [
+      "restart device",
+      "escalation to technical team",
+      "interruption",
+      "rephrase request",
+      "calm down",
+      "transfer to supervisor"
+    ]
+  },
+  {
+    "conversation_id": "52e8f1fb187447429324970decfc28dd",
+    "agent_processing_keywords": [
+      "transfer to technical support"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "virtual assistant misinterpretation"
+    ]
+  },
+  {
+    "conversation_id": "531741c4e0fb41a9ac78893d01ee883d",
+    "agent_processing_keywords": [
+      "identity verification",
+      "battery replacement",
+      "technician appointment",
+      "social security number",
+      "Thursday morning"
+    ],
+    "resolved_keywords": [
+      "battery replacement"
+    ],
+    "cancelled_keywords": [
+      "social security number",
+      "Thursday morning"
+    ]
+  },
+  {
+    "conversation_id": "53fad991ef5742bc89abd0f46e91249b",
+    "agent_processing_keywords": [
+      "power source verification",
+      "thermostat restart",
+      "account details request",
+      "device model request",
+      "connection issue identification",
+      "remote reset attempt",
+      "escalation to technical support",
+      "call disconnection",
+      "callback instruction"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "thermostat connectivity failure"
+    ]
+  },
+  {
+    "conversation_id": "541b58dcba3c48d196b488ba6a0f8991",
+    "agent_processing_keywords": [
+      "low latency",
+      "video calls",
+      "phone settings",
+      "network optimization",
+      "connection quality"
+    ],
+    "resolved_keywords": [
+      "low latency",
+      "video calls",
+      "phone settings",
+      "network optimization",
+      "connection quality"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "5650b8a8dc254242b1988cb4038745f0",
+    "agent_processing_keywords": [
+      "device model request",
+      "software version request",
+      "cache clearing suggestion",
+      "data clearing suggestion",
+      "factory reset suggestion",
+      "hardware repair explanation",
+      "transfer to repair team"
+    ],
+    "resolved_keywords": [
+      "phone issues",
+      "software update",
+      "cache",
+      "data",
+      "factory reset",
+      "MEID",
+      "hardware repair",
+      "replacement"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "578141095110436ea30423700b72ede5",
+    "agent_processing_keywords": [
+      "identity verification",
+      "screen protector replacement",
+      "discount application",
+      "accessory selection",
+      "order processing"
+    ],
+    "resolved_keywords": [
+      "screen protector",
+      "replacement",
+      "discount",
+      "clear case"
+    ],
+    "cancelled_keywords": [
+      "leather case"
+    ]
+  },
+  {
+    "conversation_id": "57b1c4866c1944edb858c3098b0ccc61",
+    "agent_processing_keywords": [
+      "software update",
+      "transfer to support line"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "gaming",
+      "performance",
+      "troubleshooting"
+    ]
+  },
+  {
+    "conversation_id": "5a7a914d994d41389d25bf7da447c45c",
+    "agent_processing_keywords": [
+      "identity verification",
+      "plan optimization",
+      "data usage",
+      "streaming",
+      "gaming",
+      "overage charges",
+      "1TB",
+      "discount"
+    ],
+    "resolved_keywords": [
+      "plan optimization",
+      "data usage",
+      "streaming",
+      "gaming",
+      "overage charges",
+      "1TB",
+      "discount"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "5d77caaed53d4f5d8b39799c764cef8c",
+    "agent_processing_keywords": [
+      "identity verification",
+      "billing error identification",
+      "refund processing"
+    ],
+    "resolved_keywords": [
+      "incorrect charge",
+      "refund"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "5ef9a8cc45244a60b5726584e0d25e33",
+    "agent_processing_keywords": [
+      "device details request",
+      "firmware update",
+      "iot security scan",
+      "thermostat compatibility check",
+      "product recommendation",
+      "product addition",
+      "shipment confirmation"
+    ],
+    "resolved_keywords": [
+      "iot security concerns",
+      "compatibility concerns"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "5fe8b80d943c4dc78fc8c11680b53c7e",
+    "agent_processing_keywords": [
+      "identity verification",
+      "plan configuration check",
+      "troubleshooting steps",
+      "transfer to technical support"
+    ],
+    "resolved_keywords": [
+      "data connectivity"
+    ],
+    "cancelled_keywords": [
+      "plan settings",
+      "network settings"
+    ]
+  },
+  {
+    "conversation_id": "614f0b3c308a4907ac8fb7b24ceffb06",
+    "agent_processing_keywords": [
+      "identity verification",
+      "device restart",
+      "software update",
+      "network issue",
+      "transfer to network support"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "device restart",
+      "software update",
+      "network issue"
+    ]
+  },
+  {
+    "conversation_id": "631da720e1be48029ddf9d8cc8c3d224",
+    "agent_processing_keywords": [
+      "identity verification",
+      "plan offer"
+    ],
+    "resolved_keywords": [
+      "iot device management"
+    ],
+    "cancelled_keywords": [
+      "plan activation"
+    ]
+  },
+  {
+    "conversation_id": "63559561f2f34d31bae05988c212c669",
+    "agent_processing_keywords": [
+      "identity verification",
+      "network status check",
+      "software update",
+      "network mode switch",
+      "network settings reset",
+      "network booster",
+      "data boost",
+      "bill discount",
+      "escalation to engineering",
+      "transfer to support line"
+    ],
+    "resolved_keywords": [
+      "bluetooth",
+      "connectivity",
+      "earbuds",
+      "laptop",
+      "firmware",
+      "troubleshooting",
+      "reset",
+      "led light"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "641ccf6fb7234a7699c2e2c927377c8b",
+    "agent_processing_keywords": [
+      "router restart",
+      "software update",
+      "internet speed test",
+      "account check",
+      "server status",
+      "premium subscription"
+    ],
+    "resolved_keywords": [
+      "cloud gaming",
+      "premium subscription"
+    ],
+    "cancelled_keywords": [
+      "router restart",
+      "software update",
+      "internet speed test",
+      "account check",
+      "server status"
+    ]
+  },
+  {
+    "conversation_id": "667b6b19f0db44449b773bc340c782e4",
+    "agent_processing_keywords": [
+      "identity verification",
+      "account removal",
+      "signal reset"
+    ],
+    "resolved_keywords": [
+      "connectivity"
+    ],
+    "cancelled_keywords": [
+      "account removal"
+    ]
+  },
+  {
+    "conversation_id": "680c0227727443c4a0fb0c6b0a036a80",
+    "agent_processing_keywords": [
+      "transfer to support line"
+    ],
+    "resolved_keywords": [
+      "transfer"
+    ],
+    "cancelled_keywords": [
+      "upgrade",
+      "downgrade"
+    ]
+  },
+  {
+    "conversation_id": "692399b9d98c400e8f29a59d96016e6b",
+    "agent_processing_keywords": [
+      "payment cancellation",
+      "refund",
+      "store credit",
+      "escalation to engineering"
+    ],
+    "resolved_keywords": [
+      "payment cancellation"
+    ],
+    "cancelled_keywords": [
+      "refund",
+      "store credit",
+      "escalation to engineering"
+    ]
+  },
+  {
+    "conversation_id": "6a01793fe48a47f9a91eb7f78b3600ff",
+    "agent_processing_keywords": [
+      "malware identification",
+      "safe mode restart",
+      "antivirus scan",
+      "factory reset",
+      "data loss warning"
+    ],
+    "resolved_keywords": [
+      "malware",
+      "pop-ups"
+    ],
+    "cancelled_keywords": [
+      "safe mode",
+      "antivirus",
+      "factory reset",
+      "data backup"
+    ]
+  },
+  {
+    "conversation_id": "6b079f1b7f054d7aa47a46c371776e68",
+    "agent_processing_keywords": [
+      "api key creation",
+      "authentication instruction"
+    ],
+    "resolved_keywords": [
+      "integration",
+      "system configuration"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "6d3f9dbbb54f49de9fef0d1095ec2c5d",
+    "agent_processing_keywords": [
+      "billing information update",
+      "technical support transfer"
+    ],
+    "resolved_keywords": [
+      "billing information"
+    ],
+    "cancelled_keywords": [
+      "service interruption",
+      "device warranty",
+      "troubleshooting",
+      "replacement"
+    ]
+  },
+  {
+    "conversation_id": "6d8f77557ff34f9f8bcfd262d43ff201",
+    "agent_processing_keywords": [
+      "identity verification",
+      "new SIM card",
+      "spare SIM card",
+      "survey"
+    ],
+    "resolved_keywords": [
+      "new SIM card",
+      "spare SIM card"
+    ],
+    "cancelled_keywords": [
+      "survey"
+    ]
+  },
+  {
+    "conversation_id": "6db676a97e784af69822f8f4437c1f17",
+    "agent_processing_keywords": [
+      "account pin request",
+      "account status check",
+      "network disconnection instruction",
+      "escalation to technical support"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "connectivity issues",
+      "network configuration",
+      "account verification",
+      "escalation"
+    ]
+  },
+  {
+    "conversation_id": "6dcaa77a36324071b2772df05be96ffa",
+    "agent_processing_keywords": [
+      "device identification",
+      "browser change suggestion",
+      "device restart suggestion",
+      "mobile wallet reset guidance"
+    ],
+    "resolved_keywords": [
+      "mobile wallet reset"
+    ],
+    "cancelled_keywords": [
+      "connectivity issue",
+      "browser change",
+      "device restart"
+    ]
+  },
+  {
+    "conversation_id": "736d4d765916458c88721124f339c556",
+    "agent_processing_keywords": [
+      "identity verification",
+      "account review",
+      "replacement case offer",
+      "transfer to technical support"
+    ],
+    "resolved_keywords": [
+      "phone case",
+      "battery"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "7473caa6be1948d684b214b9a78d6219",
+    "agent_processing_keywords": [
+      "account status verification",
+      "subscription activity check",
+      "remote access request",
+      "device settings adjustment",
+      "VPN connection re-establishment",
+      "server issue identification",
+      "transfer to technical support"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "VPN connectivity issues"
+    ]
+  },
+  {
+    "conversation_id": "7482159fc6da4625a5e1279b6bc4f71d",
+    "agent_processing_keywords": [
+      "identity verification",
+      "international coverage check",
+      "transfer to international support team"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "international coverage"
+    ]
+  },
+  {
+    "conversation_id": "764566463dd94b1ea0ef50a9b5d913eb",
+    "agent_processing_keywords": [
+      "device details request",
+      "account information request",
+      "data limit increase approval",
+      "data-intensive features advice",
+      "escalation to technical support",
+      "response time notification",
+      "device restart advice",
+      "software update advice"
+    ],
+    "resolved_keywords": [
+      "data limit increase"
+    ],
+    "cancelled_keywords": [
+      "cloud music streaming buffering",
+      "dropped calls"
+    ]
+  },
+  {
+    "conversation_id": "77eb554a02514e68a224b0955bd4cf74",
+    "agent_processing_keywords": [
+      "identity verification",
+      "biometric setup",
+      "passcode creation",
+      "remote wipe activation",
+      "norton antivirus recommendation"
+    ],
+    "resolved_keywords": [
+      "biometric authentication",
+      "passcode",
+      "remote wipe",
+      "norton antivirus"
+    ],
+    "cancelled_keywords": [
+      "malware protection"
+    ]
+  },
+  {
+    "conversation_id": "783756d4cf1d41faa69c7752edc912d5",
+    "agent_processing_keywords": [
+      "identity verification",
+      "transfer to technical support"
+    ],
+    "resolved_keywords": [
+      "network configuration"
+    ],
+    "cancelled_keywords": [
+      "connection issues"
+    ]
+  },
+  {
+    "conversation_id": "7b1329fb78c2414b9f471cdcb9bc0706",
+    "agent_processing_keywords": [
+      "identity verification",
+      "network status check",
+      "software update",
+      "network mode switch",
+      "network settings reset",
+      "network booster",
+      "data boost",
+      "bill discount",
+      "escalation to engineering",
+      "transfer to support line"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "home internet",
+      "connectivity problems",
+      "router",
+      "technical support"
+    ]
+  },
+  {
+    "conversation_id": "7e6990652952476f84e36859846f9de6",
+    "agent_processing_keywords": [
+      "device restart",
+      "software update",
+      "account settings check",
+      "transfer to technical support"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "device restart",
+      "software update",
+      "account settings check"
+    ]
+  },
+  {
+    "conversation_id": "7e6adaf5023f4a37bc5206708e891834",
+    "agent_processing_keywords": [
+      "identity verification",
+      "content filtering check",
+      "network blocking identification",
+      "whitelisting"
+    ],
+    "resolved_keywords": [
+      "website access"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "7e91c4b92a3e44c69db397b3e7c6f444",
+    "agent_processing_keywords": [
+      "account verification",
+      "network status check",
+      "Wi-Fi advice",
+      "escalation to engineering"
+    ],
+    "resolved_keywords": [
+      "account verification"
+    ],
+    "cancelled_keywords": [
+      "connectivity issues",
+      "known outage",
+      "Wi-Fi",
+      "troubleshooting"
+    ]
+  },
+  {
+    "conversation_id": "7ed6aecf94b540b796e29964fbecba6d",
+    "agent_processing_keywords": [
+      "plan upgrade",
+      "plan offer",
+      "data conservation tips"
+    ],
+    "resolved_keywords": [
+      "plan upgrade"
+    ],
+    "cancelled_keywords": [
+      "data conservation tips"
+    ]
+  },
+  {
+    "conversation_id": "7f45c9435b514ffd8b1935fcd55dd5a7",
+    "agent_processing_keywords": [
+      "identity verification",
+      "device serial numbers request",
+      "network status check",
+      "firmware update",
+      "replacement adapter shipment",
+      "temporary adapter advice",
+      "order confirmation"
+    ],
+    "resolved_keywords": [
+      "outdated software",
+      "faulty network adapter",
+      "IoT edge computing connectivity issues"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "7f50d72162cc47a4930d0f604605e6a8",
+    "agent_processing_keywords": [
+      "identity verification",
+      "transfer to support line"
+    ],
+    "resolved_keywords": [
+      "voicemail settings"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "80b88229b40842268f1534856803fd4f",
+    "agent_processing_keywords": [
+      "identity verification",
+      "network status check",
+      "network settings reset",
+      "escalation to engineering",
+      "transfer to support line"
+    ],
+    "resolved_keywords": [
+      "vpn"
+    ],
+    "cancelled_keywords": [
+      "technical difficulties",
+      "servers down"
+    ]
+  },
+  {
+    "conversation_id": "870f656f8cf6475b8f0850517ff956f3",
+    "agent_processing_keywords": [
+      "software glitch identification",
+      "data backup guidance",
+      "factory reset guidance",
+      "app reinstallation guidance"
+    ],
+    "resolved_keywords": [
+      "app access failures"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "8c834a1275e74e40ac33f697e5a9148e",
+    "agent_processing_keywords": [
+      "identity verification",
+      "troubleshooting guidance",
+      "account settings check",
+      "device restart",
+      "network status check",
+      "data upgrade"
+    ],
+    "resolved_keywords": [
+      "data upgrade"
+    ],
+    "cancelled_keywords": [
+      "network issues",
+      "connectivity issues"
+    ]
+  },
+  {
+    "conversation_id": "8fe9206d47d344fa850855f533e8227b",
+    "agent_processing_keywords": [
+      "device model request",
+      "network type request",
+      "restart device inquiry",
+      "signal strength inquiry",
+      "identity verification",
+      "router reset suggestion",
+      "router power cycle advice",
+      "battery level check",
+      "troubleshooting retry confirmation",
+      "call closure"
+    ],
+    "resolved_keywords": [
+      "router reset"
+    ],
+    "cancelled_keywords": [
+      "device model request",
+      "network type request",
+      "restart device inquiry",
+      "signal strength inquiry",
+      "identity verification",
+      "battery level check",
+      "troubleshooting retry confirmation",
+      "call closure"
+    ]
+  },
+  {
+    "conversation_id": "918583235896492b82263c21f6178f24",
+    "agent_processing_keywords": [
+      "messageMe feature check",
+      "WhatsApp recommendation",
+      "Signal recommendation",
+      "WhatsApp setup guidance"
+    ],
+    "resolved_keywords": [
+      "secure messaging solution"
+    ],
+    "cancelled_keywords": [
+      "MessageMe"
+    ]
+  },
+  {
+    "conversation_id": "91db94dde45047ff9d4b5c7d5d804672",
+    "agent_processing_keywords": [
+      "device model request",
+      "serial number request",
+      "software version request",
+      "vpn disable and re-enable",
+      "software update check",
+      "transfer to technical support"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "iot device",
+      "vpn",
+      "software update",
+      "app",
+      "service"
+    ]
+  },
+  {
+    "conversation_id": "928bee6f14da4d5b8fc3e15ecf062a8f",
+    "agent_processing_keywords": [
+      "notification settings reset",
+      "app permissions revocation",
+      "software update installation",
+      "adaptive settings reset"
+    ],
+    "resolved_keywords": [
+      "device recommendations"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "93060d626a514e9c8339152defd01ebf",
+    "agent_processing_keywords": [
+      "software update",
+      "restart",
+      "wifi toggle",
+      "location verification",
+      "scheduled maintenance check",
+      "data pass offer",
+      "data pass activation confirmation"
+    ],
+    "resolved_keywords": [
+      "service disruption"
+    ],
+    "cancelled_keywords": [
+      "scheduled maintenance"
+    ]
+  },
+  {
+    "conversation_id": "9539fe59b91b47d69a75c6a80d18612d",
+    "agent_processing_keywords": [
+      "spam blocking explanation",
+      "account pin request",
+      "technical ticket creation",
+      "call forwarding configuration"
+    ],
+    "resolved_keywords": [
+      "spam blocking",
+      "spam filter",
+      "call forwarding"
+    ],
+    "cancelled_keywords": [
+      "call blocking",
+      "voicemail",
+      "technical team"
+    ]
+  },
+  {
+    "conversation_id": "95a27718fc9a4e1990c89ce11b541a40",
+    "agent_processing_keywords": [
+      "identity verification",
+      "software update",
+      "malware scan",
+      "replacement SIM"
+    ],
+    "resolved_keywords": [
+      "malware",
+      "OS update",
+      "replacement SIM"
+    ],
+    "cancelled_keywords": [
+      "SIM card damage"
+    ]
+  },
+  {
+    "conversation_id": "9872057a30564820916e702257e00fcc",
+    "agent_processing_keywords": [
+      "technical support transfer"
+    ],
+    "resolved_keywords": [
+      "account access"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "98d898084c8842df9d5f3da0e2bb336d",
+    "agent_processing_keywords": [
+      "identity verification",
+      "repair options provided",
+      "store address provided",
+      "operating hours provided",
+      "contact number provided"
+    ],
+    "resolved_keywords": [
+      "damaged device",
+      "repair request",
+      "store visit"
+    ],
+    "cancelled_keywords": [
+      "shipping label",
+      "repair center",
+      "assessment",
+      "quote",
+      "replacement"
+    ]
+  },
+  {
+    "conversation_id": "9eae02bbedcf4ae4901cd82b52d9ee15",
+    "agent_processing_keywords": [
+      "identity verification",
+      "transfer to security department"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "identity verification"
+    ]
+  },
+  {
+    "conversation_id": "a0a48d419f074ac68ece65d372d1e33d",
+    "agent_processing_keywords": [
+      "router compatibility check",
+      "firmware update conflict identification",
+      "factory reset instruction",
+      "factory reset confirmation",
+      "device reconnection attempt",
+      "escalation to advanced technical support"
+    ],
+    "resolved_keywords": [
+      "factory reset"
+    ],
+    "cancelled_keywords": [
+      "connectivity issues",
+      "router firmware",
+      "device management",
+      "advanced technical support"
+    ]
+  },
+  {
+    "conversation_id": "a13495420737457792a47a929e2eb56b",
+    "agent_processing_keywords": [
+      "location sharing",
+      "device settings",
+      "transfer"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "location sharing",
+      "device settings"
+    ]
+  },
+  {
+    "conversation_id": "a143495297a344c4939bd1826c7bdcd2",
+    "agent_processing_keywords": [
+      "identity verification",
+      "software update",
+      "test message verification"
+    ],
+    "resolved_keywords": [
+      "text messaging"
+    ],
+    "cancelled_keywords": [
+      "messaging app",
+      "device settings",
+      "known issue"
+    ]
+  },
+  {
+    "conversation_id": "a15bffe346634e68b40cef53d912d036",
+    "agent_processing_keywords": [
+      "account verification",
+      "secure link",
+      "migration tool"
+    ],
+    "resolved_keywords": [
+      "cloud migration",
+      "data transfer"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "a1fa87fed74c439db516d7767d05b094",
+    "agent_processing_keywords": [
+      "device restart",
+      "clear cache",
+      "software glitch",
+      "remote access",
+      "diagnostic tests"
+    ],
+    "resolved_keywords": [
+      "device restart",
+      "clear cache",
+      "software glitch"
+    ],
+    "cancelled_keywords": [
+      "remote access",
+      "diagnostic tests"
+    ]
+  },
+  {
+    "conversation_id": "a2a447a9cb9e4d928c8bafc2eaec6577",
+    "agent_processing_keywords": [
+      "account verification",
+      "service cancellation",
+      "callback request"
+    ],
+    "resolved_keywords": [
+      "service cancellation"
+    ],
+    "cancelled_keywords": [
+      "disconnection",
+      "callback"
+    ]
+  },
+  {
+    "conversation_id": "a3fd7cb0758a4fe8a14a3c6f07dd073f",
+    "agent_processing_keywords": [
+      "identity verification",
+      "network status check",
+      "software update",
+      "network mode switch",
+      "network settings reset",
+      "network booster",
+      "data boost",
+      "bill discount",
+      "escalation to engineering",
+      "transfer to support line"
+    ],
+    "resolved_keywords": [
+      "game streaming",
+      "data connection",
+      "network congestion",
+      "Wi-Fi",
+      "mobile data"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "a4329c62758d4310b874aa9c5182e13b",
+    "agent_processing_keywords": [
+      "phone restart",
+      "software updates",
+      "transfer to technical support"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "contactless payments",
+      "phone restart",
+      "software updates"
+    ]
+  },
+  {
+    "conversation_id": "a9403baaa37d4ce7b89eb2e41a8fb48e",
+    "agent_processing_keywords": [
+      "APN configuration",
+      "network settings reset",
+      "mobile hotspot toggle",
+      "account verification"
+    ],
+    "resolved_keywords": [
+      "connectivity"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "ab7ee86c5e6341e79c9915a93517ac4b",
+    "agent_processing_keywords": [
+      "device restart",
+      "vpn reinstallation",
+      "account status verification",
+      "vpn settings reset",
+      "network restrictions check"
+    ],
+    "resolved_keywords": [
+      "vpn configuration",
+      "reset settings"
+    ],
+    "cancelled_keywords": [
+      "website restrictions",
+      "app restrictions",
+      "access denied"
+    ]
+  },
+  {
+    "conversation_id": "ad669dde86194190bde61c7b5fa3186c",
+    "agent_processing_keywords": [
+      "mdm misconfiguration confirmation",
+      "certificate installation",
+      "os reset",
+      "mdm app installation",
+      "device addition via serial number and email server"
+    ],
+    "resolved_keywords": [
+      "mdm connectivity"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "b0a0981bfce74111b7c1e78b2b94dd80",
+    "agent_processing_keywords": [
+      "router reset",
+      "modem reset",
+      "identity verification",
+      "escalation to engineering",
+      "device recommendation"
+    ],
+    "resolved_keywords": [
+      "internet connectivity"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "b4de3bc9fbd14fdf94ef007a44c7ef8a",
+    "agent_processing_keywords": [
+      "error message inquiry",
+      "HDMI port testing suggestion",
+      "cable testing suggestion",
+      "transfer to technical support"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "TV connection issue"
+    ]
+  },
+  {
+    "conversation_id": "b9580e97ff264ddc97b97c79d07b6f2a",
+    "agent_processing_keywords": [
+      "account verification",
+      "data roaming settings check",
+      "transfer to technical support"
+    ],
+    "resolved_keywords": [
+      "data roaming"
+    ],
+    "cancelled_keywords": [
+      "apps",
+      "websites"
+    ]
+  },
+  {
+    "conversation_id": "bc214812f5b5434997661035cd1b27bd",
+    "agent_processing_keywords": [
+      "identity verification",
+      "software update",
+      "biometric payments"
+    ],
+    "resolved_keywords": [
+      "biometric payments"
+    ],
+    "cancelled_keywords": [
+      "device settings",
+      "fingerprint recognition",
+      "union mobile"
+    ]
+  },
+  {
+    "conversation_id": "bc30a99e7c944546875a93fd21f148e6",
+    "agent_processing_keywords": [
+      "password reset",
+      "email",
+      "spam folder check"
+    ],
+    "resolved_keywords": [
+      "login credentials"
+    ],
+    "cancelled_keywords": [
+      "courses access"
+    ]
+  },
+  {
+    "conversation_id": "c042b6a36f2d4f4ab1eafead6e269242",
+    "agent_processing_keywords": [
+      "identity verification",
+      "transfer"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "phone accessories",
+      "phone cases",
+      "built-in cards"
+    ]
+  },
+  {
+    "conversation_id": "c0f15ffeb9f648d5bc7960eb9e8cf051",
+    "agent_processing_keywords": [
+      "international messaging plan identification",
+      "message blocking settings guidance",
+      "filter unknown numbers disable",
+      "message center reset"
+    ],
+    "resolved_keywords": [
+      "international messaging"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "c0fbb716ce5d4381a6ae250f0a96169f",
+    "agent_processing_keywords": [
+      "identity verification",
+      "network status check",
+      "factory settings reset",
+      "hardware check",
+      "network mode switch",
+      "escalation to engineering"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "connectivity troubleshooting",
+      "network interference resolution"
+    ]
+  },
+  {
+    "conversation_id": "c33a02d049e94d5e9c0c6872d13aca38",
+    "agent_processing_keywords": [
+      "device identification",
+      "protective case recommendation",
+      "identity verification",
+      "shopping cart addition",
+      "payment processing",
+      "shipping estimate",
+      "tracking information confirmation"
+    ],
+    "resolved_keywords": [
+      "protective case",
+      "rugged case",
+      "shopping cart",
+      "payment processing",
+      "shipping estimate",
+      "tracking information"
+    ],
+    "cancelled_keywords": [
+      "disconnection",
+      "identity verification"
+    ]
+  },
+  {
+    "conversation_id": "c3b2a2d5c7b74f089e5cab10f270958a",
+    "agent_processing_keywords": [
+      "error details request",
+      "device restart suggestion",
+      "software update suggestion",
+      "app developer contact advice",
+      "call closure",
+      "satisfaction survey request"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "app malfunction",
+      "software update",
+      "connectivity issue"
+    ]
+  },
+  {
+    "conversation_id": "c3d02caea036481a9fe34b78470448ce",
+    "agent_processing_keywords": [
+      "pay-per-use plan selection",
+      "rate explanation",
+      "billing department transfer"
+    ],
+    "resolved_keywords": [
+      "pay-per-use plan selection"
+    ],
+    "cancelled_keywords": [
+      "billing department transfer"
+    ]
+  },
+  {
+    "conversation_id": "c42faa407d0c4f299b2c65d3c22fd6ff",
+    "agent_processing_keywords": [
+      "plan verification",
+      "device verification",
+      "restart advice",
+      "transfer to technical support"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "plan",
+      "device",
+      "restart",
+      "technical support"
+    ]
+  },
+  {
+    "conversation_id": "c91c5e0cfba847049bab4b819b8bb3f4",
+    "agent_processing_keywords": [
+      "identity verification",
+      "network status check",
+      "software update",
+      "network settings reset",
+      "network booster",
+      "data boost",
+      "bill discount",
+      "escalation to engineering",
+      "transfer to support line"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "mobile bill pay"
+    ]
+  },
+  {
+    "conversation_id": "ca2c3a34b89c4b19977b17d068ac4c8c",
+    "agent_processing_keywords": [
+      "loyalty program",
+      "service bundling",
+      "account verification",
+      "discount application"
+    ],
+    "resolved_keywords": [
+      "loyalty program",
+      "service bundling",
+      "account verification",
+      "discount application"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "cb8fd675f4b24c1585cf5dca6e17e1d3",
+    "agent_processing_keywords": [
+      "identity verification",
+      "device financing",
+      "order confirmation",
+      "shipping details"
+    ],
+    "resolved_keywords": [
+      "iPhone 12 Pro",
+      "iPhone 12 Pro Max",
+      "device financing",
+      "protective case",
+      "order confirmation",
+      "shipping details"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "cb9238923ab84814a3e2da0988e58241",
+    "agent_processing_keywords": [
+      "identity verification",
+      "replacement SIM",
+      "device restart",
+      "network compatibility check",
+      "network settings reset"
+    ],
+    "resolved_keywords": [
+      "SIM card",
+      "connectivity",
+      "network reset",
+      "replacement SIM"
+    ],
+    "cancelled_keywords": [
+      "Union Mobile"
+    ]
+  },
+  {
+    "conversation_id": "cd9f91aeb6d946f4a6b5e3d224f8f0c4",
+    "agent_processing_keywords": [
+      "identity verification",
+      "password reset"
+    ],
+    "resolved_keywords": [
+      "password reset"
+    ],
+    "cancelled_keywords": [
+      "identity verification"
+    ]
+  },
+  {
+    "conversation_id": "cf4dec35ad1043a49df2dd1324e83b10",
+    "agent_processing_keywords": [
+      "account location",
+      "repair services unavailability",
+      "device protection plan offer",
+      "transfer to device protection team"
+    ],
+    "resolved_keywords": [
+      "device protection plan"
+    ],
+    "cancelled_keywords": [
+      "cracked screen",
+      "replacement"
+    ]
+  },
+  {
+    "conversation_id": "d0a7d37b00aa43928ad99f82db79c25f",
+    "agent_processing_keywords": [
+      "account verification",
+      "solar panel consultation"
+    ],
+    "resolved_keywords": [
+      "solar panel consultation"
+    ],
+    "cancelled_keywords": [
+      "account verification"
+    ]
+  },
+  {
+    "conversation_id": "d141c40b18f44bca85eee1259d709bc7",
+    "agent_processing_keywords": [
+      "error message",
+      "conference call",
+      "billing plan",
+      "Union Mobile"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "conference call",
+      "billing plan",
+      "error message",
+      "Union Mobile"
+    ]
+  },
+  {
+    "conversation_id": "d1978de7c913430d995709b80c268ea0",
+    "agent_processing_keywords": [
+      "identity verification",
+      "issue identification",
+      "transfer to support team"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "device removal"
+    ]
+  },
+  {
+    "conversation_id": "d4d546af90b74edda997da0f8a1f6105",
+    "agent_processing_keywords": [
+      "application settings check",
+      "installation error identification",
+      "device model verification",
+      "software update instruction"
+    ],
+    "resolved_keywords": [
+      "device integration",
+      "IT management software",
+      "software update",
+      "reinstall",
+      "sync"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "d6185f6544eb4b47858a06901529f9eb",
+    "agent_processing_keywords": [
+      "account details request",
+      "troubleshooting steps",
+      "device restart",
+      "software update",
+      "hardware fault identification",
+      "store visit offer",
+      "store location provision"
+    ],
+    "resolved_keywords": [
+      "connectivity issues",
+      "software update"
+    ],
+    "cancelled_keywords": [
+      "repair",
+      "hardware fault"
+    ]
+  },
+  {
+    "conversation_id": "d7e6c1bc298e48ed8563b3df8d2e95ef",
+    "agent_processing_keywords": [
+      "identity verification",
+      "subscription error",
+      "escalation to engineering"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "sports and entertainment packages"
+    ]
+  },
+  {
+    "conversation_id": "d817fe7179194c71b964b9b8c41b4870",
+    "agent_processing_keywords": [
+      "identity verification",
+      "transfer to security department"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "identity verification"
+    ]
+  },
+  {
+    "conversation_id": "dabfc3bcbfb144c0b68e306442655f68",
+    "agent_processing_keywords": [
+      "gift card explanation",
+      "transfer to customer service"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "gift card",
+      "service payment"
+    ]
+  },
+  {
+    "conversation_id": "db0547d1a7e242cfb5c31ec02e35d535",
+    "agent_processing_keywords": [
+      "device restart",
+      "cellular data toggle",
+      "network settings reset",
+      "account verification",
+      "outage identification",
+      "loaner device offer"
+    ],
+    "resolved_keywords": [
+      "loaner device"
+    ],
+    "cancelled_keywords": [
+      "device restart",
+      "cellular data toggle",
+      "network settings reset",
+      "account verification",
+      "outage identification"
+    ]
+  },
+  {
+    "conversation_id": "dcef8969147544bb9cecc7c581e69986",
+    "agent_processing_keywords": [
+      "identity verification",
+      "account PIN",
+      "billing address",
+      "prepaid account",
+      "driver's license",
+      "passport"
+    ],
+    "resolved_keywords": [
+      "identity verification"
+    ],
+    "cancelled_keywords": [
+      "account PIN",
+      "billing address",
+      "prepaid account",
+      "driver's license",
+      "passport"
+    ]
+  },
+  {
+    "conversation_id": "de2afdc9e2ed431cabc08d7ad6c3f2bd",
+    "agent_processing_keywords": [
+      "api enablement",
+      "device sync"
+    ],
+    "resolved_keywords": [
+      "api enablement",
+      "device sync"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "e149b78f0d2c402f9d80d0ee33a74993",
+    "agent_processing_keywords": [
+      "identity verification",
+      "password reset",
+      "transfer to technical support"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "login credentials",
+      "account access"
+    ]
+  },
+  {
+    "conversation_id": "e162418efd0a422f8319f90e8511ec5f",
+    "agent_processing_keywords": [
+      "device recommendation",
+      "pricing explanation",
+      "trade-in explanation",
+      "identity verification",
+      "account verification request",
+      "call closure"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "device purchase"
+    ]
+  },
+  {
+    "conversation_id": "e18088f8f6c64913aa634e192504b2b6",
+    "agent_processing_keywords": [
+      "escalation to engineering",
+      "transfer to support line"
+    ],
+    "resolved_keywords": [
+      "technical support"
+    ],
+    "cancelled_keywords": [
+      "device issues"
+    ]
+  },
+  {
+    "conversation_id": "e4e439135ddc4ae3b8a0a2a51a4ee9c9",
+    "agent_processing_keywords": [
+      "account verification",
+      "device upgrade",
+      "affirm financing",
+      "mobile device options"
+    ],
+    "resolved_keywords": [
+      "device upgrade",
+      "affirm financing",
+      "account verification",
+      "mobile device options"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "e557a6a7e7904ae68fd2c222a13fc6e8",
+    "agent_processing_keywords": [
+      "diagnostic test results explanation",
+      "technical support transfer"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "diagnostic test results explanation"
+    ]
+  },
+  {
+    "conversation_id": "e60e84b91c764865b7be1d424a1a3efc",
+    "agent_processing_keywords": [
+      "device model request",
+      "troubleshooting steps",
+      "restart devices",
+      "pairing with different device",
+      "identity verification",
+      "factory reset",
+      "hardware fault identification",
+      "prepaid shipping label offer"
+    ],
+    "resolved_keywords": [
+      "connectivity issue",
+      "repair"
+    ],
+    "cancelled_keywords": [
+      "factory reset"
+    ]
+  },
+  {
+    "conversation_id": "e62b30600550496ca455a22f33308e0f",
+    "agent_processing_keywords": [
+      "identity verification",
+      "troubleshooting",
+      "transfer to support line"
+    ],
+    "resolved_keywords": [
+      "audio quality"
+    ],
+    "cancelled_keywords": [
+      "network connection"
+    ]
+  },
+  {
+    "conversation_id": "e73aadc93d054865a52f56df0a36ace4",
+    "agent_processing_keywords": [
+      "account change",
+      "international plans",
+      "missed notification"
+    ],
+    "resolved_keywords": [
+      "account change"
+    ],
+    "cancelled_keywords": [
+      "international plans",
+      "missed notification"
+    ]
+  },
+  {
+    "conversation_id": "ec014a02ff9f4a358de45665ddb5a65f",
+    "agent_processing_keywords": [
+      "device details request",
+      "restart devices",
+      "network configuration verification",
+      "transfer to specialized team"
+    ],
+    "resolved_keywords": [
+      "iot connectivity issues"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "ed9b8f34349743f3a89273a93324fdf6",
+    "agent_processing_keywords": [
+      "identity verification",
+      "hub troubleshooting",
+      "hub replacement"
+    ],
+    "resolved_keywords": [
+      "hub replacement"
+    ],
+    "cancelled_keywords": [
+      "hub troubleshooting"
+    ]
+  },
+  {
+    "conversation_id": "eef04116d2bb4732ad7b65ba673af1cb",
+    "agent_processing_keywords": [
+      "identity verification",
+      "content filtering issue identification",
+      "block adult content setting disable",
+      "network settings reset"
+    ],
+    "resolved_keywords": [
+      "content filtering",
+      "block adult content setting",
+      "network settings"
+    ],
+    "cancelled_keywords": [
+      "connectivity issues",
+      "website access"
+    ]
+  },
+  {
+    "conversation_id": "f0277672334647a58603dfaadd674733",
+    "agent_processing_keywords": [
+      "identity verification",
+      "password reset"
+    ],
+    "resolved_keywords": [
+      "login credentials"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "f170b38ce0204f87890d09376079c92f",
+    "agent_processing_keywords": [
+      "router restart",
+      "wifi switch verification",
+      "diagnostic test",
+      "software update"
+    ],
+    "resolved_keywords": [
+      "wifi",
+      "connectivity",
+      "bluetooth"
+    ],
+    "cancelled_keywords": [
+      "router",
+      "modem",
+      "diagnostic test",
+      "software",
+      "operating system"
+    ]
+  },
+  {
+    "conversation_id": "f2c5348ab9e44a0b89ef9026f0ccb88c",
+    "agent_processing_keywords": [
+      "account number request",
+      "verification link provision"
+    ],
+    "resolved_keywords": [
+      "verification"
+    ],
+    "cancelled_keywords": [
+      "account number",
+      "VPN",
+      "Privacy",
+      "connectivity"
+    ]
+  },
+  {
+    "conversation_id": "f4b3a8d8f12d46dcbd6f8320f342d69f",
+    "agent_processing_keywords": [
+      "identity verification",
+      "transfer to technical support"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "iot connectivity"
+    ]
+  },
+  {
+    "conversation_id": "f4f0755ee5fa47f4a9867110bc9a3ba9",
+    "agent_processing_keywords": [
+      "device type request",
+      "device reset instruction",
+      "account information request",
+      "full name request",
+      "address request",
+      "date of birth request",
+      "security questions request",
+      "escalation to technical support"
+    ],
+    "resolved_keywords": [],
+    "cancelled_keywords": [
+      "device connectivity troubleshooting",
+      "account identity verification"
+    ]
+  },
+  {
+    "conversation_id": "f76a3dea87604d5ba6a2f00ff2ca8814",
+    "agent_processing_keywords": [
+      "account verification",
+      "call forwarding setup",
+      "network error resolution",
+      "escalation to technical team"
+    ],
+    "resolved_keywords": [
+      "call forwarding setup"
+    ],
+    "cancelled_keywords": [
+      "account verification",
+      "network error resolution"
+    ]
+  },
+  {
+    "conversation_id": "f778b16d6b1b4e1f8d14b8d68cf02c5c",
+    "agent_processing_keywords": [
+      "device serial number request",
+      "network status check",
+      "factory settings reset",
+      "Wi-Fi connectivity resolution"
+    ],
+    "resolved_keywords": [
+      "Wi-Fi connectivity",
+      "device reset",
+      "factory settings",
+      "connectivity issues"
+    ],
+    "cancelled_keywords": [
+      "Union Mobile"
+    ]
+  },
+  {
+    "conversation_id": "f78ed8ead4df4af59c1555e93e92e9d6",
+    "agent_processing_keywords": [
+      "transfer to support line"
+    ],
+    "resolved_keywords": [
+      "troubleshooting"
+    ],
+    "cancelled_keywords": []
+  },
+  {
+    "conversation_id": "f8f501292d5543a4b73c98296b4972b8",
+    "agent_processing_keywords": [
+      "device restart",
+      "transfer to technical support"
+    ],
+    "resolved_keywords": [
+      "download"
+    ],
+    "cancelled_keywords": [
+      "file",
+      "error",
+      "troubleshooting"
+    ]
+  },
+  {
+    "conversation_id": "fa822f491c2347268f8434dcf697c4de",
+    "agent_processing_keywords": [
+      "identity verification",
+      "account status check",
+      "device restart",
+      "software update",
+      "transfer to technical support team"
+    ],
+    "resolved_keywords": [
+      "voice service",
+      "data service"
+    ],
+    "cancelled_keywords": [
+      "service outage",
+      "device restart",
+      "software update"
+    ]
+  },
+  {
+    "conversation_id": "ffc31b55a8204142b24bd1a99a3c7790",
+    "agent_processing_keywords": [
+      "firmware update",
+      "device restart",
+      "USB port check",
+      "factory reset",
+      "survey participation"
+    ],
+    "resolved_keywords": [
+      "connectivity issue"
+    ],
+    "cancelled_keywords": []
+  }
+]
