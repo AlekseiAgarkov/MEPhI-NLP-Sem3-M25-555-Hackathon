@@ -51,7 +51,7 @@ JSON:"""
 
 
 def summarize_to_sankey(model, tokenizer, conversation_id: str, summary: str) -> dict:
-    prompt = build_sankey_prompt(conversation_id, summary)
+    prompt = build_sankey_prompt(summary)
 
     messages = [
         {"role": "system", "content": "You are TelecomGPT-R1. Output JSON only. Follow ASD-STE100 rules."},

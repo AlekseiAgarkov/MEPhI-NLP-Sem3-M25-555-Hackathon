@@ -5,7 +5,7 @@ from typing import Set
 
 import pandas as pd
 
-from config import DATA_DIR
+from src.config import DATA_DIR
 
 __all__ = ['load_ngsl']
 
