@@ -20,3 +20,5 @@
 
 - запустить ноутбук
 - прислать ноутбук после исполнения, agent_reply_summaries.csv и sankey_records.json в Tg или Pull-Request'ом.
+
+![results.png](results.png)
