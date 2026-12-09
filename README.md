@@ -143,6 +143,22 @@ EDA:
 - из json'а строим датасет для sankey diagram;
 - строим sankey diagram.
 
+##### hf_uploads/00_dataset_and_model_upload_template.ipynb
+Шаблон для загрузки датасетов и моделей.
+
+##### intent_extraction/intent_extraction_template.ipynb
+Шаблон для извлечения intent'ов.
+
+Подготовлены ноутбуки для членов команды для параллельного извлечения intent'ов:
+ - intent_extraction_DmitryS.ipynb
+ - intent_extraction_IgorS.ipynb
+ - intent_extraction_IrinaS.ipynb
+ - intent_extraction_template.ipynb
+ - intent_extraction_VictoriaZ.ipynb
+
+##### 04_20260908_agent_summaries_splits.ipynb
+Разбиение выбранных разговоров на подмножества для параллельного извлечения intent'ов.
+
 ### Идентификация сущностей
 
 ### Идентификация intent категорий
