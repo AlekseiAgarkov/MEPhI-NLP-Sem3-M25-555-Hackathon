@@ -52,37 +52,51 @@ JSON:"""
 
 
 def build_sankey_prompt_from_agent_replies(summary: str) -> str:
-    return f"""You are a telecom support analyst. Read the summary below. Extract the flow of keywords from client request to final state.
+    return f"""You are a telecom support analyst. Read the summary below. Extract the flow of keywords from the initial customer request to the final state.
 
 Output JSON only. No text outside JSON.
 
 JSON schema:
 {{
-  "conversation_id": "<string>",
+  "customer_intent_keywords": ["<string>", ...],
+  "service": ["<string>", ...],
+  "device": ["<string>", ...],
+  "fault": ["<string>", ...],
   "agent_processing_keywords": ["<string>", ...],
-  "resolved_keywords": ["<string>", ...],
-  "cancelled_keywords": ["<string>", ...]
+  "resolution": "<string>",
+  "duration": "<string>"
 }}
 
 Rules:
-- Use ASD-STE100 Simplified Technical English. Use short sentences. Use approved technical nouns.
-- agent_processing_keywords: List each action the agent took or offered. Use one keyword per action. Examples: "identity verification", "network status check", "software update", "network mode switch", "network settings reset", "network booster", "data boost", "bill discount", "escalation to engineering", "transfer to support line".
-- resolved_keywords: List the request keywords that the agent resolved or addressed in this conversation.
-- cancelled_keywords: List the request keywords that the agent did not resolve in this conversation.
-- Every item in agent_processing_keywords must appear in exactly one of resolved_keywords or cancelled_keywords.
-- Use lowercase. Use the same wording in all lists.
-- If the conversation ended without a clear resolution, put the unresolved keywords in cancelled_keywords.
+- customer_intent_keywords: List of the customer intent keywords from the summary. 
+- service: List of service-related keywords from the Domain keywords of the summary. 
+- device: List of device-related keywords from the Domain keywords of the summary. 
+- fault: List of fault-related keywords from the Domain keywords of the summary. 
+- agent_processing_keywords: List each action the agent took or offered. Use one keyword per action. 
+- resolution: Exact final status keyword from Resolution section in this summary.
+- duration: Exact statement from Duration section.
 
 Example input:
-Agent response: Agent verified identity. Agent checked network status. Agent found a network outage. Agent escalated to engineering. Agent offered a data boost.
-Resolution: Client accepted the data boost. Network issue remained open.
+Summary:
+1. Initial request: Customer reported mobile data transfers are too slow in the international roaming.
+2. Agent response: Suggested International Data plan.
+3. Resolution: resolved
+4. Customer intent keywords: Customer
+5. Domain keywords:
+   - Service: Mobile Data, Roaming, International Services
+   - Device: iPhone 13 Pro
+   - Fault: slow data
+6. Duration: three days.
 
 Example output:
 {{
-  "conversation_id": "98a6dbc997614ceb8e0734dda38b2524",
-  "agent_processing_keywords": ["identity verification", "network status check", "escalation to engineering", "data boost"],
-  "resolved_keywords": ["slow data"],
-  "cancelled_keywords": ["dropped calls"]
+  "customer_intent_keywords": ["slow data"],
+  "service": ["mobile data", "international roaming"],
+  "device": ["iPhone 13 Pro"],
+  "fault": ["slow data"],
+  "agent_processing_keywords": ["international data plan", "plan update"],
+  "resolution": "resolved",
+  "duration": "three days"
 }}
 
 Conversation summary:
