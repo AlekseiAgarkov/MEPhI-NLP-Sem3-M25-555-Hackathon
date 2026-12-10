@@ -1,0 +1,2944 @@
+keyword,value,intent
+#1,other,other
+#6,other,other
+#91#,other,other
+$10 per GB,plans,plan_change
+$10,other,other
+$100 credit,plans,plan_change
+$108,other,other
+$35,other,other
+$40,other,other
+$50 monthly,plans,plan_change
+$60,other,other
+*123#,other,other
+1-800-123-4567,other,other
+1-877-623-4935,other,other
+10% discount,discounts,billing
+1000 minutes,plans,plan_change
+1000 texts,plans,plan_change
+1000-minute plan,plans,plan_change
+10GB Plan,plans,plan_change
+10GB data plan,plans,plan_change
+10GB plan,plans,plan_change
+10GB shared plan,plans,plan_change
+10GB,plans,plan_change
+10gb data add-on,plans,plan_change
+10gb data plan,plans,plan_change
+10gb data,plans,plan_change
+10gb plan,plans,plan_change
+10gb,plans,plan_change
+12 months,plans,plan_change
+12-month plan,plans,plan_change
+15GB plan,plans,plan_change
+15gb,plans,plan_change
+1GB,plans,plan_change
+200 countries,plans,plan_change
+20GB plan,plans,plan_change
+20gb plan,plans,plan_change
+20gb,plans,plan_change
+24 hours,other,other
+24/7 support,support,other
+2GB data,plans,plan_change
+2GB,plans,plan_change
+2gb limit,plans,plan_change
+30 days,other,other
+30gb,plans,plan_change
+3G,3G,network_coverage
+3d modeling,other,other
+401 Unauthorized,errors,device_support
+4G LTE,4G,network_coverage
+4G coverage,4G,network_coverage
+4G network,4G,network_coverage
+4G,4G,network_coverage
+4g data,4G,network_coverage
+4g network,4G,network_coverage
+50% off,discounts,billing
+500 minutes,plans,plan_change
+50GB plan,plans,plan_change
+50GB,plans,plan_change
+555-5678,other,other
+5G Basic,5G,network_coverage
+5G Plus,5G,network_coverage
+5G Pro,5G,network_coverage
+5G Unlimited,5G,network_coverage
+5G connectivity,5G,network_coverage
+5G coverage,5G,network_coverage
+5G data,5G,network_coverage
+5G gaming disconnections,5G,network_coverage
+5G network,5G,network_coverage
+5G plan explanation,5G,network_coverage
+5G service issues,5G,network_coverage
+5G signal,5G,network_coverage
+5G streaming,5G,network_coverage
+5G,5G,network_coverage
+5G-enabled device,5G,network_coverage
+5GB free data,plans,plan_change
+5GB international data plan,plans,plan_change
+5GB limit,plans,plan_change
+5GB plan,plans,plan_change
+5GB,plans,plan_change
+5TB,plans,plan_change
+5g network,5G,network_coverage
+5g,5G,network_coverage
+5gb,plans,plan_change
+6 months,plans,plan_change
+6-month plan,plans,plan_change
+750-minute plan,plans,plan_change
+7GB plan,plans,plan_change
+ABC Phone,device,device_support
+API access,API,value_added_services
+API,API,value_added_services
+APN,connectivity,network_coverage
+AR app update,AR/VR,accessories_iot
+AR glasses,AR/VR,accessories_iot
+AR streaming,AR/VR,accessories_iot
+Add Plan,plans,plan_change
+Add Tag,drop,drop
+Advanced Plan,plans,plan_change
+Android 11,Android,device_support
+Android,Android,device_support
+App Usage,usage,billing
+Apple support,support,other
+Apps,applications,value_added_services
+Asus ROG Phone 2,device,device_support
+Azerbaijan,country support,roaming_international
+Basic Content Bundle,plans,plan_change
+Basic Plan,plans,plan_change
+Block Adult Content,content filtering,security_fraud
+Block Pop-ups,content filtering,security_fraud
+Bluetooth,bluetooth,device_support
+Boxcryptor,cloud,value_added_services
+CRM system,CRM,value_added_services
+CRM,CRM,value_added_services
+Call Forwarding,calls,calls_messaging
+Canada calling,country support,roaming_international
+Canada,country support,roaming_international
+Channel Store,video services,value_added_services
+Channel Up,video services,value_added_services
+Chrome,browser support,data_internet
+Cloud Backup,backups,value_added_services
+Content & Privacy Restrictions,content filtering,security_fraud
+DEF Phone,device,device_support
+Data Calculator app,Data,data_internet
+Data Capping,Data,data_internet
+Data Protection,Data,data_internet
+Data Recovery,Data,data_internet
+Data Rollover,Data,data_internet
+Data Saction,Data,data_internet
+Data Usage,Data,data_internet
+Discover Plan,plans,plan_change
+Dropbox,cloud,value_added_services
+ESN,other,other
+Elite Plan,plans,plan_change
+Enterprise services,API,value_added_services
+Europe,country support,roaming_international
+Extra Data,plans,plan_change
+Family Plan,plans,plan_change
+Find My Device,lost device,security_fraud
+Fitbit Coach,wearables,accessories_iot
+Flexible Credits program,plans,plan_change
+France,country support,roaming_international
+GHI Phone,device,device_support
+GPS tracking,GPS,device_support
+GPS,GPS,device_support
+Galaxy Watch app,wearables,accessories_iot
+GameFix,applications,value_added_services
+Germany,country support,roaming_international
+Global Calling,country support,roaming_international
+Global Data Pass,plans,plan_change
+Global Data Plan 500,plans,plan_change
+Global Data Plan,plans,plan_change
+Global Traveler,plans,plan_change
+Google Drive transfer,cloud,value_added_services
+Google Drive,cloud,value_added_services
+Google Messages,messaging,calls_messaging
+Google Pay,billing,billing
+Google Pixel,device,device_support
+Google Play Store,applications,value_added_services
+HD streaming,video services,value_added_services
+Hulu,video services,value_added_services
+ID,verification,account_sim
+IMEI number,other,other
+IP address,connectivity,network_coverage
+ISO 27001,security,security_fraud
+IT management software,applications,value_added_services
+Insurance,insurance,insurance_protection
+Intern Passport,kyc,account_sim
+International Calling Plan,plans,plan_change
+International Calling,plans,plan_change
+International Data Pack,plans,plan_change
+International Plus plan,plans,plan_change
+International Plusaming Plan,plans,plan_change
+International Roaming Plan,plans,plan_change
+IoT Developer Tools,IoT,accessories_iot
+IoT Support Services,IoT,accessories_iot
+IoT connectivity,IoT,accessories_iot
+IoT data processing,IoT,accessories_iot
+IoT device VPN connectivity issues,IoT,accessories_iot
+IoT device connectivity failure,IoT,accessories_iot
+IoT device security,IoT,accessories_iot
+IoT device,IoT,accessories_iot
+IoT devices,IoT,accessories_iot
+IoT,IoT,accessories_iot
+JKL Phone,device,device_support
+Japan premium plan,plans,plan_change
+Japan,country support,roaming_international
+LTE,LTE,network_coverage
+LastPass,applications,value_added_services
+League of Legends availability,applications,value_added_services
+Location Services,location,device_support
+MEID,device,device_support
+MNO Phone,device,device_support
+MacBook Pro,device,device_support
+MessageMe,messaging,calls_messaging
+Mexico,country support,roaming_international
+Mint Mobile,discounts,billing
+Mobile Data,Data,data_internet
+Mobile Hotspot,wifi,data_internet
+Mobile P2P payments,billing,billing
+Mobile Wi-Fi,wifi,data_internet
+Mobile wallet,billing,billing
+MotorG Grace LTE,device,device_support
+Move to,drop,drop
+MyUnion app,applications,value_added_services
+National Do Not Call Registry,calls,calls_messaging
+Nest app,IoT,accessories_iot
+Netflix,video services,value_added_services
+New Folder,drop,drop
+Nike Training Club,applications,value_added_services
+OTP,authentication,account_sim
+Oculus Quest 2,AR/VR,accessories_iot
+On Demand service,video services,value_added_services
+On,drop,drop
+OneDrive,cloud,value_added_services
+Overwatch availability,applications,value_added_services
+P2P payments,billing,billing
+PIN,authentication,account_sim
+Pay-As-You-Go,plans,plan_change
+Pay-Per-Use Data Plan,plans,plan_change
+Pay-Per-Use plan,plans,plan_change
+Pay-Per-Use,plans,plan_change
+Pay-as-you-go,plans,plan_change
+Philips Hue,IoT,accessories_iot
+Phone,device,device_support
+Plan B,plans,plan_change
+Prem Storage Plan,plans,plan_change
+Premium Content Bundle,plans,plan_change
+Premium Plan,plans,plan_change
+Premium Upgrade Program,plans,plan_change
+Premium VPN,vpn,data_internet
+Privacy,security,security_fraud
+Pro Gamer Plan,plans,plan_change
+Pro Plan,plans,plan_change
+Promo Plan,plans,plan_change
+QR code,billing,billing
+Remote Wipe,security,security_fraud
+Roadside Assistance,car,accessories_iot
+Roam Like Home,roaming,roaming_international
+Roku Express,device,device_support
+Runkeeper,applications,value_added_services
+SDKs,API,value_added_services
+SIM card activation,SIM card,account_sim
+SIM card,SIM card,account_sim
+SIM replacement request,SIM card,account_sim
+SIM,SIM card,account_sim
+SMS,messaging,calls_messaging
+SOC 2,security,security_fraud
+Safari,browser support,data_internet
+Samsung Galaxy Buds,accessories,accessories_iot
+Samsung Galaxy S21 order,orders,orders_delivery
+Samsung Galaxy S21 support,device,device_support
+Samsung Galaxy S21,device,device_support
+Samsung Galaxy S22 Ultra upgrade,upgrades,plan_change
+Samsung Galaxy,device,device_support
+Screen Share feature,applications,value_added_services
+Settings,device,device_support
+Setup,activate,account_sim
+Shared Data Plan,plans,plan_change
+Sice tower,connectivity,network_coverage
+Smart Home Security System,IoT,accessories_iot
+Smart Speaker,IoT,accessories_iot
+Social Security Number,verification,account_sim
+Sonos app,applications,value_added_services
+Spain,country support,roaming_international
+Standard Plan,plans,plan_change
+Streaming Perks,video services,value_added_services
+TV channels,plans,plan_change
+TV,device,device_support
+Thursday,drop,drop
+Time of Resolution,drop,drop
+Two-Factor Authentication,authentication,account_sim
+USB port,usb,device_support
+USB-C,usb,device_support
+Union Mobile Secure,vpn,data_internet
+Union Mobile Security app,malware,security_fraud
+Union Mobile account,account,account_sim
+Union Mobile app download,applications,value_added_services
+Union Mobile app,applications,value_added_services
+Union Mobile translation service,other,other
+Union Mobile,drop,drop
+United States,country support,roaming_international
+Unlimited Data Plan,plans,plan_change
+Unlimited Data plan,plans,plan_change
+Unlimited Plan,plans,plan_change
+Unlimited Plus,plans,plan_change
+VPN for Business,plans,plan_change
+VPN re-verification,VPN,data_internet
+VPN setup,VPN,data_internet
+VPN usage,VPN,data_internet
+VPN,VPN,data_internet
+VR headset connectivity issues,AR/VR,accessories_iot
+VR headset,AR/VR,accessories_iot
+VR headsets,AR/VR,accessories_iot
+Valueover plan,plans,plan_change
+Virtual Private Network,VPN,data_internet
+VoIP,voice services,calls_messaging
+Voice Assistant,voice assistant,accessories_iot
+Wear OS app,wearables,accessories_iot
+WhatsApp,messaging,calls_messaging
+Wi-Fi calling,wifi services,data_internet
+Wi-Fi extender,wifi services,data_internet
+Wi-Fi hotspot,wifi,data_internet
+Wi-Fi hotspots,wifi,data_internet
+Wi-Fi network,wifi services,data_internet
+Wi-Fi,wifi services,data_internet
+WiFi connection,wifi,data_internet
+WiFi network switch,wifi,data_internet
+WiFi network,wifi,data_internet
+World Traveler plan,plans,plan_change
+Wyze Cam,IoT,accessories_iot
+X2 Pro,device,device_support
+XYZ Phone,device,device_support
+Xiaomi Black Shark 3,device,device_support
+ZTE Blade A7 Prime,device,device_support
+abroad,roaming,roaming_international
+access code,verification,account_sim
+access controls,security,security_fraud
+access files and folders on Cloud platform,cloud,value_added_services
+access files in mobile cloud app,cloud,value_added_services
+access social media apps,applications,value_added_services
+access streaming content,video services,value_added_services
+access unavailable channel,video services,value_added_services
+access,other,other
+accessibility premium service,accessibility,device_support
+accessibility services,accessibility,device_support
+accessibility support,accessibility,device_support
+accessories,accessories,accessories_iot
+accessory bundle,plans,plan_change
+accessory credit,plans,plan_change
+accessory inquiry,accessories,accessories_iot
+accessory pack,accessories,accessories_iot
+accessory selection,orders,orders_delivery
+accessory,accessories,accessories_iot
+accidental damage coverage,plans,plan_change
+accidental damage,device damage,insurance_protection
+account PIN request,verification,account_sim
+account PIN verification,verification,account_sim
+account PIN,verification,account_sim
+account access issues,authentication,account_sim
+account access request,authentication,account_sim
+account access,authentication,account_sim
+account activity,account,account_sim
+account assistance,account,account_sim
+account authentication,verification,account_sim
+account balance,billing,billing
+account benefits,loyalty,billing
+account billing department,other,other
+account changes,plans,plan_change
+account check,account,account_sim
+account configuration troubleshooting,account,account_sim
+account configuration,account,account_sim
+account confirmation,verification,account_sim
+account credentials,authentication,account_sim
+account credit,billing,billing
+account details request,account,account_sim
+account details retrieval,account,account_sim
+account details,account,account_sim
+account discrepancy,account,account_sim
+account identification,verification,account_sim
+account info request,account,account_sim
+account information,account,account_sim
+account issue,account,account_sim
+account linking,account,account_sim
+account loading,account,account_sim
+account location failure,account,account_sim
+account location,account,account_sim
+account login troubleshooting,authentication,account_sim
+account management,account,account_sim
+account manager access,account,account_sim
+account manager,account,account_sim
+account number confirmation,verification,account_sim
+account number request,verification,account_sim
+account number,verification,account_sim
+account pin verification,verification,account_sim
+account pin,verification,account_sim
+account plan modification,plans,plan_change
+account problem,account,account_sim
+account record,account,account_sim
+account reset,authentication,account_sim
+account security,security,security_fraud
+account settings review,account,account_sim
+account settings,account,account_sim
+account status update,account,account_sim
+account status verification,account,account_sim
+account status,account,account_sim
+account switch,account,account_sim
+account troubleshooting,account,account_sim
+account update,account,account_sim
+account upgrade,upgrades,plan_change
+account verification,verification,account_sim
+account,account,account_sim
+activate,activate,account_sim
+activation code,activate,account_sim
+activation error,activate,account_sim
+activation fee waiver,activate,account_sim
+activation fee,activate,account_sim
+activation process,activate,account_sim
+activation,activate,account_sim
+activity detection,activate,account_sim
+activity,activate,account_sim
+ad blocker,content filtering,security_fraud
+ad-blocking software,content filtering,security_fraud
+adapter,accessories,accessories_iot
+adapters,accessories,accessories_iot
+adaptive technologies,accessibility,device_support
+add language to plan,plans,plan_change
+add line,plans,plan_change
+add number,plans,plan_change
+add package,plans,plan_change
+add vpn,VPN,data_internet
+add-on issue,plans,plan_change
+add-on,plans,plan_change
+add-ons,plans,plan_change
+additional data,plans,plan_change
+additional fees,plans,plan_change
+address,other,other
+adhesion,accessories,accessories_iot
+ads,marketing opt-out,account_sim
+advanced plan,plans,plan_change
+advanced support,escalation,other
+advanced threat protection,security,security_fraud
+advanced,other,other
+aes,security,security_fraud
+agricultural iot devices,IoT,accessories_iot
+air circulation,IoT,accessories_iot
+air quality,IoT,accessories_iot
+alcohol,other,other
+alerts,other,other
+algorithms,other,other
+allowed numbers,content filtering,security_fraud
+analytics platform,analytics,value_added_services
+analytics,analytics,value_added_services
+android,device,device_support
+anti-virus,malware,security_fraud
+antivirus scanning,malware,security_fraud
+antivirus software,malware,security_fraud
+antivirus,malware,security_fraud
+api key creation,API,value_added_services
+api key,API,value_added_services
+api management setup,API,value_added_services
+api,API,value_added_services
+apis,API,value_added_services
+apn,connectivity,network_coverage
+app blocker,applications,value_added_services
+app configuration,applications,value_added_services
+app corruption,applications,value_added_services
+app developer,applications,value_added_services
+app developers,applications,value_added_services
+app download,applications,value_added_services
+app login failure,applications,value_added_services
+app performance,applications,value_added_services
+app restrictions,applications,value_added_services
+app switcher,applications,value_added_services
+app syncing,applications,value_added_services
+app troubleshooting,applications,value_added_services
+app update,applications,value_added_services
+app,applications,value_added_services
+application integration,applications,value_added_services
+application management,applications,value_added_services
+application,applications,value_added_services
+applications,applications,value_added_services
+applying new thermal paste,repair,device_support
+appointment scheduling,appointments,device_support
+appointment,appointments,device_support
+apps,applications,value_added_services
+ar accessories,AR/VR,accessories_iot
+ar features,AR/VR,accessories_iot
+area code,other,other
+arrival,other,other
+assessment,other,other
+assistance,other,other
+audience segmentation,analytics,value_added_services
+audio issues with headphones,accessories,accessories_iot
+audio issues,device,device_support
+audio quality,device,device_support
+audio,device,device_support
+audits,other,other
+augmented reality glasses connectivity,AR/VR,accessories_iot
+augmented reality streaming privacy,AR/VR,accessories_iot
+augmented reality,AR/VR,accessories_iot
+authentication settings,authentication,account_sim
+authentication,authentication,account_sim
+authenticator app,authentication,account_sim
+authorization,authorization,account_sim
+authorized repair center,authorized partners,device_support
+authorized repair centers,authorized partners,device_support
+authorized service centers,authorized partners,device_support
+authorized shops,authorized partners,device_support
+auto-connect restart,wifi,data_internet
+auto-pay,plans,plan_change
+auto-renewal,plans,plan_change
+automated bill pay setup,billing,billing
+automated bill pay,billing,billing
+automated reminders,other,other
+automatic backup,backups,value_added_services
+automatic backups,backups,value_added_services
+automatic data management,usage,billing
+automatic deduction,billing,billing
+automatic payment,billing,billing
+automatic payments discount,discounts,billing
+automatic payments,billing,billing
+automatic sync,cloud,value_added_services
+automatic top-up,billing,billing
+automation,API,value_added_services
+autoplay,video services,value_added_services
+background app refresh,applications,value_added_services
+background app,applications,value_added_services
+background apps,applications,value_added_services
+background data disable,usage,billing
+background data,usage,billing
+backup and reset,backups,value_added_services
+backup and restore service failure,backups,value_added_services
+backup app,backups,value_added_services
+backup configuration check,backups,value_added_services
+backup menu instruction,backups,value_added_services
+backup process,backups,value_added_services
+backup settings modification,backups,value_added_services
+backup settings,backups,value_added_services
+backup software,backups,value_added_services
+backup status verification,backups,value_added_services
+backup,backups,value_added_services
+balance checking,balance,billing
+balance transfer,balance,billing
+balance,balance,billing
+bandwidth optimization,connectivity,network_coverage
+bank account,other,other
+bank routing number,other,other
+basic plan switch,plans,plan_change
+basic plan,plans,plan_change
+battery calibration,battery,device_support
+battery drain,battery,device_support
+battery failure,battery,device_support
+battery level check,battery,device_support
+battery life,battery,device_support
+battery port,battery,device_support
+battery replacement,battery,device_support
+battery,battery,device_support
+battleon,other,other
+bedtime schedules,content filtering,security_fraud
+bill access,billing,billing
+bill accuracy,billing,billing
+bill clarification,billing,billing
+bill credits,billing,billing
+bill discount,billing,billing
+bill payment,billing,billing
+bill,billing,billing
+billing address confirmation,billing,billing
+billing address,billing,billing
+billing adjustment,billing,billing
+billing confusion,billing,billing
+billing cycle,billing,billing
+billing delay resolution,billing,billing
+billing department transfer,billing,billing
+billing department,billing,billing
+billing details,billing,billing
+billing discount,billing,billing
+billing discrepancy,billing,billing
+billing dispute resolution,billing,billing
+billing dispute,billing,billing
+billing error,billing,billing
+billing history,billing,billing
+billing information,billing,billing
+billing inquiry,billing,billing
+billing plan,billing,billing
+billing process,billing,billing
+billing system error,billing,billing
+billing system,billing,billing
+billing,billing,billing
+biometric authentication enablement,biometry,account_sim
+biometric authentication,biometry,account_sim
+biometric payment system,biometry,account_sim
+biometric payment,biometry,account_sim
+biometric payments,biometry,account_sim
+block adult content setting,content filtering,security_fraud
+block numbers,calls,calls_messaging
+block third-party marketers,marketing opt-out,account_sim
+block,content filtering,security_fraud
+blockchain services,blockchain,value_added_services
+blockchain,blockchain,value_added_services
+blocked websites,content filtering,security_fraud
+blocked,content filtering,security_fraud
+bluetooth connection failure,bluetooth,device_support
+bluetooth connectivity,bluetooth,device_support
+bluetooth device forget,bluetooth,device_support
+bluetooth device model request,bluetooth,device_support
+bluetooth device power check,bluetooth,device_support
+bluetooth pairing,bluetooth,device_support
+bluetooth reset,bluetooth,device_support
+bluetooth speakers,bluetooth,device_support
+bluetooth,bluetooth,device_support
+blurry,device,device_support
+bricking,device damage,insurance_protection
+bridge,IoT,accessories_iot
+broadcasting frequency,connectivity,network_coverage
+browser settings,applications,value_added_services
+browser,applications,value_added_services
+browsing protection,security,security_fraud
+browsing,applications,value_added_services
+bubbles,accessories,accessories_iot
+budget,other,other
+buffering,connectivity,network_coverage
+bug fix,update,device_support
+bug,update,device_support
+built-in cards,billing,billing
+built-in kickstand,accessories,accessories_iot
+bulk purchases,orders,orders_delivery
+bundle discount,discounts,billing
+bundle,plans,plan_change
+bundled plan,plans,plan_change
+bundled plans,plans,plan_change
+bundles,plans,plan_change
+bundling discount,discounts,billing
+business account,billing,billing
+business days,other,other
+business devices,device,device_support
+business iot plan,plans,plan_change
+business mobile plan,plans,plan_change
+business needs,plans,plan_change
+business plan details,plans,plan_change
+business plan upgrade,plans,plan_change
+business pro plan,plans,plan_change
+business systems,API,value_added_services
+business unlimited plan,plans,plan_change
+business-grade messaging service,plans,plan_change
+business-grade messaging,plans,plan_change
+cable,accessories,accessories_iot
+cache,device,device_support
+calendar synchronization,cloud,value_added_services
+calendar system error,applications,value_added_services
+calendar,applications,value_added_services
+call back,other,other
+call blocking,calls,calls_messaging
+call closure,other,other
+call conferencing problem,calls,calls_messaging
+call date,calls,calls_messaging
+call forwarding,calls,calls_messaging
+call holding,calls,calls_messaging
+call logs,calls,calls_messaging
+call quality,calls,calls_messaging
+call rates,calls,calls_messaging
+call reactivation,calls,calls_messaging
+call reconnection,calls,calls_messaging
+call recording status,calls,calls_messaging
+call recording,calls,calls_messaging
+call records,calls,calls_messaging
+call rejection,calls,calls_messaging
+call survey,other,other
+call volume,calls,calls_messaging
+call waiting activation,calls,calls_messaging
+call waiting,calls,calls_messaging
+call,calls,calls_messaging
+call-blocking app,calls,calls_messaging
+call-blocking,calls,calls_messaging
+callback offer,other,other
+callback scheduling,other,other
+callback,other,other
+caller ID,calls,calls_messaging
+caller id,calls,calls_messaging
+calling circle,calls,calls_messaging
+calling circles,calls,calls_messaging
+calling,calls,calls_messaging
+calls,calls,calls_messaging
+camera app,camera,device_support
+camera focus,camera,device_support
+camera lens malfunction,camera,device_support
+camera lens,camera,device_support
+camera lenses,camera,device_support
+camera malfunction,camera,device_support
+camera quality,camera,device_support
+camera,camera,device_support
+campaign planning,analytics,value_added_services
+cancel service,cancellation,cancellation
+cancel,cancellation,cancellation
+canceling service,cancellation,cancellation
+canceling,cancellation,cancellation
+cancellation processing,cancellation,cancellation
+cancellation,cancellation,cancellation
+car charger,car,accessories_iot
+car mount,car,accessories_iot
+car service,car,accessories_iot
+carbon footprint,other,other
+card details entry,billing,billing
+carrier,other,other
+cart,orders,orders_delivery
+case selection,orders,orders_delivery
+case,accessories,accessories_iot
+cases,accessories,accessories_iot
+categories,other,other
+cell tower,connectivity,network_coverage
+cell towers,connectivity,network_coverage
+cellular data,connectivity,network_coverage
+cellular signal,connectivity,network_coverage
+cellular,connectivity,network_coverage
+certificate installation,security,security_fraud
+certified pre-owned,orders,orders_delivery
+channels,video services,value_added_services
+charge clarification,billing,billing
+charge dispute,billing,billing
+charge removal,billing,billing
+charge,billing,billing
+charger,charging,device_support
+charges,billing,billing
+charging cable,charging,device_support
+charging case,charging,device_support
+charging circuit,charging,device_support
+charging pad malfunction,charging,device_support
+charging port,charging,device_support
+charging stand,charging,device_support
+charging,charging,device_support
+chat service,other,other
+chat,other,other
+check balance,balance,billing
+check data usage,usage,billing
+checking thermal paste on the processor,repair,device_support
+chemicals,other,other
+circle name change,calls,calls_messaging
+claim processing,claims,insurance_protection
+claim status,claims,insurance_protection
+claim,claims,insurance_protection
+claims department,claims,insurance_protection
+claims hotline,claims,insurance_protection
+claims process,claims,insurance_protection
+claims,claims,insurance_protection
+cleaning vents with compressed air,repair,device_support
+cleaning,repair,device_support
+clear cache,device,device_support
+clear,other,other
+close,other,other
+cloud backup for business,cloud,value_added_services
+cloud backup for iot devices,cloud,value_added_services
+cloud backup migration error,cloud,value_added_services
+cloud backup,cloud,value_added_services
+cloud collaboration app issue,cloud,value_added_services
+cloud dvr compatibility,cloud,value_added_services
+cloud dvr software update,cloud,value_added_services
+cloud gaming,cloud,value_added_services
+cloud hotspot,cloud,value_added_services
+cloud machine learning,cloud,value_added_services
+cloud music streaming,cloud,value_added_services
+cloud photo storage access,cloud,value_added_services
+cloud photo storage,cloud,value_added_services
+cloud security,cloud,value_added_services
+cloud services access,cloud,value_added_services
+cloud services,cloud,value_added_services
+cloud storage,cloud,value_added_services
+cloud,cloud,value_added_services
+coating,accessories,accessories_iot
+code,other,other
+collaboration tools,API,value_added_services
+comments,other,other
+community forums,other,other
+compatibility check,compatibility,device_support
+compatibility issue,compatibility,device_support
+compatibility issues,compatibility,device_support
+compatibility settings,compatibility,device_support
+compatibility verification,compatibility,device_support
+compatibility,compatibility,device_support
+compatible networks,connectivity,network_coverage
+compensation offer,billing,billing
+compensation plan,billing,billing
+compensation,billing,billing
+complimentary accessory pack,plans,plan_change
+complimentary card,plans,plan_change
+complimentary data roaming pack,plans,plan_change
+complimentary month of service,plans,plan_change
+complimentary month offer,plans,plan_change
+complimentary month,plans,plan_change
+complimentary package offer,plans,plan_change
+complimentary tablet accessory,plans,plan_change
+complimentary visit,appointments,device_support
+compress,cloud,value_added_services
+computer,other,other
+condition requirements review,other,other
+conference call number,calls,calls_messaging
+conference call,calls,calls_messaging
+conference calling,calls,calls_messaging
+confidentiality agreements,legal,other
+configuration error,device,device_support
+configuration,other,other
+confirmation email,authentication,account_sim
+confirmation number,authentication,account_sim
+confirmation text message,authentication,account_sim
+confirmation text,authentication,account_sim
+confirmation,authentication,account_sim
+connect iot devices,iot,accessories_iot
+connect issue,connectivity,network_coverage
+connect to same wifi,connectivity,network_coverage
+connect,connectivity,network_coverage
+connection delays,connectivity,network_coverage
+connection details request,connectivity,network_coverage
+connection error,connectivity,network_coverage
+connection issue,connectivity,network_coverage
+connection malfunction,connectivity,network_coverage
+connection test,connectivity,network_coverage
+connection testing,connectivity,network_coverage
+connection,connectivity,network_coverage
+connections,connectivity,network_coverage
+connectivity failure,connectivity,network_coverage
+connectivity issue,connectivity,network_coverage
+connectivity issues,connectivity,network_coverage
+connectivity problems,connectivity,network_coverage
+connectivity speed,connectivity,network_coverage
+connectivity,connectivity,network_coverage
+consent,legal,other
+contact information,other,other
+contact transfer,backups,value_added_services
+contactless payments,billing,billing
+contacts sync,cloud,value_added_services
+contacts,applications,value_added_services
+content bundles activation,plans,plan_change
+content bundles,plans,plan_change
+content filtering configuration,content filtering,security_fraud
+content filtering service,content filtering,security_fraud
+content filtering,content filtering,security_fraud
+content filters,content filtering,security_fraud
+content partnership,video services,value_added_services
+content partnerships,video services,value_added_services
+content provider,video services,value_added_services
+content restrictions,content filtering,security_fraud
+context,other,other
+contract renewal,billing,billing
+contract,legal,other
+controller connectivity,connectivity,network_coverage
+controller reconfiguration,IoT,accessories_iot
+controller settings,IoT,accessories_iot
+controller,accessories,accessories_iot
+conversation privacy concern,security,security_fraud
+cookies,applications,value_added_services
+cooling pad,accessories,accessories_iot
+cooling pads replacement,repair,device_support
+cooling pads,accessories,accessories_iot
+cooling system,repair,device_support
+corrupted file,cloud,value_added_services
+cost,other,other
+countries,country support,roaming_international
+country code,other,other
+country,roaming,roaming_international
+coupon,discounts,billing
+courses,other,other
+courtesy adjustment,billing,billing
+courtesy credit,billing,billing
+courtesy data add-on,plans,plan_change
+coverage improvement,connectivity,network_coverage
+coverage map,connectivity,network_coverage
+coverage,connectivity,network_coverage
+cracked device,device damage,insurance_protection
+cracked lens,device damage,insurance_protection
+cracked screen,device damage,insurance_protection
+cracked screens,device damage,insurance_protection
+cracked,device damage,insurance_protection
+crashing,device,device_support
+credentials,authentication,account_sim
+credit application,billing,billing
+credit card verification,verification,account_sim
+credit card,verification,account_sim
+credit issuance,billing,billing
+credit limit increase,billing,billing
+credit offer,billing,billing
+credit,billing,billing
+crime report,security,security_fraud
+crm integration,CRM,value_added_services
+crm settings,CRM,value_added_services
+crm,CRM,value_added_services
+current location,GPS,device_support
+current plan,plans,plan_change
+custom greeting,voicemail,calls_messaging
+customer portal,website,value_added_services
+customer service line,other,other
+customer service,other,other
+customer support number provision,other,other
+customer support,other,other
+customized plan,plans,plan_change
+cyber insurance,insurance,insurance_protection
+cybersecurity,security,security_fraud
+daily limit,plans,plan_change
+daily plan,plans,plan_change
+damage assessment,device damage,insurance_protection
+damage,device damage,insurance_protection
+damaged device,device damage,insurance_protection
+data access,connectivity,network_coverage
+data add-on activation,plans,plan_change
+data add-on,plans,plan_change
+data add-ons,plans,plan_change
+data alerts,usage,billing
+data allocation,plans,plan_change
+data allowance increase,plans,plan_change
+data allowance,plans,plan_change
+data analytics access,analytics,value_added_services
+data analytics,analytics,value_added_services
+data backup,backups,value_added_services
+data boost,plans,plan_change
+data breach,security,security_fraud
+data bundle,plans,plan_change
+data bundles,plans,plan_change
+data cap,plans,plan_change
+data caps,plans,plan_change
+data centers,other,other
+data charges,billing,billing
+data collection problems,analytics,value_added_services
+data connection check,connectivity,network_coverage
+data connection,connectivity,network_coverage
+data connectivity,connectivity,network_coverage
+data consumption reduction,usage,billing
+data costs,billing,billing
+data coverage,connectivity,network_coverage
+data erase,lost device,security_fraud
+data expiration,plans,plan_change
+data increase,plans,plan_change
+data leaks,security,security_fraud
+data limit alerts,usage,billing
+data limit increase,plans,plan_change
+data limit,plans,plan_change
+data limits,plans,plan_change
+data loss,backups,value_added_services
+data management app,usage,billing
+data management,usage,billing
+data migration,backups,value_added_services
+data monitoring service,usage,billing
+data monitoring tool,usage,billing
+data overage charge,billing,billing
+data overage,usage,billing
+data package,plans,plan_change
+data packages,plans,plan_change
+data pass,plans,plan_change
+data passes,plans,plan_change
+data passport,roaming,roaming_international
+data plan issue,plans,plan_change
+data plan monitoring issue,plans,plan_change
+data plan problem,plans,plan_change
+data plan recommendation,plans,plan_change
+data plan upgrade,upgrades,plan_change
+data plan,plans,plan_change
+data plans,plans,plan_change
+data plusver,plans,plan_change
+data privacy,security,security_fraud
+data processing,other,other
+data protection,security,security_fraud
+data rates,billing,billing
+data recovery,backups,value_added_services
+data restoration,backups,value_added_services
+data retention,security,security_fraud
+data roaming disable suggestion,roaming,roaming_international
+data roaming enablement,roaming,roaming_international
+data roaming,roaming,roaming_international
+data rollover add,plans,plan_change
+data rollover policy,plans,plan_change
+data rollover,plans,plan_change
+data security plan,security,security_fraud
+data security,security,security_fraud
+data service activation,activate,account_sim
+data settings,Data,data_internet
+data sharing,Data,data_internet
+data specialist call offer,escalation,other
+data speed test,connectivity,network_coverage
+data speed,connectivity,network_coverage
+data speeds,connectivity,network_coverage
+data synchronization,cloud,value_added_services
+data throttling,connectivity,network_coverage
+data top-up request,plans,plan_change
+data top-up,plans,plan_change
+data tracking app,usage,billing
+data tracking,usage,billing
+data transfer,backups,value_added_services
+data usage alerts,usage,billing
+data usage by app,usage,billing
+data usage consultation,usage,billing
+data usage discrepancy,usage,billing
+data usage limit configuration,usage,billing
+data usage management,usage,billing
+data usage monitoring,usage,billing
+data usage patterns,usage,billing
+data usage review,usage,billing
+data usage tips,usage,billing
+data usage tracker,usage,billing
+data usage tracking,usage,billing
+data usage,usage,billing
+data,other,other
+data-based plan,plans,plan_change
+data-only,plans,plan_change
+data-throttling plan,plans,plan_change
+data-throttling,connectivity,network_coverage
+date of birth,verification,account_sim
+deactivated,activate,account_sim
+deals,discounts,billing
+debris,repair,device_support
+dedicated contact line,other,other
+dedicated line,other,other
+deductible,insurance,insurance_protection
+defect,warranty,insurance_protection
+defective phone case battery,battery,device_support
+delay in protection plan benefits,insurance,insurance_protection
+delay,other,other
+delayed device delivery,orders,orders_delivery
+delays,other,other
+delivery email address,other,other
+delivery,orders,orders_delivery
+department,other,other
+desktop,other,other
+destinations,roaming,roaming_international
+developer account,API,value_added_services
+developer tools,API,value_added_services
+developers,API,value_added_services
+device ID,other,other
+device MEI number,other,other
+device activation,activate,account_sim
+device authentication,authentication,account_sim
+device charging troubleshooting,battery,device_support
+device compatibility check,compatibility,device_support
+device compatibility confirmation,compatibility,device_support
+device compatibility issues,compatibility,device_support
+device compatibility,compatibility,device_support
+device configuration check,device,device_support
+device configuration issue,device,device_support
+device configuration,device,device_support
+device configurations,device,device_support
+device connection issue,device,device_support
+device connection,device,device_support
+device connections,device,device_support
+device connectivity check,device,device_support
+device connectivity issues,device,device_support
+device connectivity,device,device_support
+device control,device,device_support
+device damage,device damage,insurance_protection
+device data restore,backups,value_added_services
+device details request,other,other
+device details,other,other
+device discount,discounts,billing
+device display issue,device,device_support
+device incompatibility,compatibility,device_support
+device inspection,device,device_support
+device insurance,insurance,insurance_protection
+device integration,API,value_added_services
+device issue,device,device_support
+device location verification,lost device,security_fraud
+device location,lost device,security_fraud
+device lock,lost device,security_fraud
+device mailing,orders,orders_delivery
+device make/model,other,other
+device malfunction troubleshooting,device,device_support
+device malfunction,device,device_support
+device management,device,device_support
+device model number request,other,other
+device model request,other,other
+device model,other,other
+device monitoring,device,device_support
+device mount,accessories,accessories_iot
+device operating system incompatibility,compatibility,device_support
+device options presentation,orders,orders_delivery
+device options review,orders,orders_delivery
+device permissions,device,device_support
+device protection coverage,insurance,insurance_protection
+device protection plan,insurance,insurance_protection
+device protection repair,insurance,insurance_protection
+device protection,insurance,insurance_protection
+device reconnection instruction,device,device_support
+device recycling,other,other
+device registration,activate,account_sim
+device removal issues,device,device_support
+device removal,device,device_support
+device repair completion,repair,device_support
+device repair,repair,device_support
+device replacement,repair,device_support
+device reset,device,device_support
+device restart,device,device_support
+device security status verification,security,security_fraud
+device security tips,security,security_fraud
+device security,security,security_fraud
+device selection,orders,orders_delivery
+device settings adjustment,device,device_support
+device settings check,device,device_support
+device settings modification,device,device_support
+device settings,device,device_support
+device setup,activate,account_sim
+device software,update,device_support
+device status,device,device_support
+device suspension,lost device,security_fraud
+device theft suspicion,lost device,security_fraud
+device tracking,lost device,security_fraud
+device trade-in,upgrades,plan_change
+device transfer,backups,value_added_services
+device troubleshooting,device,device_support
+device tutorials,other,other
+device type,other,other
+device unlock,authentication,account_sim
+device update,update,device_support
+device upgrade eligibility check,upgrades,plan_change
+device upgrade program,upgrades,plan_change
+device upgrade,upgrades,plan_change
+device wipe,lost device,security_fraud
+device,other,other
+devices,other,other
+diabetes,wearables,accessories_iot
+diagnose,repair,device_support
+diagnosis,repair,device_support
+diagnostic test,repair,device_support
+diagnostic tests,repair,device_support
+diagnostic,repair,device_support
+dial-in details,calls,calls_messaging
+dialing,calls,calls_messaging
+digital gift card,billing,billing
+digital gift cards,billing,billing
+directions,GPS,device_support
+disable,drop,drop
+disaster recovery,backups,value_added_services
+disconnect,connectivity,network_coverage
+disconnected,connectivity,network_coverage
+disconnections,connectivity,network_coverage
+discount offer,discounts,billing
+discount,discounts,billing
+discounted plan,discounts,billing
+discounted rate offer,discounts,billing
+discounts,discounts,billing
+discrepancy,other,other
+display issue,device,device_support
+display settings,device,device_support
+dispute charge,billing,billing
+disputed calls,billing,billing
+disputed charge,billing,billing
+diy repair kit,repair,device_support
+doctor,wearables,accessories_iot
+document link,other,other
+document,other,other
+documentation verification,verification,account_sim
+documentation,other,other
+domestic calls,calls,calls_messaging
+domestic,other,other
+downgrade plan,plans,plan_change
+downgrade,plans,plan_change
+download files,cloud,value_added_services
+download,cloud,value_added_services
+downloads,cloud,value_added_services
+downtime,connectivity,network_coverage
+downtown,other,other
+driver's license request,verification,account_sim
+driver's license,verification,account_sim
+drivers,other,other
+driving,other,other
+drop-off,orders,orders_delivery
+dropped call,connectivity,network_coverage
+dropped calls,connectivity,network_coverage
+due date,billing,billing
+duplicate call,calls,calls_messaging
+dust,repair,device_support
+eBook access,applications,value_added_services
+eSports streaming guidance,applications,value_added_services
+eSports,applications,value_added_services
+earbuds,accessories,accessories_iot
+early termination fee waiver,cancellation,cancellation
+early termination fee,cancellation,cancellation
+earthquake,device damage,insurance_protection
+education and training plan offer,plans,plan_change
+electronic waste disposal,other,other
+eligibility check,other,other
+eligibility,other,other
+eligible models,compatibility,device_support
+eligible,other,other
+elite plan,plans,plan_change
+email address,email,value_added_services
+email app,email,value_added_services
+email confirmation,email,value_added_services
+email instructions,email,value_added_services
+email issue,email,value_added_services
+email notification,email,value_added_services
+email,email,value_added_services
+emergency services,calls,calls_messaging
+encrypted connection,encryption,security_fraud
+encrypted systems,encryption,security_fraud
+encryption standards,encryption,security_fraud
+encryption,encryption,security_fraud
+end-to-end encryption,security,security_fraud
+energy bills,billing,billing
+engineering team,escalation,other
+engineering,escalation,other
+engineers,escalation,other
+english,other,other
+enrollment,other,other
+environmental disposal inquiry,other,other
+equalizer,device,device_support
+equipment monitoring,IoT,accessories_iot
+equipment return,orders,orders_delivery
+equipment,other,other
+error message request,error,device_support
+error message,error,device_support
+error messages,error,device_support
+error,error,device_support
+escalate,escalation,other
+escalation department,escalation,other
+escalation to engineering,escalation,other
+escalation to manufacturer support,escalation,other
+escalation to supervisor,escalation,other
+escalation to technical team,escalation,other
+escalation,escalation,other
+ethernet connection test,connectivity,network_coverage
+euroroam bundle offer,roaming,roaming_international
+evernote recommendation,applications,value_added_services
+evernote,applications,value_added_services
+exceed data limit,usage,billing
+exception exchange request,other,other
+exception,other,other
+excess data,usage,billing
+excess fee,plans,plan_change
+expedite,escalation,other
+expedited repair,repair,device_support
+expedited shipping,orders,orders_delivery
+expiration policy,plans,plan_change
+expire,plans,plan_change
+expired,plans,plan_change
+export,cloud,value_added_services
+expressvpn,VPN,data_internet
+extended warranty,warranty,insurance_protection
+extensions,applications,value_added_services
+exterior wall,IoT,accessories_iot
+external hard drive,storage,device_support
+extra data,plans,plan_change
+face ID,biometry,account_sim
+face,biometry,account_sim
+facebook,applications,value_added_services
+facial recognition,biometry,account_sim
+facility,other,other
+factory data reset,device,device_support
+factory reset warning,device,device_support
+factory reset,device,device_support
+factory settings reset,device,device_support
+factory settings,device,device_support
+failover,connectivity,network_coverage
+false alarms,IoT,accessories_iot
+family allowance setup,plans,plan_change
+family plan,plans,plan_change
+family plans,plans,plan_change
+fan setting,IoT,accessories_iot
+faultive,warranty,insurance_protection
+faulty,warranty,insurance_protection
+features,other,other
+fee disclosure,billing,billing
+fee waiver,billing,billing
+fee,billing,billing
+feedback,other,other
+fees,billing,billing
+file conversion,cloud,value_added_services
+file exclusions,cloud,value_added_services
+file loading,cloud,value_added_services
+file recovery,backups,value_added_services
+file sending via app,cloud,value_added_services
+file sharing,cloud,value_added_services
+file size,cloud,value_added_services
+file system,cloud,value_added_services
+file,cloud,value_added_services
+files access,cloud,value_added_services
+files,cloud,value_added_services
+filming,other,other
+filter unknown numbers,calls,calls_messaging
+filter,other,other
+final bill,cancellation,cancellation
+financial arrangement program,billing,billing
+financial details request,other,other
+financing offer,billing,billing
+financing,billing,billing
+find my device,lost device,security_fraud
+find my phone,lost device,security_fraud
+fingerprint recognition,biometry,account_sim
+fingerprint registration,biometry,account_sim
+fingerprint sensor,biometry,account_sim
+fingerprint,biometry,account_sim
+fingerprints,biometry,account_sim
+firewalls,security,security_fraud
+firmware update failure identification,update,device_support
+firmware update identification,update,device_support
+firmware update,update,device_support
+firmware updates,update,device_support
+firmware,update,device_support
+fitbit charge 3,wearables,accessories_iot
+fitbit setup failure,wearables,accessories_iot
+fitbit support,wearables,accessories_iot
+fitness tracker,wearables,accessories_iot
+fitness,wearables,accessories_iot
+fix,other,other
+flood,device damage,insurance_protection
+focus,other,other
+folder,cloud,value_added_services
+folders,cloud,value_added_services
+follow-up call,other,other
+follow-up email,other,other
+follow-up review scheduling,other,other
+follow-up,other,other
+forfeit,plans,plan_change
+forget device,bluetooth,device_support
+forum,other,other
+frame rate,video services,value_added_services
+fraud flag,security,security_fraud
+fraud prevention,security,security_fraud
+fraud,security,security_fraud
+fraudulent activity,security,security_fraud
+fraudulent charge,security,security_fraud
+fraudulent charges,security,security_fraud
+fraudulent,security,security_fraud
+free device,discounts,billing
+free line,discounts,billing
+free phone upgrade,discounts,billing
+free quote scheduling,appointments,device_support
+free shipping,orders,orders_delivery
+freeze,device,device_support
+freezing,device,device_support
+frequency band switch,connectivity,network_coverage
+frequency band,connectivity,network_coverage
+fulfillment team,escalation,other
+full name,verification,account_sim
+further assistance offer,other,other
+game freeze,applications,value_added_services
+game lag,applications,value_added_services
+game loading,applications,value_added_services
+game performance,applications,value_added_services
+game streaming,applications,value_added_services
+game,applications,value_added_services
+games,applications,value_added_services
+gaming accessories,accessories,accessories_iot
+gaming controller,accessories,accessories_iot
+gaming controllers,accessories,accessories_iot
+gaming performance,applications,value_added_services
+gaming subscription,applications,value_added_services
+gaming tournament,applications,value_added_services
+gaming,applications,value_added_services
+gaming-optimized phone cases,accessories,accessories_iot
+gaming-optimized phone,accessories,accessories_iot
+gear icon,device,device_support
+geofencing,IoT,accessories_iot
+germany,roaming,roaming_international
+gift card activation,billing,billing
+gift card balance check,billing,billing
+gift card number,other,other
+gift card usage for service payments,billing,billing
+gift card,billing,billing
+glasses,accessories,accessories_iot
+global calling,roaming,roaming_international
+global data plan 2,roaming,roaming_international
+global data plan,roaming,roaming_international
+global data pro,roaming,roaming_international
+global plus bundle,roaming,roaming_international
+global rovel,roaming,roaming_international
+global sim,roaming,roaming_international
+global travel plan,roaming,roaming_international
+global voice routes bundle,roaming,roaming_international
+glucose levels,wearables,accessories_iot
+gmail,applications,value_added_services
+goal,other,other
+good standing,other,other
+google calendar,applications,value_added_services
+google drive access failure,cloud,value_added_services
+google maps,GPS,device_support
+google play store,applications,value_added_services
+google workspace integration,API,value_added_services
+government-issued ID,verification,account_sim
+government-issued id,verification,account_sim
+gps app,GPS,device_support
+gps issues,GPS,device_support
+gps navigation,GPS,device_support
+gps,GPS,device_support
+graphics cards,device,device_support
+graphics,applications,value_added_services
+greeting,voicemail,calls_messaging
+grip,accessories,accessories_iot
+guest network,wifi,data_internet
+guide,other,other
+hacking attempts,security,security_fraud
+hacking risk mitigation,security,security_fraud
+handset,other,other
+hardware cleaning,repair,device_support
+hardware defect investigation,warranty,insurance_protection
+hardware defect,warranty,insurance_protection
+hardware diagnosis,repair,device_support
+hardware failure,repair,device_support
+hardware failures,repair,device_support
+hardware issue,repair,device_support
+hardware problem,repair,device_support
+hardware repair assessment,repair,device_support
+hardware replacement request,repair,device_support
+hardware replacement,repair,device_support
+hardware,device,device_support
+hd video,video services,value_added_services
+headphone compatibility check,accessories,accessories_iot
+headphone replacement,accessories,accessories_iot
+headphones reset,bluetooth,device_support
+headphones,accessories,accessories_iot
+headset audio,accessories,accessories_iot
+headset connectivity resolution,bluetooth,device_support
+headsets,accessories,accessories_iot
+health and fitness apps,wearables,accessories_iot
+health data,wearables,accessories_iot
+health tracking device,wearables,accessories_iot
+health,wearables,accessories_iot
+healthcare partners,wearables,accessories_iot
+hearing,accessibility,device_support
+heart rate,wearables,accessories_iot
+high data usage,usage,billing
+high glucose levels,wearables,accessories_iot
+high-speed data,plans,plan_change
+hold,other,other
+holder,accessories,accessories_iot
+holders,accessories,accessories_iot
+home automation system,IoT,accessories_iot
+home automation,IoT,accessories_iot
+home devices,IoT,accessories_iot
+home entertainment devices,IoT,accessories_iot
+home internet,wifi,data_internet
+hotspot issue,wifi,data_internet
+hotspot,wifi,data_internet
+hub power check,IoT,accessories_iot
+hub replacement scheduling,repair,device_support
+hub serial number request,other,other
+hub,IoT,accessories_iot
+hulu,video services,value_added_services
+iCloud,cloud,value_added_services
+iOS 14.4,update,device_support
+iPhone 12 Pro,device,device_support
+iPhone 12,device,device_support
+iPhone 13 Pro,device,device_support
+iPhone,device,device_support
+identification,verification,account_sim
+identity theft protection,security,security_fraud
+identity theft,security,security_fraud
+identity verification,verification,account_sim
+identity,verification,account_sim
+imei request,other,other
+imei,other,other
+immediate repair assistance,repair,device_support
+import,cloud,value_added_services
+inability to make calls,connectivity,network_coverage
+inability to send texts,messaging,calls_messaging
+inappropriate,content filtering,security_fraud
+incident response,security,security_fraud
+incompatibility,compatibility,device_support
+incompatible,compatibility,device_support
+inconvenience,other,other
+incorrect billing records,billing,billing
+incorrect charge,billing,billing
+incorrect charges reversal,billing,billing
+incorrect charges,billing,billing
+incorrect charging,billing,billing
+incorrect data usage notification,usage,billing
+incorrect exchange rate,billing,billing
+incorrect password,authentication,account_sim
+incorrect payment,billing,billing
+increase monthly data allowance,plans,plan_change
+information about business plan features,plans,plan_change
+infrastructure,other,other
+initiate repair process,repair,device_support
+inspection,other,other
+install,device,device_support
+installation instructions,device,device_support
+installation services,device,device_support
+installation,device,device_support
+installment plans,billing,billing
+instructions,other,other
+insurance plan,insurance,insurance_protection
+insurance policy,insurance,insurance_protection
+insurance transfer,insurance,insurance_protection
+insurance,insurance,insurance_protection
+integration,API,value_added_services
+integrations setup,API,value_added_services
+interference,connectivity,network_coverage
+internal error,error,device_support
+international SIM card,roaming,roaming_international
+international SMS plan,roaming,roaming_international
+international SMS,roaming,roaming_international
+international Wi-Fi calling,roaming,roaming_international
+international billing,billing,billing
+international bundle,roaming,roaming_international
+international bundles,roaming,roaming_international
+international call forwarding setup,roaming,roaming_international
+international call,roaming,roaming_international
+international calling app,roaming,roaming_international
+international calling card,roaming,roaming_international
+international calling plan,roaming,roaming_international
+international calling plans,roaming,roaming_international
+international calling rates,roaming,roaming_international
+international calling,roaming,roaming_international
+international calls,roaming,roaming_international
+international compatibility,roaming,roaming_international
+international coverage,roaming,roaming_international
+international data activation,roaming,roaming_international
+international data add-on activation,roaming,roaming_international
+international data and calling package,roaming,roaming_international
+international data bundle,roaming,roaming_international
+international data bundles,roaming,roaming_international
+international data package,roaming,roaming_international
+international data pass,roaming,roaming_international
+international data passport activation,roaming,roaming_international
+international data passport,roaming,roaming_international
+international data plan add-on,roaming,roaming_international
+international data plan,roaming,roaming_international
+international data plans,roaming,roaming_international
+international data rates,roaming,roaming_international
+international data roaming add-on,roaming,roaming_international
+international data roaming bundle,roaming,roaming_international
+international data roaming pack,roaming,roaming_international
+international data roaming pass,roaming,roaming_international
+international data roaming plan,roaming,roaming_international
+international data roaming services,roaming,roaming_international
+international data roaming,roaming,roaming_international
+international data usage,roaming,roaming_international
+international data,roaming,roaming_international
+international data-only plan,roaming,roaming_international
+international hotspot,roaming,roaming_international
+international messages,roaming,roaming_international
+international messaging rates,roaming,roaming_international
+international payment failure,billing,billing
+international payments,billing,billing
+international phone insurance policy renewal,insurance,insurance_protection
+international phone insurance,insurance,insurance_protection
+international plan,roaming,roaming_international
+international plans,roaming,roaming_international
+international rates,roaming,roaming_international
+international roaming activation,roaming,roaming_international
+international roaming add-on,roaming,roaming_international
+international roaming app,roaming,roaming_international
+international roaming bundle,roaming,roaming_international
+international roaming charges,roaming,roaming_international
+international roaming configuration error,roaming,roaming_international
+international roaming pack,roaming,roaming_international
+international roaming package,roaming,roaming_international
+international roaming plan offer,roaming,roaming_international
+international roaming protection,roaming,roaming_international
+international roaming settings,roaming,roaming_international
+international roaming,roaming,roaming_international
+international service coverage,roaming,roaming_international
+international sim card order,roaming,roaming_international
+international support,roaming,roaming_international
+international text messaging,roaming,roaming_international
+international texting,roaming,roaming_international
+international texts,roaming,roaming_international
+international travel add-on,roaming,roaming_international
+international travel coverage,roaming,roaming_international
+international travel,roaming,roaming_international
+international voice roaming,roaming,roaming_international
+international voice,roaming,roaming_international
+international voicemail,roaming,roaming_international
+international wi-fi calling,roaming,roaming_international
+international,roaming,roaming_international
+internet access,connectivity,network_coverage
+internet connection,connectivity,network_coverage
+internet connectivity,connectivity,network_coverage
+internet speed,connectivity,network_coverage
+internet,connectivity,network_coverage
+interruptions,connectivity,network_coverage
+intrusion detection systems,security,security_fraud
+invalid,error,device_support
+inventory management,other,other
+investigation department,escalation,other
+investigation,other,other
+ios 14,update,device_support
+iot cloud services account reset,cloud,value_added_services
+iot cloud services connectivity,cloud,value_added_services
+iot cloud services,cloud,value_added_services
+iot connectivity issues,IoT,accessories_iot
+iot connectivity,IoT,accessories_iot
+iot data plan consolidation,plans,plan_change
+iot data plan,plans,plan_change
+iot data plans,plans,plan_change
+iot data storage account,cloud,value_added_services
+iot data usage,usage,billing
+iot developer tools connectivity failure,IoT,accessories_iot
+iot device access error,IoT,accessories_iot
+iot device alerts,IoT,accessories_iot
+iot device certification,IoT,accessories_iot
+iot device connectivity failure,IoT,accessories_iot
+iot device connectivity issues,IoT,accessories_iot
+iot device connectivity,IoT,accessories_iot
+iot device data access,IoT,accessories_iot
+iot device data plan upgrade,plans,plan_change
+iot device management,IoT,accessories_iot
+iot device security,IoT,accessories_iot
+iot device tracking,IoT,accessories_iot
+iot device troubleshooting,IoT,accessories_iot
+iot device vpn configuration,IoT,accessories_iot
+iot device,IoT,accessories_iot
+iot devices,IoT,accessories_iot
+iot edge computing services,IoT,accessories_iot
+iot integration services,IoT,accessories_iot
+iot integration,IoT,accessories_iot
+iot security protocols,IoT,accessories_iot
+iot security solutions,IoT,accessories_iot
+iot security,IoT,accessories_iot
+iot solutions,IoT,accessories_iot
+iot support team transfer,escalation,other
+iot troubleshooting,IoT,accessories_iot
+iot,IoT,accessories_iot
+iphone 12 pro,device,device_support
+iphone 14 pro,device,device_support
+iphone 8 eligibility,upgrades,plan_change
+iphone 8,device,device_support
+iphone,device,device_support
+iris,biometry,account_sim
+issue description,error,device_support
+issue resolution,other,other
+issue,error,device_support
+issueps,error,device_support
+italy,country support,roaming_international
+japan,country support,roaming_international
+jbl flip 4,device,device_support
+join,calls,calls_messaging
+keyboard,accessories,accessories_iot
+known issue,error,device_support
+lag,connectivity,network_coverage
+lagging,connectivity,network_coverage
+landline,calls,calls_messaging
+language translation services,other,other
+laptop,device,device_support
+large file downloads,other,other
+large files,other,other
+last backup date explanation,backups,value_added_services
+late fees,billing,billing
+latency,connectivity,network_coverage
+leather case,accessories,accessories_iot
+led status check,device,device_support
+legal contract,legal,other
+legal document translation request,legal,other
+lens replacement,camera,device_support
+lifespan,other,other
+lifestyle changes,other,other
+limit,usage,billing
+line addition,plans,plan_change
+line,plans,plan_change
+lines,plans,plan_change
+link,other,other
+links,other,other
+live sports games,video services,value_added_services
+loaner device,repair,device_support
+loaner phone,repair,device_support
+local SIM card,SIM card,account_sim
+local SIM,SIM card,account_sim
+local carrier,country support,roaming_international
+local spanish number,country support,roaming_international
+local storage,storage,device_support
+locate family member,location,device_support
+locate lost mobile device,location,device_support
+location data deletion,location,device_support
+location data sharing inquiry,location,device_support
+location data,location,device_support
+location history,location,device_support
+location services,location,device_support
+location settings,location,device_support
+location sharing disable,location,device_support
+location sharing,location,device_support
+location tracking,location,device_support
+location,other,other
+location-based ads,location,device_support
+location-based advertising opt out,location,device_support
+location-based alerts,location,device_support
+location-based deals,location,device_support
+location-based service,location,device_support
+location-based services,location,device_support
+log in verification,authentication,account_sim
+login attempts,authentication,account_sim
+login credentials,authentication,account_sim
+login error,error,device_support
+login failure,authentication,account_sim
+login failures,authentication,account_sim
+login issue,authentication,account_sim
+login,authentication,account_sim
+logs,other,other
+loss of service,connectivity,network_coverage
+loss,lost device,security_fraud
+lost device,lost device,security_fraud
+lost handset,lost device,security_fraud
+lost luggage,other,other
+lost mobile device,lost device,security_fraud
+lost,lost device,security_fraud
+low light,camera,device_support
+low-latency,connectivity,network_coverage
+loyalty department,loyalty,billing
+loyalty discount,discounts,billing
+loyalty program enrollment,loyalty,billing
+loyalty program,loyalty,billing
+loyalty rewards,loyalty,billing
+magnetic mount,accessories,accessories_iot
+mail-in repair,repair,device_support
+mailing address,account,account_sim
+maintenance,repair,device_support
+make and model,device,device_support
+malfunction in AI-powered customer service,support,other
+malfunction,error,device_support
+malware detection,malware,security_fraud
+malware protection,malware,security_fraud
+malware,malware,security_fraud
+mam,other,other
+managed services,other,other
+manual backup options explanation,backups,value_added_services
+manual update,update,device_support
+manufacturer support,support,other
+manufacturer,device,device_support
+manufacturer's website,website,value_added_services
+manufacturing defects,warranty,insurance_protection
+manufacturing process,other,other
+mapping app,location,device_support
+mapping data,location,device_support
+maps,location,device_support
+marketing automation platforms,analytics,value_added_services
+mdm configuration,device management,device_support
+mdm,device management,device_support
+medical expenses,other,other
+megabyte,Data,data_internet
+merchant system,billing,billing
+merchant,billing,billing
+mesh network,wifi,data_internet
+message blocking settings,content filtering,security_fraud
+message delay,messaging,calls_messaging
+message forwarding,messaging,calls_messaging
+message usage,usage,billing
+messages,messaging,calls_messaging
+messaging app,applications,value_added_services
+messaging apps,applications,value_added_services
+messaging bundle,plans,plan_change
+messaging plan,plans,plan_change
+messaging profile,messaging,calls_messaging
+messaging service failures,messaging,calls_messaging
+messaging services,messaging,calls_messaging
+messaging,messaging,calls_messaging
+micro cloth,accessories,accessories_iot
+microSD card,storage,device_support
+microfiber cloth,accessories,accessories_iot
+microphone issues,device,device_support
+microphone,device,device_support
+microsd card,storage,device_support
+microsoft office,applications,value_added_services
+middle-tier plan,plans,plan_change
+mint mobile promotion,discounts,billing
+mint mobile,discounts,billing
+minutes,plans,plan_change
+minutes-based plan,plans,plan_change
+minutes-based plans,plans,plan_change
+missed calls,calls,calls_messaging
+missed recordings,video services,value_added_services
+missing channels,video services,value_added_services
+missing device,lost device,security_fraud
+mms marketing,marketing opt-out,account_sim
+mobile account management,account,account_sim
+mobile app development,other,other
+mobile app,applications,value_added_services
+mobile authentication,authentication,account_sim
+mobile content filtering,content filtering,security_fraud
+mobile data backup,backups,value_added_services
+mobile data,Data,data_internet
+mobile device acquisition,orders,orders_delivery
+mobile device connectivity,connectivity,network_coverage
+mobile device insurance,insurance,insurance_protection
+mobile device integration,device management,device_support
+mobile device location,location,device_support
+mobile device management,device management,device_support
+mobile device monitoring,device management,device_support
+mobile device procurement,device management,device_support
+mobile device repair,repair,device_support
+mobile device security,security,security_fraud
+mobile device,device,device_support
+mobile devices,device,device_support
+mobile hotspot compatibility,compatibility,device_support
+mobile hotspot connectivity,wifi,data_internet
+mobile hotspot data,plans,plan_change
+mobile hotspot plan,plans,plan_change
+mobile hotspot setup,wifi,data_internet
+mobile hotspot,wifi,data_internet
+mobile identity protection,security,security_fraud
+mobile marketing services,other,other
+mobile online,other,other
+mobile payment account,billing,billing
+mobile phone stand,accessories,accessories_iot
+mobile phone,device,device_support
+mobile plan,plans,plan_change
+mobile plans,plans,plan_change
+mobile provider selection,discounts,billing
+mobile security app,malware,security_fraud
+mobile security software,malware,security_fraud
+mobile service plan,plans,plan_change
+mobile service,plans,plan_change
+mobile tethering,wifi,data_internet
+mobile tv service interruptions,video services,value_added_services
+mobile tv service,video services,value_added_services
+mobile tv subscription,video services,value_added_services
+mobile tv,video services,value_added_services
+mobile vpn connectivity,vpn,data_internet
+mobile vpn kill switch,vpn,data_internet
+mobile vpn,vpn,data_internet
+mobile wallet access,billing,billing
+mobile wallet linking,billing,billing
+mobile wallet payment failures,billing,billing
+mobile wallet security features,security,security_fraud
+mobile wallet,billing,billing
+mobile wi-fi connectivity,wifi,data_internet
+mobile,drop,drop
+mobilepn,vpn,data_internet
+mobilespot,wifi,data_internet
+model number,device,device_support
+models,device,device_support
+modem,wifi,data_internet
+moderation team,other,other
+monitor,device,device_support
+monitoring feature issue,other,other
+monitoring services,other,other
+monitoring,other,other
+month-to-month plan,plans,plan_change
+monthly bill,billing,billing
+monthly billing,billing,billing
+monthly fee,billing,billing
+monthly installment plan,billing,billing
+monthly prices,billing,billing
+monthly rate,billing,billing
+motion detection setup,IoT,accessories_iot
+mouse connectivity,accessories,accessories_iot
+mouse,accessories,accessories_iot
+movie rental,video services,value_added_services
+multi-device protection plan,insurance,insurance_protection
+multiple devices,device,device_support
+music package,music services,value_added_services
+music playback,music services,value_added_services
+music streaming issues,music services,value_added_services
+music,music services,value_added_services
+mute,device,device_support
+my location disable,location,device_support
+native messaging app,applications,value_added_services
+navigation app,location,device_support
+navigation,location,device_support
+nest app,IoT,accessories_iot
+nest integration,IoT,accessories_iot
+nest thermostat,IoT,accessories_iot
+nest,IoT,accessories_iot
+netflix,video services,value_added_services
+network adapter,connectivity,network_coverage
+network booster,connectivity,network_coverage
+network check,connectivity,network_coverage
+network configuration,connectivity,network_coverage
+network congestion,connectivity,network_coverage
+network connection,connectivity,network_coverage
+network coverage,connectivity,network_coverage
+network extender,connectivity,network_coverage
+network hotspot,wifi,data_internet
+network issue,connectivity,network_coverage
+network issues,connectivity,network_coverage
+network maintenance,connectivity,network_coverage
+network mode switch,connectivity,network_coverage
+network mode,connectivity,network_coverage
+network operator,connectivity,network_coverage
+network optimizer,connectivity,network_coverage
+network outage,connectivity,network_coverage
+network outages,connectivity,network_coverage
+network problem,connectivity,network_coverage
+network restrictions,connectivity,network_coverage
+network segmentation,connectivity,network_coverage
+network settings reset,connectivity,network_coverage
+network settings,connectivity,network_coverage
+network status check,connectivity,network_coverage
+network status,connectivity,network_coverage
+network switch,connectivity,network_coverage
+network traffic,connectivity,network_coverage
+network troubleshooting,connectivity,network_coverage
+network type request,connectivity,network_coverage
+network update,connectivity,network_coverage
+network upgrade,connectivity,network_coverage
+network,connectivity,network_coverage
+networkostat,connectivity,network_coverage
+new SIM card,SIM card,account_sim
+new account setup,activate,account_sim
+new contract,plans,plan_change
+new device,upgrades,plan_change
+new iPhone line,plans,plan_change
+new line addition,plans,plan_change
+new line,plans,plan_change
+new phone number,account,account_sim
+new phone purchase,upgrades,plan_change
+new phone,upgrades,plan_change
+next bill,billing,billing
+nightly backup verification,backups,value_added_services
+noise-cancelling,accessories,accessories_iot
+norton antivirus,malware,security_fraud
+note export guidance,applications,value_added_services
+note import guidance,applications,value_added_services
+note-taking app,applications,value_added_services
+notes organization,applications,value_added_services
+notification,applications,value_added_services
+notifications,applications,value_added_services
+nuance,drop,drop
+number activation,activate,account_sim
+number availability,account,account_sim
+number blocking,calls,calls_messaging
+number port,account,account_sim
+number porting,account,account_sim
+number reservation,account,account_sim
+number,account,account_sim
+obstructions,connectivity,network_coverage
+obtain premium storage,cloud,value_added_services
+offline maps download,location,device_support
+one-time password,authentication,account_sim
+online account access,account,account_sim
+online account management portal,website,value_added_services
+online account management,account,account_sim
+online banking,billing,billing
+online gaming,applications,value_added_services
+online payment portal,website,value_added_services
+online payment,billing,billing
+online platform,website,value_added_services
+online process,other,other
+openvpn,vpn,data_internet
+operating system update,update,device_support
+operating system,update,device_support
+opt out,marketing opt-out,account_sim
+opt,drop,drop
+opt-out of marketing messages,marketing opt-out,account_sim
+optimization,other,other
+order cancellation,orders,orders_delivery
+order completion,orders,orders_delivery
+order confirmation,orders,orders_delivery
+order delay,orders,orders_delivery
+order number request,orders,orders_delivery
+order number,orders,orders_delivery
+order online,orders,orders_delivery
+order processing system,orders,orders_delivery
+order processing,orders,orders_delivery
+order verification,orders,orders_delivery
+order,orders,orders_delivery
+organization tips,other,other
+os reset,update,device_support
+out of warranty,warranty,insurance_protection
+outage,connectivity,network_coverage
+outages,connectivity,network_coverage
+outdated software,update,device_support
+outgoing texts,messaging,calls_messaging
+outlook app sync,email,value_added_services
+outstanding balance,balance,billing
+overage charges prevention,billing,billing
+overage charges,billing,billing
+overage fees,billing,billing
+overpayment,billing,billing
+pCloud,cloud,value_added_services
+package activation,activate,account_sim
+package upgrade,plans,plan_change
+package,plans,plan_change
+pair,bluetooth,device_support
+pairing fitbit device to phone,bluetooth,device_support
+pairing instructions,bluetooth,device_support
+pairing,bluetooth,device_support
+parental control settings,content filtering,security_fraud
+parental control,content filtering,security_fraud
+parental controls,content filtering,security_fraud
+partial refund,billing,billing
+participants,calls,calls_messaging
+partner network,authorized partners,device_support
+parts availability,repair,device_support
+parts,repair,device_support
+passcode,authentication,account_sim
+passport,kyc,account_sim
+password change,authentication,account_sim
+password check,authentication,account_sim
+password credentials,authentication,account_sim
+password manager,applications,value_added_services
+password reset assistance,authentication,account_sim
+password reset failure,authentication,account_sim
+password reset,authentication,account_sim
+password setup,authentication,account_sim
+password,authentication,account_sim
+passwords,authentication,account_sim
+patch,update,device_support
+pay phone,billing,billing
+pay-per-use data,plans,plan_change
+pay-per-use plan,plans,plan_change
+pay-per-use roaming,roaming,roaming_international
+pay-per-use,plans,plan_change
+payee removal,billing,billing
+payment cancellation,billing,billing
+payment date,billing,billing
+payment failure,billing,billing
+payment frequency selection,billing,billing
+payment history,billing,billing
+payment instructions,billing,billing
+payment method selection,billing,billing
+payment method,billing,billing
+payment methods,billing,billing
+payment options,billing,billing
+payment plan,billing,billing
+payment processing delay,billing,billing
+payment processing,billing,billing
+payment token,billing,billing
+payment,billing,billing
+pdf files,applications,value_added_services
+peak hours,connectivity,network_coverage
+pedometer sensor issue,wearables,accessories_iot
+pending,other,other
+per-minute rate,plans,plan_change
+performance,other,other
+peripherals,accessories,accessories_iot
+perks offer,discounts,billing
+permissions,authorization,account_sim
+persistent transcription issues,voicemail,calls_messaging
+personal data,security,security_fraud
+personal devices,device,device_support
+personal hotspot,wifi,data_internet
+personal information,account,account_sim
+personal use,other,other
+personalized recommendations,other,other
+philips hue,IoT,accessories_iot
+phishing attacks,malware,security_fraud
+phishing attempt,malware,security_fraud
+phishing attempts,malware,security_fraud
+phishing protection,malware,security_fraud
+phishing,malware,security_fraud
+phone accessories,accessories,accessories_iot
+phone behavior,device,device_support
+phone bill,billing,billing
+phone case replacement,accessories,accessories_iot
+phone case,accessories,accessories_iot
+phone cases,accessories,accessories_iot
+phone compatibility,compatibility,device_support
+phone damage,device damage,insurance_protection
+phone holder,accessories,accessories_iot
+phone issue,device,device_support
+phone model,device,device_support
+phone mount,accessories,accessories_iot
+phone mounts,accessories,accessories_iot
+phone number of birth,drop,drop
+phone number request,verification,account_sim
+phone number,account,account_sim
+phone rental,upgrades,plan_change
+phone repair,repair,device_support
+phone replacement,warranty,insurance_protection
+phone restart instruction,device,device_support
+phone settings,device,device_support
+phone stand,accessories,accessories_iot
+phone sync failure,applications,value_added_services
+phone,device,device_support
+photo storage,cloud,value_added_services
+photography,camera,device_support
+photos,camera,device_support
+physical damage,device damage,insurance_protection
+pickup instructions,orders,orders_delivery
+pickup,orders,orders_delivery
+plan A,plans,plan_change
+plan activation,activate,account_sim
+plan cancellation,cancellation,cancellation
+plan change initiation,plans,plan_change
+plan change request,plans,plan_change
+plan change,plans,plan_change
+plan changes,plans,plan_change
+plan configuration error,plans,plan_change
+plan configuration,plans,plan_change
+plan coverage verification,plans,plan_change
+plan details request,plans,plan_change
+plan details verification,plans,plan_change
+plan details,plans,plan_change
+plan discrepancy,plans,plan_change
+plan downgrade,plans,plan_change
+plan features,plans,plan_change
+plan limit,plans,plan_change
+plan management,plans,plan_change
+plan modification,plans,plan_change
+plan optimization,plans,plan_change
+plan options offer,plans,plan_change
+plan options,plans,plan_change
+plan review,plans,plan_change
+plan selection,plans,plan_change
+plan setup,plans,plan_change
+plan status,plans,plan_change
+plan switch offer,plans,plan_change
+plan switch,plans,plan_change
+plan switching,plans,plan_change
+plan termination,plans,plan_change
+plan type,plans,plan_change
+plan update,plans,plan_change
+plan upgrade,plans,plan_change
+plan,plans,plan_change
+plans,plans,plan_change
+playback,video services,value_added_services
+plus sign,calls,calls_messaging
+point-in-time recovery,backups,value_added_services
+police report,lost device,security_fraud
+policy activation,insurance,insurance_protection
+policy cancellation,insurance,insurance_protection
+policy exception,plans,plan_change
+policy number request,insurance,insurance_protection
+policy number verification,insurance,insurance_protection
+policy number,insurance,insurance_protection
+policy,insurance,insurance_protection
+poor reception,connectivity,network_coverage
+poor signal strength,connectivity,network_coverage
+poor signal,connectivity,network_coverage
+pop-ups,content filtering,security_fraud
+post office,orders,orders_delivery
+post removal,content filtering,security_fraud
+post-call survey offer,support,other
+post-call survey request,support,other
+post-call survey,support,other
+postpaid plan,plans,plan_change
+pound key,calls,calls_messaging
+power bank,accessories,accessories_iot
+power cycling,device,device_support
+power delivery,charging,device_support
+pre-built integrations,API,value_added_services
+pre-installed apps,applications,value_added_services
+premium 5g plan,plans,plan_change
+premium IoT plan,plans,plan_change
+premium channels,video services,value_added_services
+premium cloud backup,cloud,value_added_services
+premium global travel,plans,plan_change
+premium gps service,GPS,device_support
+premium package,plans,plan_change
+premium plan details,plans,plan_change
+premium plan,plans,plan_change
+premium protection plan,insurance,insurance_protection
+premium service,plans,plan_change
+premium translation service,other,other
+premium travel protection plan,insurance,insurance_protection
+premium wearable device insurance,insurance,insurance_protection
+premium,plans,plan_change
+prepaid department,plans,plan_change
+prepaid plan,plans,plan_change
+prepaid return labels,warranty,insurance_protection
+prepaid shipping label,warranty,insurance_protection
+prepaid,plans,plan_change
+prescription,other,other
+pricing explanation,plans,plan_change
+pricing options,plans,plan_change
+pricing plans,plans,plan_change
+pricing,plans,plan_change
+prioritized,other,other
+privacy data sharing,security,security_fraud
+privacy mode demonstration,security,security_fraud
+privacy policy explanation,security,security_fraud
+privacy policy,security,security_fraud
+privacy protection request,security,security_fraud
+privacy,security,security_fraud
+private network,connectivity,network_coverage
+pro 5g plan,plans,plan_change
+pro plan,plans,plan_change
+pro-rated rate,billing,billing
+proactive support restrictions,support,other
+processing date setting,billing,billing
+processing error,error,device_support
+processing power,device,device_support
+processing,other,other
+processor,device,device_support
+product options,other,other
+programming,other,other
+projector cooling system,device,device_support
+projector malfunction,device,device_support
+projector,device,device_support
+promotion,discounts,billing
+promotional credit,discounts,billing
+promotional discount,discounts,billing
+promotional offer,discounts,billing
+promotions department,discounts,billing
+proof of purchase,warranty,insurance_protection
+proposal,other,other
+prorated credit,billing,billing
+proration,billing,billing
+protection options,insurance,insurance_protection
+protection plan cancellation,cancellation,cancellation
+protection plan,insurance,insurance_protection
+protection plans,insurance,insurance_protection
+protector,accessories,accessories_iot
+protectors,accessories,accessories_iot
+protocol support,compatibility,device_support
+provision,activate,account_sim
+public Wi-Fi hotspot,wifi services,data_internet
+public Wi-Fi protection,security,security_fraud
+public Wi-Fi,wifi services,data_internet
+public wi-fi,wifi services,data_internet
+public wifi,wifi services,data_internet
+purchase offer,discounts,billing
+purchase,orders,orders_delivery
+push notifications,applications,value_added_services
+qr code payment assistance,billing,billing
+qr code payment system security,security,security_fraud
+qr code,billing,billing
+quote,billing,billing
+ransomware,malware,security_fraud
+rates,plans,plan_change
+re-enable,activate,account_sim
+re-pairing,bluetooth,device_support
+re-test,other,other
+real-time data,other,other
+reboot wait instruction,device,device_support
+reboot,device,device_support
+recall notification,warranty,insurance_protection
+receipt,billing,billing
+receive messages,messaging,calls_messaging
+receive,drop,drop
+recipient,billing,billing
+recipient's account,billing,billing
+reconnect,connectivity,network_coverage
+recover notes,backups,value_added_services
+recovery,backups,value_added_services
+recurring payments setup,billing,billing
+recycling,other,other
+reduce roaming costs,roaming,roaming_international
+reference note,support,other
+reference number,support,other
+referral program,loyalty,billing
+refund,billing,billing
+refurbished device,device,device_support
+region,country support,roaming_international
+register,activate,account_sim
+registration,activate,account_sim
+reinstall,applications,value_added_services
+remaining balance,balance,billing
+remote access connectivity,vpn,data_internet
+remote access,vpn,data_internet
+remote control,device,device_support
+remote device delivery,orders,orders_delivery
+remote device management,device management,device_support
+remote diagnostics malfunction,error,device_support
+remote diagnostics,support,other
+remote lock,security,security_fraud
+remote monitoring,IoT,accessories_iot
+remote password reset,authentication,account_sim
+remote reset,SIM card,account_sim
+remote resolution,support,other
+remote temperature control,IoT,accessories_iot
+remote troubleshooting,support,other
+remote wipe,security,security_fraud
+renewal failure,plans,plan_change
+renewal options,plans,plan_change
+renewed,plans,plan_change
+reopen,support,other
+repair appointment,appointments,device_support
+repair center,authorized partners,device_support
+repair claim,repair,device_support
+repair offer,repair,device_support
+repair process,repair,device_support
+repair program,repair,device_support
+repair quote,repair,device_support
+repair request creation,repair,device_support
+repair request form,repair,device_support
+repair request,repair,device_support
+repair scheduling,repair,device_support
+repair service,repair,device_support
+repair shop,authorized partners,device_support
+repair status,repair,device_support
+repair,repair,device_support
+repairing,repair,device_support
+repairs,repair,device_support
+replace,warranty,insurance_protection
+replacement SIM card,SIM card,account_sim
+replacement battery order,warranty,insurance_protection
+replacement case,accessories,accessories_iot
+replacement charger,warranty,insurance_protection
+replacement claim,warranty,insurance_protection
+replacement controller,warranty,insurance_protection
+replacement device,warranty,insurance_protection
+replacement gift card,other,other
+replacement hub,warranty,insurance_protection
+replacement instructions,warranty,insurance_protection
+replacement order,warranty,insurance_protection
+replacement pair,accessories,accessories_iot
+replacement phone case,accessories,accessories_iot
+replacement phone,warranty,insurance_protection
+replacement request,warranty,insurance_protection
+replacement unit,warranty,insurance_protection
+replacement,warranty,insurance_protection
+replacements,warranty,insurance_protection
+replug hub,wifi,data_internet
+report,other,other
+request alternative content,content filtering,security_fraud
+request credit for overage,billing,billing
+request feature,other,other
+resent,other,other
+reservation,orders,orders_delivery
+reserve,orders,orders_delivery
+reset button guidance,device,device_support
+reset mobile wallet,billing,billing
+reset network settings,connectivity,network_coverage
+reset password,authentication,account_sim
+reset settings,device,device_support
+reset,device,device_support
+resolution error,error,device_support
+resolution,other,other
+resolve access error,authentication,account_sim
+resolve server issues,cloud,value_added_services
+restart app,applications,value_added_services
+restart device suggestion,device,device_support
+restart device,device,device_support
+restart phone,device,device_support
+restart stream,video services,value_added_services
+restart suggestion,device,device_support
+restart,device,device_support
+restarting,device,device_support
+restocking fee,orders,orders_delivery
+restore data,backups,value_added_services
+restore services,backups,value_added_services
+restore,backups,value_added_services
+restrictions,content filtering,security_fraud
+retail location,appointments,device_support
+retail stores,appointments,device_support
+retention transfer,cancellation,cancellation
+return policy,orders,orders_delivery
+return request,orders,orders_delivery
+return,orders,orders_delivery
+reverse,billing,billing
+revert operating system,update,device_support
+revert,update,device_support
+rewards program,loyalty,billing
+roadside assistance,car,accessories_iot
+roaming add-ons,roaming,roaming_international
+roaming agreement,roaming,roaming_international
+roaming bundle,roaming,roaming_international
+roaming bundles,roaming,roaming_international
+roaming charges,roaming,roaming_international
+roaming fee,roaming,roaming_international
+roaming fees,roaming,roaming_international
+roaming options,roaming,roaming_international
+roaming package,roaming,roaming_international
+roaming plan options,roaming,roaming_international
+roaming protection,roaming,roaming_international
+roaming rates,roaming,roaming_international
+roaming settings issue,roaming,roaming_international
+roaming settings,roaming,roaming_international
+roaming setup,roaming,roaming_international
+roaming,roaming,roaming_international
+roium plan,plans,plan_change
+roles,authorization,account_sim
+rollback,update,device_support
+router reset instruction,wifi,data_internet
+router reset,wifi,data_internet
+router restart instruction,wifi,data_internet
+router restart,wifi,data_internet
+router,wifi,data_internet
+rugged case,accessories,accessories_iot
+running applications,applications,value_added_services
+rural coverage,connectivity,network_coverage
+safe mode,device,device_support
+safety hazards,other,other
+sales department,escalation,other
+salesforce integration,API,value_added_services
+same-day appointment,appointments,device_support
+samsung galaxy s21,device,device_support
+sap integration,API,value_added_services
+satellite signal,connectivity,network_coverage
+satisfaction guarantee,plans,plan_change
+savings confirmation,discounts,billing
+scanner,biometry,account_sim
+scene,IoT,accessories_iot
+scheduled call,other,other
+scheduled maintenance,connectivity,network_coverage
+scheduling system sync,applications,value_added_services
+scheduling,appointments,device_support
+screen damage,device damage,insurance_protection
+screen protector,accessories,accessories_iot
+screen reader software,accessibility,device_support
+screen repair,repair,device_support
+screen replacement,repair,device_support
+screen responsiveness,device,device_support
+screen size,device,device_support
+screen time,content filtering,security_fraud
+screen,device damage,insurance_protection
+search function,other,other
+secure file sharing app crashing,applications,value_added_services
+secure file sharing,cloud,value_added_services
+secure messaging,messaging,calls_messaging
+secure protocols,encryption,security_fraud
+secure server center,cloud,value_added_services
+secure servers,cloud,value_added_services
+secure storage,cloud,value_added_services
+security app,malware,security_fraud
+security audits,security,security_fraud
+security camera,IoT,accessories_iot
+security department,other,other
+security features,security,security_fraud
+security patch update,update,device_support
+security patches update,security,security_fraud
+security patches,malware,security_fraud
+security policies,security,security_fraud
+security protocols,security,security_fraud
+security question,verification,account_sim
+security recommendations,security,security_fraud
+security requirements,authentication,account_sim
+security risks,security,security_fraud
+security scan,security,security_fraud
+security team,security,security_fraud
+security verification,verification,account_sim
+security,security,security_fraud
+send messages,messaging,calls_messaging
+send,drop,drop
+sensor connection troubleshooting,IoT,accessories_iot
+sensor connectivity issues,IoT,accessories_iot
+sensor devices,IoT,accessories_iot
+sensor,IoT,accessories_iot
+sensors,IoT,accessories_iot
+serial number entry,device management,device_support
+serial number,device,device_support
+server location selection,cloud,value_added_services
+server maintenance,cloud,value_added_services
+server outage,connectivity,network_coverage
+server performance,cloud,value_added_services
+server,cloud,value_added_services
+servers,API,value_added_services
+service activation,activate,account_sim
+service availability,connectivity,network_coverage
+service cancellation,cancellation,cancellation
+service center location,authorized partners,device_support
+service center,authorized partners,device_support
+service credit resolution,billing,billing
+service credit,billing,billing
+service credits,billing,billing
+service difficulties,other,other
+service disruption,connectivity,network_coverage
+service disruptions,connectivity,network_coverage
+service failure,connectivity,network_coverage
+service fix,other,other
+service interruption,connectivity,network_coverage
+service issue,other,other
+service issues,other,other
+service outage,connectivity,network_coverage
+service outages,connectivity,network_coverage
+service plan,plans,plan_change
+service problem resolution,other,other
+service problem,other,other
+service request,other,other
+service restoration,connectivity,network_coverage
+service status confirmation,other,other
+service suspension,cancellation,cancellation
+service termination,cancellation,cancellation
+service troubleshooting,other,other
+service upgrade,plans,plan_change
+service,other,other
+services,other,other
+set data limit,usage,billing
+settings app,device,device_support
+settings configuration,device,device_support
+settings menu,device,device_support
+settings,device,device_support
+setup assistance,activate,account_sim
+setup error,activate,account_sim
+setup instructions,activate,account_sim
+setup link,activate,account_sim
+setup,activate,account_sim
+shared calendar,applications,value_added_services
+shared data plan,plans,plan_change
+shared plan,plans,plan_change
+ship,orders,orders_delivery
+shipment,orders,orders_delivery
+shipping address request,orders,orders_delivery
+shipping address,orders,orders_delivery
+shipping carrier,orders,orders_delivery
+shipping details,orders,orders_delivery
+shipping fee,orders,orders_delivery
+shipping information,orders,orders_delivery
+shipping label,warranty,insurance_protection
+shipping,orders,orders_delivery
+sign up,activate,account_sim
+sign-up form,activate,account_sim
+sign-up mistake,billing,billing
+sign-up,activate,account_sim
+signal boost,connectivity,network_coverage
+signal booster,connectivity,network_coverage
+signal issues,connectivity,network_coverage
+signal loss,connectivity,network_coverage
+signal strength check suggestion,connectivity,network_coverage
+signal strength,connectivity,network_coverage
+signal,connectivity,network_coverage
+sim card activation,SIM card,account_sim
+sim card compatibility issue,SIM card,account_sim
+sim card replacement,SIM card,account_sim
+sim card setup assistance,SIM card,account_sim
+sim card,SIM card,account_sim
+sleep goal,wearables,accessories_iot
+sleep tracking,wearables,accessories_iot
+slow connection,connectivity,network_coverage
+slow data speeds,connectivity,network_coverage
+slow data,connectivity,network_coverage
+slow internet speeds,connectivity,network_coverage
+slow loading times,connectivity,network_coverage
+slow restore speeds,backups,value_added_services
+slow speeds,connectivity,network_coverage
+slow,connectivity,network_coverage
+smart glasses,AR/VR,accessories_iot
+smart home devices connection,IoT,accessories_iot
+smart home hub,IoT,accessories_iot
+smart home integration,IoT,accessories_iot
+smart home security setup error,IoT,accessories_iot
+smart home security system,IoT,accessories_iot
+smart home setup,IoT,accessories_iot
+smart home,IoT,accessories_iot
+smart hub,IoT,accessories_iot
+smart light bulbs,IoT,accessories_iot
+smart lights,IoT,accessories_iot
+smart plan,plans,plan_change
+smart speaker connectivity,IoT,accessories_iot
+smart speaker data usage,usage,billing
+smart speaker sound quality,IoT,accessories_iot
+smart speaker,IoT,accessories_iot
+smart speakers,IoT,accessories_iot
+smart thermostat backup,backups,value_added_services
+smart thermostat configuration,IoT,accessories_iot
+smart thermostat connection,IoT,accessories_iot
+smart thermostat,IoT,accessories_iot
+smartphone,device,device_support
+smartphones,device,device_support
+smartwatch connectivity,wearables,accessories_iot
+smartwatch malfunction,wearables,accessories_iot
+smartwatch,wearables,accessories_iot
+sms marketing,marketing opt-out,account_sim
+sms,messaging,calls_messaging
+social media apps,applications,value_added_services
+social media management,other,other
+social media,applications,value_added_services
+social security number,verification,account_sim
+soft credit check,billing,billing
+soft reset,device,device_support
+software bug,error,device_support
+software glitch,error,device_support
+software issue identification,compatibility,device_support
+software issue,error,device_support
+software reset,device,device_support
+software update troubleshooting,update,device_support
+software update,update,device_support
+software updates,update,device_support
+software version request,update,device_support
+software version,update,device_support
+software,update,device_support
+solar panel consultation request,other,other
+solution,other,other
+song request,music services,value_added_services
+sonos app,applications,value_added_services
+sound quality,accessories,accessories_iot
+sound,accessories,accessories_iot
+spain,country support,roaming_international
+spam filter,content filtering,security_fraud
+spam folder,content filtering,security_fraud
+spam messages,content filtering,security_fraud
+spam,content filtering,security_fraud
+spanish,other,other
+spare SIM card,SIM card,account_sim
+speakbuds,accessories,accessories_iot
+speaker connectivity,bluetooth,device_support
+speaker malfunction diagnosis,repair,device_support
+speaker repair,repair,device_support
+speaker,repair,device_support
+speakers,bluetooth,device_support
+specialist,plans,plan_change
+specialized support,escalation,other
+specialized team,escalation,other
+speed boost,plans,plan_change
+speed,connectivity,network_coverage
+speeds,plans,plan_change
+split,cloud,value_added_services
+stand,accessories,accessories_iot
+standard plan,plans,plan_change
+standard rates,plans,plan_change
+static,accessories,accessories_iot
+stock,orders,orders_delivery
+stolen device,lost device,security_fraud
+stolen wallet recovery,other,other
+stolen,lost device,security_fraud
+storage capacity,storage,device_support
+storage space,storage,device_support
+storage,storage,device_support
+store appointment,appointments,device_support
+store credit,billing,billing
+store location,appointments,device_support
+store purchase,orders,orders_delivery
+store visit,appointments,device_support
+store,appointments,device_support
+stores,appointments,device_support
+streaming add-on,video services,value_added_services
+streaming buffering,video services,value_added_services
+streaming perks,video services,value_added_services
+streaming plan,video services,value_added_services
+streaming quality,video services,value_added_services
+streaming restrictions apply,video services,value_added_services
+streaming service,video services,value_added_services
+streaming services,video services,value_added_services
+streaming troubleshooting,video services,value_added_services
+streaming video,video services,value_added_services
+streaming,video services,value_added_services
+streaming-imizer,video services,value_added_services
+strong password implementation,authentication,account_sim
+student data plan upgrade,plans,plan_change
+student data plan,plans,plan_change
+student plan,plans,plan_change
+student plans,plans,plan_change
+study abroad plan,roaming,roaming_international
+subscription billing,billing,billing
+subscription error resolution,error,device_support
+subscription error,error,device_support
+subscription package,plans,plan_change
+subscription plan,plans,plan_change
+subscription renewal,plans,plan_change
+subscription status,plans,plan_change
+subscription,plans,plan_change
+suction cup,accessories,accessories_iot
+sunlight,camera,device_support
+supervisor contact,escalation,other
+supervisor update,escalation,other
+support number,support,other
+support team,support,other
+support ticket,support,other
+support,support,other
+survey request,support,other
+survey,support,other
+suspend service,cancellation,cancellation
+suspend,cancellation,cancellation
+suspension,cancellation,cancellation
+suspicious activity,security,security_fraud
+suspicious charges,billing,billing
+suspicious files,malware,security_fraud
+suspicious payment,billing,billing
+sustainability department,other,other
+switch app,applications,value_added_services
+switch,other,other
+switching providers,cancellation,cancellation
+sync,applications,value_added_services
+system access,authentication,account_sim
+system bug,error,device_support
+system configuration setup,other,other
+system error identification,error,device_support
+system error,error,device_support
+system glitch,error,device_support
+system integration issues,compatibility,device_support
+system issue check,error,device_support
+system issue,error,device_support
+system update,update,device_support
+system,error,device_support
+tablet camera malfunction,camera,device_support
+tablet connectivity,connectivity,network_coverage
+tablet cradle,accessories,accessories_iot
+tablet issue,device,device_support
+tablet keyboard connectivity,accessories,accessories_iot
+tablet mount,accessories,accessories_iot
+tablet stand,accessories,accessories_iot
+tablet,device,device_support
+tablets,device,device_support
+talk & text,plans,plan_change
+talk and text add-on,plans,plan_change
+talk,plans,plan_change
+targeting,analytics,value_added_services
+team members,authorization,account_sim
+technical difficulties,error,device_support
+technical difficulty,error,device_support
+technical guidance,support,other
+technical issue,error,device_support
+technical problem,error,device_support
+technical support escalation,escalation,other
+technical support team referral,escalation,other
+technical support team,support,other
+technical support transfer,escalation,other
+technical support,support,other
+technical team escalation,escalation,other
+technical team update,escalation,other
+technical team,escalation,other
+technician appointment,appointments,device_support
+technician scheduling,appointments,device_support
+technician support,support,other
+technician visit scheduling,appointments,device_support
+technician visit,appointments,device_support
+technician,appointments,device_support
+telemedicine,other,other
+temperature,IoT,accessories_iot
+tempered glass screen protector,accessories,accessories_iot
+temporarily locked,billing,billing
+temporary hotspot,wifi,data_internet
+temporary loaner phone service,repair,device_support
+temporary solution,other,other
+test call,other,other
+test message,messaging,calls_messaging
+test,other,other
+testing equipment,repair,device_support
+tethering connectivity,wifi,data_internet
+tethering,wifi,data_internet
+text message,messaging,calls_messaging
+text messages,messaging,calls_messaging
+text messaging,messaging,calls_messaging
+text,messaging,calls_messaging
+text-to-pay,billing,billing
+text-to-speech,accessibility,device_support
+texting plans,plans,plan_change
+texts,messaging,calls_messaging
+theft protection,insurance,insurance_protection
+theft,insurance,insurance_protection
+thermostat app update,IoT,accessories_iot
+thermostat connection,IoT,accessories_iot
+thermostat connectivity issue,IoT,accessories_iot
+thermostat connectivity problem,IoT,accessories_iot
+thermostat functionality,IoT,accessories_iot
+thermostat,IoT,accessories_iot
+third line,plans,plan_change
+third parties,security,security_fraud
+third-party app,applications,value_added_services
+third-party applications,applications,value_added_services
+third-party apps,applications,value_added_services
+third-party charges,billing,billing
+third-party integration platform,API,value_added_services
+third-party repair shops,authorized partners,device_support
+third-party services assistance,video services,value_added_services
+threats,malware,security_fraud
+three-way calling,calls,calls_messaging
+throttling issues,plans,plan_change
+throttling,plans,plan_change
+ticket request,repair,device_support
+tiered data plan,plans,plan_change
+timeline,repair,device_support
+tissue paper,camera,device_support
+toggle,other,other
+top-up methods,billing,billing
+top-up,billing,billing
+touchscreen,device damage,insurance_protection
+tour brackets,other,other
+tournamentelo,other,other
+tower failure,connectivity,network_coverage
+tower outage,connectivity,network_coverage
+tower,connectivity,network_coverage
+tracker connectivity,IoT,accessories_iot
+tracking app,location,device_support
+tracking details,orders,orders_delivery
+tracking information,orders,orders_delivery
+tracking number,orders,orders_delivery
+tracking,other,other
+trade-in eligibility check,upgrades,plan_change
+trade-in form,upgrades,plan_change
+trade-in processing,upgrades,plan_change
+trade-in program details,upgrades,plan_change
+trade-in program,upgrades,plan_change
+trade-in value,upgrades,plan_change
+trade-in,upgrades,plan_change
+traffic rerouting,connectivity,network_coverage
+training,support,other
+transaction history check,billing,billing
+transaction,billing,billing
+transcription fix,voicemail,calls_messaging
+transfer to customer retention,cancellation,cancellation
+transfer to fraud department,security,security_fraud
+transfer to sales,escalation,other
+transfer to specialized team,escalation,other
+transfer to support line,escalation,other
+transfer to technical support,escalation,other
+transfer to technical team,escalation,other
+transfer,escalation,other
+translation,other,other
+translator,other,other
+transmission,IoT,accessories_iot
+travel accessories,accessories,accessories_iot
+travel advisory services enrollment,roaming,roaming_international
+travel dates,roaming,roaming_international
+travel insurance,insurance,insurance_protection
+travel plans,roaming,roaming_international
+travel to canada,country support,roaming_international
+travel,roaming,roaming_international
+treatment plan,other,other
+trip cancellation,other,other
+troubleshoot Cloud Backup for IoT Devices,cloud,value_added_services
+troubleshoot smart speaker connectivity,IoT,accessories_iot
+troubleshooting advice,support,other
+troubleshooting guide,support,other
+troubleshooting steps,support,other
+troubleshooting,support,other
+tv connectivity,connectivity,network_coverage
+two-factor authentication setup,authentication,account_sim
+two-factor authentication,authentication,account_sim
+unable to log into email,email,value_added_services
+unable to log into social media apps,applications,value_added_services
+unauthorized access,security,security_fraud
+unauthorized activity,security,security_fraud
+unauthorized charge refund request,billing,billing
+unauthorized charge,billing,billing
+unauthorized charges,billing,billing
+unauthorized data plan charge,billing,billing
+unauthorized data usage,billing,billing
+unauthorized payment,billing,billing
+unauthorized transaction,billing,billing
+unauthorized users,security,security_fraud
+unavailable,other,other
+unexpected charge,billing,billing
+unexpected charges,billing,billing
+unexpected expenses,billing,billing
+uninstall,applications,value_added_services
+union mobile app instructions,applications,value_added_services
+union mobile device settings,device,device_support
+union mobile gift card terms,other,other
+union mobile insurance plan,insurance,insurance_protection
+union mobile integration,API,value_added_services
+union mobile promotion,discounts,billing
+union mobile x4,device,device_support
+union mobile,drop,drop
+union smart home package,IoT,accessories_iot
+union stream feature instructions,video services,value_added_services
+unionmobile.com,website,value_added_services
+unique identifier,verification,account_sim
+universal phone holder,accessories,accessories_iot
+unknown callers,calls,calls_messaging
+unlimited data plan,plans,plan_change
+unlimited data,plans,plan_change
+unlimited plan cancellation,cancellation,cancellation
+unlimited plan,plans,plan_change
+unlimited talk,plans,plan_change
+unlimited text,plans,plan_change
+unplug hub,wifi,data_internet
+unsecured network,security,security_fraud
+unsecured networks,security,security_fraud
+unstable,connectivity,network_coverage
+ununlimited plus,plans,plan_change
+unused apps close,applications,value_added_services
+unwanted app recommendations,content filtering,security_fraud
+unwanted apps,content filtering,security_fraud
+unwanted software,malware,security_fraud
+update payit card information,billing,billing
+update rollout,update,device_support
+update,update,device_support
+updates,update,device_support
+upgrade fee,upgrades,plan_change
+upgrade program,upgrades,plan_change
+upgrade rental,upgrades,plan_change
+upgrade to samsung galaxy s22 ultra,upgrades,plan_change
+upgrade,upgrades,plan_change
+upload,cloud,value_added_services
+uptime,cloud,value_added_services
+usage alerts,usage,billing
+usage data accuracy,usage,billing
+usage habits,usage,billing
+usage review,usage,billing
+usage statement offer,usage,billing
+usage,usage,billing
+usb cable,usb,device_support
+usb cables,usb,device_support
+usb port,usb,device_support
+usb,usb,device_support
+username correction,account,account_sim
+ussd,device,device_support
+utility bill request,kyc,account_sim
+utility bill,kyc,account_sim
+valid ID,kyc,account_sim
+vent mount,accessories,accessories_iot
+ventilation,device,device_support
+verification code,verification,account_sim
+verification method,verification,account_sim
+verification,verification,account_sim
+verify identity,verification,account_sim
+verify,verification,account_sim
+video appointment,appointments,device_support
+video calls,video services,value_added_services
+video conferencing,video services,value_added_services
+video playback quality,video services,value_added_services
+video storage,video services,value_added_services
+video streaming,video services,value_added_services
+video tutorials,video services,value_added_services
+video,video services,value_added_services
+videos,video services,value_added_services
+view history,website,value_added_services
+virtual assistant,voice assistant,accessories_iot
+virtual item purchase failure,applications,value_added_services
+virtual private network,VPN,data_internet
+virtual reality,AR/VR,accessories_iot
+virtual server,cloud,value_added_services
+virtual try-on,AR/VR,accessories_iot
+virus scan,malware,security_fraud
+virus,malware,security_fraud
+viruses,malware,security_fraud
+visibility,location,device_support
+visit,appointments,device_support
+visiting a store,appointments,device_support
+visual voicemail setup,voicemail,calls_messaging
+voice assistant,voice assistant,accessories_iot
+voice assistants,voice assistant,accessories_iot
+voice calling,voice services,calls_messaging
+voice calls,voice services,calls_messaging
+voice commands,voice services,calls_messaging
+voice control,voice services,calls_messaging
+voice minutes,voice services,calls_messaging
+voice quality,voice services,calls_messaging
+voice roaming,roaming,roaming_international
+voice services,voice services,calls_messaging
+voice,voice services,calls_messaging
+voice-to-text,voice services,calls_messaging
+voicemail box,voicemail,calls_messaging
+voicemail clearing,voicemail,calls_messaging
+voicemail password reset,voicemail,calls_messaging
+voicemail services,voicemail,calls_messaging
+voicemail setup,voicemail,calls_messaging
+voicemail transcription,voicemail,calls_messaging
+voicemail,voicemail,calls_messaging
+volume levels,volume,device_support
+volume,volume,device_support
+vpn configuration failure,vpn,data_internet
+vpn connection failure,vpn,data_internet
+vpn connection issues,vpn,data_internet
+vpn connection,vpn,data_internet
+vpn connectivity issue,vpn,data_internet
+vpn connectivity,vpn,data_internet
+vpn for business,vpn,data_internet
+vpn issues,vpn,data_internet
+vpn plan,vpn,data_internet
+vpn protocols,vpn,data_internet
+vpn server switch,vpn,data_internet
+vpn speed optimization,vpn,data_internet
+vpn troubleshooting,vpn,data_internet
+vpn,vpn,data_internet
+vr accessories,AR/VR,accessories_iot
+vr advertising,AR/VR,accessories_iot
+vr headset,AR/VR,accessories_iot
+vr headsets,AR/VR,accessories_iot
+wait time,support,other
+warehouse,orders,orders_delivery
+warranty claim,warranty,insurance_protection
+warranty repair,warranty,insurance_protection
+warranty replacement,warranty,insurance_protection
+warranty,warranty,insurance_protection
+watch,wearables,accessories_iot
+water damage,device damage,insurance_protection
+waze,GPS,device_support
+weak Wi-Fi signal,wifi,data_internet
+weak signal,connectivity,network_coverage
+wearable connectivity,wearables,accessories_iot
+wearable device,wearables,accessories_iot
+wearables,wearables,accessories_iot
+web portal,website,value_added_services
+webpage,website,value_added_services
+website access,website,value_added_services
+website blocking,website,value_added_services
+website restrictions,website,value_added_services
+website,website,value_added_services
+websites,website,value_added_services
+whitelisted,content filtering,security_fraud
+wi-fi calling,wifi,data_internet
+wi-fi encryption,wifi,data_internet
+wifi calling,wifi,data_internet
+wifi configuration,wifi,data_internet
+wifi connection issue,wifi,data_internet
+wifi connectivity check,wifi,data_internet
+wifi hotspot,wifi,data_internet
+wifi network,wifi,data_internet
+wifi protect,wifi,data_internet
+wifi suggestion,wifi,data_internet
+wifi switch check,wifi,data_internet
+wifi switch,wifi,data_internet
+wifi,wifi,data_internet
+window,other,other
+wireguard,VPN,data_internet
+wireless & networks,wifi services,data_internet
+wireless charging pad malfunction,wireless charging,device_support
+wireless charging pad not working,wireless charging,device_support
+wireless charging pad,wireless charging,device_support
+wireless charging,wireless charging,device_support
+wireless earbuds connectivity,accessories,accessories_iot
+wireless earbuds,accessories,accessories_iot
+wireless headphones,accessories,accessories_iot
+wireless internet,wifi services,data_internet
+work circle,calls,calls_messaging
+workarounds,other,other
+workflows,API,value_added_services
+xperia 5g,device,device_support
+yearly plan,plans,plan_change
+zapier,API,value_added_services
+zoom app,applications,value_added_services
