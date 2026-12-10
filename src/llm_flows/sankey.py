@@ -75,7 +75,6 @@ Rules:
 - agent_processing_keywords: List each action the agent took or offered. Use one keyword per action. 
 - resolution: Exact final status keyword from Resolution section in this summary.
 - duration: Exact statement from Duration section.
-- Use lowercase. Use the same wording in all lists.
 
 Example input:
 Summary:

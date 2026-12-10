@@ -50,11 +50,11 @@ The summary must contain these sections:
 1. Initial request: Extract the customer problem from the agent answer. State it in one or two sentences. Use the agent's words for the fault symptom.
 2. Agent response: State the agent action. Name each diagnostic step and each fix.
 3. Resolution: State the final status. Use one of these terms: resolved, not resolved, escalated, pending, canceled.
-4. Customer intent keywords: Give 1 to 4 terms. These terms name the customer goal (for example: restore service, change plan, block number, get refund).
+4. Customer intent keywords: Give 1 to 4 terms. These terms name the customer goal (for example: reset password, change plan, block number, get refund, service cancellation).
 5. Domain keywords: Give 3 to 8 terms. Split them into these groups:
-   - Service: the telecom service (for example: VoLTE, MPLS, FTTH, SMS, Roaming, International Services).
-   - Device: the equipment (for example: ONT, router, SIM, handset model, VR headset, headphones). Write device name as it is written in text.
-   - Fault: the problem type (for example: no data, dropped call, one-way audio, authentication failure).
+   - Service: the telecom service (for example: VoIP, Data Recovery, Japan premium plan, cloud backup, promotional credit).
+   - Device: the equipment (for example: Samsung Galaxy S21, ZTE Blade A7 Prime, VR headset). Write device name as it is written in text.
+   - Fault: the problem type (for example: defective phone case battery, device incompatibility, latency issue, network issue).
 6. Duration: State the issue duration only if the agent answer gives it. If the agent answer does not give it, write "not discussed".
 
 Rules:
