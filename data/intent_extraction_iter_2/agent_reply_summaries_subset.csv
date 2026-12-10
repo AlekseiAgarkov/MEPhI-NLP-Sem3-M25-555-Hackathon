@@ -1,0 +1,371 @@
+conversation_id,summary,conversation_size,processing_duration_s
+00547c0f210b4519827b65bf626c47b1,"1. Initial request: The customer wants to change from the Premium Plan to the Standard Plan to remove theft protection.
+2. Agent response: The agent verified the customer's identity. The agent reviewed the current protection plan details. The agent explained the difference between the Premium Plan and the Standard Plan. The agent offered to switch the customer to the Standard Plan. The agent confirmed the price difference. The agent processed the plan change.
+3. Resolution: resolved
+4. Customer intent keywords: change plan, remove theft protection, switch plan, update coverage
+5. Domain keywords:
+   - Service: Premium Plan, Standard Plan, accidental damage coverage, extended warranty
+   - Device: not discussed
+   - Fault: not discussed
+6. Duration: not discussed
+",8,32.90112905899878
+0064d6329bd643e0b6408ef4df9618bd,"1. Initial request: The customer states they are unable to access their data.
+2. Agent response: The agent requested identity verification. The agent informed the customer that the system could not verify the identity. The agent refused to bypass security protocols. The agent transferred the call to the technical support team.
+3. Resolution: escalated
+4. Customer intent keywords: access data, verify identity
+5. Domain keywords:
+   - Service: Union Mobile
+   - Device: not discussed
+   - Fault: system issue
+6. Duration: not discussed
+",6,4.868973773001926
+009dce5c31474c40b73330d22fff81b5,"1. Initial request: Customer Gwendolyn reports that her mobile phone is lost and requests assistance in locating the device.
+2. Agent response: Agent checked account details and guided customer to download the Union Mobile app to use the ""Find My Device"" feature. Agent also provided a web-based link to access the same feature.
+3. Resolution: resolved
+4. Customer intent keywords: locate device, find phone, mobile app, device tracking
+5. Domain keywords:
+   - Service: mobile app, Find My Device
+   - Device: mobile phone
+   - Fault: lost phone
+6. Duration: not discussed
+",11,5.355103645997588
+00b40f50ffab4b118b42bf4d99fc5dfb,"1. Initial request: not stated
+2. Agent response: The agent transferred the call to the international roaming department.
+3. Resolution: pending
+4. Customer intent keywords: international roaming, account access
+5. Domain keywords:
+   - Service: international roaming
+   - Device: not discussed
+   - Fault: not discussed
+6. Duration: not discussed
+",7,3.160297498019645
+00ba1bf39b774856a554603f764e4c2e,"1. Initial request: The customer reports issues with the secure messaging service. The agent identified a compatibility issue between the secure messaging app and the device's operating system.
+
+2. Agent response: The agent checked the device and operating system. The agent identified a compatibility issue. The agent transferred the call to the technical support team.
+
+3. Resolution: resolved
+
+4. Customer intent keywords: secure messaging service, compatibility issue, technical support
+
+5. Domain keywords:
+   - Service: secure messaging service
+   - Device: not discussed
+   - Fault: compatibility issue
+
+6. Duration: not discussed
+",9,5.452034719986841
+00cd8b2b7cf3475592e26bbcfebb922f,"1. Initial request: The customer reported a business-grade messaging issue and requested identity verification.
+2. Agent response: The agent verified identity using the account PIN. The agent checked the messaging service status and identified an area outage. The agent applied a complimentary month of messaging and a discount on the next month's service.
+3. Resolution: resolved
+4. Customer intent keywords: business messaging, identity verification, service credit, service discount
+5. Domain keywords:
+   - Service: business-grade messaging
+   - Device: not discussed
+   - Fault: area outage
+6. Duration: not discussed
+",11,5.371042540005874
+00d583916131477d86ae893dd94a4090,"1. Initial request: The customer reported suspicious activity on her account and requested verification of her account PIN.
+2. Agent response: The agent checked the account, identified unauthorized access attempts, and flagged the account for additional security measures. The agent instructed the customer to reset the verification code and offered delivery via text message or email. The agent sent the code to the customer's phone.
+3. Resolution: resolved
+4. Customer intent keywords: reset verification code, verify account PIN, block unauthorized access, account security
+5. Domain keywords:
+   - Service: account security
+   - Device: phone
+   - Fault: unauthorized access
+6. Duration: not discussed
+",10,5.4946479740028735
+00d65c965f8546ef8f23b3929d1e4ae4,"1. Initial request: The customer reports issues with subscription payments and confirms a fraudulent charge of $500.
+2. Agent response: The agent checked for suspicious activity, reversed the $500 charge, and placed a freeze on the account.
+3. Resolution: resolved
+4. Customer intent keywords: reverse charge, freeze account, fraudulent charge, refund
+5. Domain keywords:
+   - Service: subscription payments
+   - Device: not discussed
+   - Fault: fraudulent charge
+6. Duration: not discussed
+",8,4.406387123017339
+00ddde3719a94e53b3ea19bd7cc2450b,"1. Initial request: The customer reports that phone mounts and holders are not functioning properly with their device.
+2. Agent response: The agent asked for account details and device information. The agent suggested cleaning the mounts with water-based alcohol and reattaching the phone. The agent offered a replacement set of mounts and holders. The agent arranged for expedited shipping of the replacement set.
+3. Resolution: resolved
+4. Customer intent keywords: replace mounts, fix phone holder, get discount, expedited shipping
+5. Domain keywords:
+   - Service: Union Mobile
+   - Device: phone mounts and holders
+   - Fault: compatibility issue, damaged mounts
+6. Duration: not discussed
+",12,5.964281813998241
+00e94a149658411ca6e1ae17f7654a99,"1. Initial request: The customer reported a device that would not turn on.
+2. Agent response: The agent guided the customer through a power button reset, battery removal and reinsertion, SIM tray removal, and booting into Safe Mode. The agent scheduled an appointment for a repair center visit.
+3. Resolution: escalated
+4. Customer intent keywords: device reset, hardware issue, repair appointment
+5. Domain keywords:
+   - Service: repair center
+   - Device: Samsung
+   - Fault: hardware issue
+6. Duration: not discussed
+",10,4.6458994949935
+00eef3cfeacc4abdb3823f5f95aaac44,"1. Initial request: The customer reported experiencing slow speeds when accessing websites or apps.
+2. Agent response: The agent asked for the device type and software version. The agent requested the account PIN to run tests. The agent identified high network traffic as the cause. The agent recommended switching to Wi-Fi. The agent increased the data limit. The agent offered an international roaming package.
+3. Resolution: resolved
+4. Customer intent keywords: slow speeds, increase data limit, international roaming
+5. Domain keywords:
+   - Service: Data plan
+   - Device: not discussed
+   - Fault: slow speeds
+6. Duration: not discussed
+",9,5.257041784003377
+01513da06fbb49c2a9e85b25cd4228ed,"1. Initial request: Customer reports devices are not connecting properly and expects to receive data.
+2. Agent response: Agent checked the system, suggested restarting devices and verifying IoT platform and protocol settings, and guided customer through a factory reset.
+3. Resolution: resolved
+4. Customer intent keywords: connect devices, receive data, reset devices
+5. Domain keywords:
+   - Service: Union Mobile
+   - Device: not discussed
+   - Fault: software issue
+6. Duration: not discussed
+",12,4.110336323996307
+01c9b1b8e548466ab04da16f02853c9e,"1. Initial request: The customer states they are unable to access their account with their policy number.
+2. Agent response: The agent checked the policy number and informed the customer it was not found. The agent directed the customer to call the dedicated insurance line to track the device and file a claim.
+3. Resolution: escalated
+4. Customer intent keywords: track device, file claim, locate device
+5. Domain keywords:
+   - Service: insurance line
+   - Device: not discussed
+   - Fault: not found policy number
+6. Duration: not discussed
+",7,4.66417373198783
+07c8492be5cf456e92fb8faa50d54aaa,"1. Initial request: Customer reports annoying alerts related to location services.
+2. Agent response: Agent guided customer to turn off Location Services, disable Location Privacy, remove unwanted location-based alerts, and log in to the website to update Location Preferences.
+3. Resolution: resolved
+4. Customer intent keywords: disable location services, update location preferences, stop alerts
+5. Domain keywords:
+   - Service: Union Mobile
+   - Device: not discussed
+   - Fault: location-based alerts
+6. Duration: not discussed
+",14,4.360701041005086
+0b1546cb945941adbe6b258a12378d22,"1. Initial request: The customer reports trouble logging into email and social media accounts. The agent asks the customer to reset their passwords and restarts the phone.
+
+2. Agent response: The agent guides the customer to delete and re-add the email account in ""Mail, Contacts, Calendars"". The agent then instructs the customer to perform a ""Reset Network Settings"" in ""General"" settings.
+
+3. Resolution: resolved
+
+4. Customer intent keywords: reset password, delete account, reset network settings, log in
+
+5. Domain keywords:
+   - Service: email, social media
+   - Device: phone
+   - Fault: connectivity issues, phone settings
+
+6. Duration: not discussed
+",13,5.839590841002064
+0b1a4b42b0124b059d26533eab9f759b,"1. Initial request: The customer reports that his IoT device's VPN connection fails. He states the specific issue is that the VPN does not connect.
+
+2. Agent response: The agent checked the device's firmware version. The agent remotely accessed the device to review VPN settings. The agent fixed the incorrect VPN configuration. The agent checked the device's IP address type. The agent updated the device's IP address to a static one.
+
+3. Resolution: resolved
+
+4. Customer intent keywords: connect VPN, fix configuration, update IP, remote access
+
+5. Domain keywords:
+   - Service: VPN
+   - Device: IoT device
+   - Fault: VPN configuration, static IP, connectivity issue
+
+6. Duration: not discussed
+",14,6.046743796003284
+0ca538cba3e44d2b963ec07d95884e30,"1. Initial request: Customer Bill reports an issue preventing access to call recording.
+2. Agent response: Agent checked account and identified system issue. Agent transferred customer to technical support team.
+3. Resolution: escalated
+4. Customer intent keywords: access call recording, system issue
+5. Domain keywords:
+   - Service: call recording
+   - Device: not discussed
+   - Fault: system issue
+6. Duration: not discussed
+",6,3.9691116600006353
+1b61ca2fd6db4404b9f5f1678f6f3563,"1. Initial request: The customer reported a problem with their projector. The agent restated the issue as a projector malfunction.
+
+2. Agent response: The agent suggested resetting the projector by unplugging it and waiting 30 seconds. The agent then offered to send a replacement projector. The agent also offered to send troubleshooting steps via email. The agent later stated the customer must bring the device to the store for repair.
+
+3. Resolution: not resolved
+
+4. Customer intent keywords: projector issue, replacement projector, store repair
+
+5. Domain keywords:
+   - Service: Union Mobile
+   - Device: projector
+   - Fault: projector malfunction
+
+6. Duration: not discussed
+",13,5.764364243979799
+22ccc28b979c4f318a548a4c783031ce,"1. Initial request: Tracy reports that the On Demand service is not loading properly.
+2. Agent response: The agent verified Tracy's identity, checked the account, and instructed Tracy to restart the device. The agent then checked the status internally and applied a complimentary month of service as a courtesy.
+3. Resolution: pending
+4. Customer intent keywords: service issue, get refund, get discount, verify identity
+5. Domain keywords:
+   - Service: On Demand service
+   - Device: not discussed
+   - Fault: not loading properly
+6. Duration: not discussed
+",18,4.888849089998985
+25fa69051fdc45598414ff0f9f70202a,"1. Initial request: Customer reported trouble syncing their mobile device with their business's calendar and scheduling system.
+2. Agent response: Agent suggested disabling and re-enabling the Outlook app, then resetting the app's sync settings.
+3. Resolution: not resolved
+4. Customer intent keywords: sync calendar, fix Outlook, device sync, business system
+5. Domain keywords:
+   - Service: calendar and scheduling system
+   - Device: mobile device
+   - Fault: syncing process issue
+6. Duration: not discussed
+",26,4.529726576991379
+263949202e9a4b92b782824b52354736,"1. Initial request: The customer, Bessie, reports experiencing issues with her phone and headphones.
+2. Agent response: The agent asked if the customer had restarted the phone and headphones. The agent transferred the call to the technical support team.
+3. Resolution: escalated
+4. Customer intent keywords: restart phone, restart headphones, technical support
+5. Domain keywords:
+   - Service: Union Mobile
+   - Device: phone, headphones
+   - Fault: not discussed
+6. Duration: not discussed
+",5,4.260932520002825
+277144d249a84fedb5cebc70a797c7ae,"1. Initial request: The customer reports an issue with call forwarding.
+2. Agent response: The agent transferred the customer to the technical support team.
+3. Resolution: escalated
+4. Customer intent keywords: call forwarding, service issue
+5. Domain keywords:
+   - Service: call forwarding
+   - Device: not discussed
+   - Fault: call forwarding issue
+6. Duration: not discussed
+",4,3.516495091986144
+27a1f07e2e574d6bb605692aa1a280b7,"1. Initial request: The customer wants to secure their device when using public Wi-Fi.
+2. Agent response: The agent enabled Wi-Fi encryption and recommended using a Virtual Private Network (VPN).
+3. Resolution: resolved
+4. Customer intent keywords: secure device, public Wi-Fi, encryption, VPN
+5. Domain keywords:
+   - Service: public Wi-Fi
+   - Device: device
+   - Fault: security concern
+6. Duration: not discussed
+",15,4.1253652189916465
+288a6213af6548a8953d2155d6b2d8ee,"1. Initial request: The customer reports issues with compatibility between their Samsung phone and Zenith AR glasses.
+2. Agent response: The agent checked troubleshooting steps and transferred the customer to the technical support team.
+3. Resolution: escalated
+4. Customer intent keywords: compatibility issue, transfer to specialist
+5. Domain keywords:
+   - Service: VR and AR support
+   - Device: Samsung phones, Zenith AR glasses
+   - Fault: compatibility issue
+6. Duration: not discussed
+",5,4.4648933289863635
+3763308cb5784e72a702fd973549042f,"1. Initial request: The customer requested assistance with setting up IoT integration services, specifically for a Nest thermostat and Philips Hue light bulbs.
+
+2. Agent response: The agent activated the IoT feature on the customer's plan. The agent verified compatibility for the Nest thermostat and Philips Hue bulbs. The agent guided the customer through downloading the Nest app and Philips Hue app. The agent confirmed that all devices were set up and working properly.
+
+3. Resolution: resolved
+
+4. Customer intent keywords: IoT integration, smart thermostat setup, light bulb setup, app download
+
+5. Domain keywords:
+   - Service: IoT integration services
+   - Device: Nest thermostat, Philips Hue bulbs
+   - Fault: not discussed
+
+6. Duration: not discussed
+",15,6.7172152849962
+3cd8067a996b420fb0836f426d445259,"1. Initial request: The customer reported a device issue that appeared to be caused by a corrupted file.
+2. Agent response: The agent requested a remote session, deleted a corrupted file, and restarted the device. The agent recommended visiting a store for a hardware inspection.
+3. Resolution: not resolved
+4. Customer intent keywords: device issue, corrupted file, hardware inspection
+5. Domain keywords:
+   - Service: Union Mobile
+   - Device: not specified
+   - Fault: corrupted file, hardware issue
+6. Duration: not discussed
+",16,5.12308148999
+421071fbe1a04bcaba7a71cbb94299a0,"1. Initial request: Customer Niles reports a problem with his data connection that affects his streaming experience.
+2. Agent response: Agent checked account information and confirmed device type. Agent reset data settings.
+3. Resolution: resolved
+4. Customer intent keywords: reset data settings, improve streaming experience, data connection issue
+5. Domain keywords:
+   - Service: Unlimited Data plan
+   - Device: not discussed
+   - Fault: data connection problem
+6. Duration: not discussed
+",18,4.652318844979163
+528be72205234b81b70984c368ce38c3,"1. Initial request: The customer reported issues with data allocation and dropped calls.
+2. Agent response: The agent verified identity, checked the account, corrected the data allocation, and sent a signal boost.
+3. Resolution: resolved
+4. Customer intent keywords: data allocation, dropped calls, connectivity
+5. Domain keywords:
+   - Service: Data plan
+   - Device: not discussed
+   - Fault: data allocation issue, dropped calls, connectivity issue
+6. Duration: not discussed
+",16,4.254303380992496
+7ed6aecf94b540b796e29964fbecba6d,"1. Initial request: The customer stated that the current 5GB plan is insufficient for AR streaming needs. The agent offered to upgrade the plan to 10GB.
+
+2. Agent response: The agent checked the customer's current plan. The agent identified that the 5GB plan was insufficient. The agent offered a 10GB plan. The agent confirmed the additional cost of $20 per month. The agent offered a discount on the next bill. The agent advised the customer to use Wi-Fi instead of cellular data. The agent suggested adjusting AR streaming settings to lower resolution. The agent suggested using the data monitoring tool to track usage. The agent updated the customer's plan to the 10GB tier.
+
+3. Resolution: resolved
+
+4. Customer intent keywords: upgrade plan, increase data, AR streaming, reduce data usage
+
+5. Domain keywords:
+   - Service: 5GB plan, 10GB plan, data plan
+   - Device: not discussed
+   - Fault: insufficient data, AR streaming needs
+
+6. Duration: not discussed
+",19,9.051921143982327
+9539fe59b91b47d69a75c6a80d18612d,"1. Initial request: Customer Rhea reports receiving spam calls and messages from specific numbers or groups.
+2. Agent response: Agent explained how to use the Call Blocking feature and Spam Filter feature. Agent requested account PIN. Agent created a ticket for technical team. Agent suggested using Call Forwarding feature.
+3. Resolution: escalated
+4. Customer intent keywords: block number, spam filter, call blocking, forward calls
+5. Domain keywords:
+   - Service: Call Blocking, Spam Filter, Call Forwarding
+   - Device: phone
+   - Fault: spam messages
+6. Duration: not discussed
+",17,5.234790973016061
+a4329c62758d4310b874aa9c5182e13b,"1. Initial request: The customer reports issues with contactless payments. The customer requests troubleshooting steps for the problem.
+2. Agent response: The agent suggested restarting the phone and checking for software updates. The agent transferred the call to the technical support team.
+3. Resolution: escalated
+4. Customer intent keywords: contactless payments, restart phone, software update, technical support
+5. Domain keywords:
+   - Service: contactless payments
+   - Device: not discussed
+   - Fault: payment issue
+6. Duration: not discussed
+",4,4.678023167012725
+c0fbb716ce5d4381a6ae250f0a96169f,"1. Initial request: The customer reports experiencing data collection issues and asks for assistance with their device setup.
+2. Agent response: The agent checked the network status, requested the account number, suggested resetting devices to factory settings, requested the device serial number, and checked the hardware. The agent also suggested connecting the device to a different network.
+3. Resolution: escalated
+4. Customer intent keywords: data collection, reset devices, connect device
+5. Domain keywords:
+   - Service: data collection
+   - Device: not discussed
+   - Fault: connectivity issue
+6. Duration: not discussed
+",17,5.684681102022296
+c33a02d049e94d5e9c0c6872d13aca38,"1. Initial request: The customer wants to purchase a rugged case for their UM-T100 tablet.
+2. Agent response: The agent verified the customer's identity, recommended a rugged case in black or blue, added the item to the shopping cart, and processed payment via credit card.
+3. Resolution: resolved
+4. Customer intent keywords: purchase case, add to cart, process payment
+5. Domain keywords:
+   - Service: Union Mobile
+   - Device: UM-T100
+   - Fault: not discussed
+6. Duration: not discussed
+",20,5.504555191990221
+ed9b8f34349743f3a89273a93324fdf6,"1. Initial request: Customer Nadine reports an issue with her home automation system and asks for troubleshooting steps.
+2. Agent response: Agent asked about the system type and commands, checked for SmartThings app updates, reset the hub by unplugging and replugging it, and sent a replacement hub.
+3. Resolution: resolved
+4. Customer intent keywords: home automation, reset system, replace hub
+5. Domain keywords:
+   - Service: home automation
+   - Device: SmartThings app, hub
+   - Fault: hub issue
+6. Duration: not discussed
+",24,5.501448552997317
