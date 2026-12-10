@@ -64,7 +64,7 @@ JSON schema:
   "fault": ["<string>", ...],
   "agent_processing_keywords": ["<string>", ...],
   "resolution": "<string>",
-  "duration": "<string>",
+  "duration": "<string>"
 }}
 
 Rules:
@@ -97,7 +97,7 @@ Example output:
   "fault": ["slow data"],
   "agent_processing_keywords": ["international data plan", "plan update"],
   "resolution": "resolved",
-  "duration": "three days",
+  "duration": "three days"
 }}
 
 Conversation summary:
