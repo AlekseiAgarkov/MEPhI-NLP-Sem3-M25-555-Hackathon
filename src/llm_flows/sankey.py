@@ -68,9 +68,9 @@ JSON schema:
 
 Rules:
 - Use ASD-STE100 Simplified Technical English. Use short sentences. Use approved technical nouns. Use one term for one item.
-- customer_intent_keywords: List the customer goal terms from the summary. Give 3 to 6 terms. Examples: "restore service", "change plan", "block number", "get refund".
-- domain_keywords: List the domain terms from the summary. Give 3 to 8 terms. Include service, device, fault, and network element terms. Examples: "VoLTE", "ONT", "no data", "HLR".
-- agent_processing_keywords: List each action the agent took or offered. Use one keyword per action. Examples: "identity verification", "network status check", "software update", "network mode switch", "network settings reset", "data boost", "bill discount", "escalation to engineering", "transfer to support line".
+- customer_intent_keywords: List the customer goal terms from the summary. 
+- domain_keywords: List the domain terms from the summary. 
+- agent_processing_keywords: List each action the agent took or offered. Use one keyword per action. 
 - resolved_keywords: List the customer_intent_keywords that the agent resolved or addressed in this summary.
 - cancelled_keywords: List the customer_intent_keywords that the agent did not resolve in this summary.
 - Every item in customer_intent_keywords must appear in exactly one of resolved_keywords or cancelled_keywords.
