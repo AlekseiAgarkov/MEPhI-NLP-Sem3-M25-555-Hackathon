@@ -2,7 +2,7 @@ keyword,value,intent
 #1,other,other
 #6,other,other
 #91#,other,other
-$10 per GB,plans,plan_change
+$10 per gb,plans,plan_change
 $10,other,other
 $100 credit,plans,plan_change
 $108,other,other
@@ -17,304 +17,293 @@ $60,other,other
 1000 minutes,plans,plan_change
 1000 texts,plans,plan_change
 1000-minute plan,plans,plan_change
-10GB Plan,plans,plan_change
-10GB data plan,plans,plan_change
-10GB plan,plans,plan_change
-10GB shared plan,plans,plan_change
-10GB,plans,plan_change
-10gb data add-on,plans,plan_change
-10gb data plan,plans,plan_change
-10gb data,plans,plan_change
 10gb plan,plans,plan_change
+10gb data plan,plans,plan_change
+10gb shared plan,plans,plan_change
 10gb,plans,plan_change
+10gb data add-on,plans,plan_change
+10gb data,plans,plan_change
 12 months,plans,plan_change
 12-month plan,plans,plan_change
-15GB plan,plans,plan_change
+15gb plan,plans,plan_change
 15gb,plans,plan_change
-1GB,plans,plan_change
+1gb,plans,plan_change
 200 countries,plans,plan_change
-20GB plan,plans,plan_change
 20gb plan,plans,plan_change
 20gb,plans,plan_change
 24 hours,other,other
 24/7 support,support,other
-2GB data,plans,plan_change
-2GB,plans,plan_change
+2gb data,plans,plan_change
+2gb,plans,plan_change
 2gb limit,plans,plan_change
 30 days,other,other
 30gb,plans,plan_change
-3G,3G,network_coverage
+3g,3G,network_coverage
 3d modeling,other,other
-401 Unauthorized,errors,device_support
-4G LTE,4G,network_coverage
-4G coverage,4G,network_coverage
-4G network,4G,network_coverage
-4G,4G,network_coverage
-4g data,4G,network_coverage
+401 unauthorized,errors,device_support
+4g lte,4G,network_coverage
+4g coverage,4G,network_coverage
 4g network,4G,network_coverage
+4g,4G,network_coverage
+4g data,4G,network_coverage
 50% off,discounts,billing
 500 minutes,plans,plan_change
-50GB plan,plans,plan_change
-50GB,plans,plan_change
+50gb plan,plans,plan_change
+50gb,plans,plan_change
 555-5678,other,other
-5G Basic,5G,network_coverage
-5G Plus,5G,network_coverage
-5G Pro,5G,network_coverage
-5G Unlimited,5G,network_coverage
-5G connectivity,5G,network_coverage
-5G coverage,5G,network_coverage
-5G data,5G,network_coverage
-5G gaming disconnections,5G,network_coverage
-5G network,5G,network_coverage
-5G plan explanation,5G,network_coverage
-5G service issues,5G,network_coverage
-5G signal,5G,network_coverage
-5G streaming,5G,network_coverage
-5G,5G,network_coverage
-5G-enabled device,5G,network_coverage
-5GB free data,plans,plan_change
-5GB international data plan,plans,plan_change
-5GB limit,plans,plan_change
-5GB plan,plans,plan_change
-5GB,plans,plan_change
-5TB,plans,plan_change
+5g basic,5G,network_coverage
+5g plus,5G,network_coverage
+5g pro,5G,network_coverage
+5g unlimited,5G,network_coverage
+5g connectivity,5G,network_coverage
+5g coverage,5G,network_coverage
+5g data,5G,network_coverage
+5g gaming disconnections,5G,network_coverage
 5g network,5G,network_coverage
+5g plan explanation,5G,network_coverage
+5g service issues,5G,network_coverage
+5g signal,5G,network_coverage
+5g streaming,5G,network_coverage
 5g,5G,network_coverage
+5g-enabled device,5G,network_coverage
+5gb free data,plans,plan_change
+5gb international data plan,plans,plan_change
+5gb limit,plans,plan_change
+5gb plan,plans,plan_change
 5gb,plans,plan_change
+5tb,plans,plan_change
 6 months,plans,plan_change
 6-month plan,plans,plan_change
 750-minute plan,plans,plan_change
-7GB plan,plans,plan_change
-ABC Phone,device,device_support
-API access,API,value_added_services
-API,API,value_added_services
-APN,connectivity,network_coverage
-AR app update,AR/VR,accessories_iot
-AR glasses,AR/VR,accessories_iot
-AR streaming,AR/VR,accessories_iot
-Add Plan,plans,plan_change
-Add Tag,drop,drop
-Advanced Plan,plans,plan_change
-Android 11,Android,device_support
-Android,Android,device_support
-App Usage,usage,billing
-Apple support,support,other
-Apps,applications,value_added_services
-Asus ROG Phone 2,device,device_support
-Azerbaijan,country support,roaming_international
-Basic Content Bundle,plans,plan_change
-Basic Plan,plans,plan_change
-Block Adult Content,content filtering,security_fraud
-Block Pop-ups,content filtering,security_fraud
-Bluetooth,bluetooth,device_support
-Boxcryptor,cloud,value_added_services
-CRM system,CRM,value_added_services
-CRM,CRM,value_added_services
-Call Forwarding,calls,calls_messaging
-Canada calling,country support,roaming_international
-Canada,country support,roaming_international
-Channel Store,video services,value_added_services
-Channel Up,video services,value_added_services
-Chrome,browser support,data_internet
-Cloud Backup,backups,value_added_services
-Content & Privacy Restrictions,content filtering,security_fraud
-DEF Phone,device,device_support
-Data Calculator app,Data,data_internet
-Data Capping,Data,data_internet
-Data Protection,Data,data_internet
-Data Recovery,Data,data_internet
-Data Rollover,Data,data_internet
-Data Saction,Data,data_internet
-Data Usage,Data,data_internet
-Discover Plan,plans,plan_change
-Dropbox,cloud,value_added_services
-ESN,other,other
-Elite Plan,plans,plan_change
-Enterprise services,API,value_added_services
-Europe,country support,roaming_international
-Extra Data,plans,plan_change
-Family Plan,plans,plan_change
-Find My Device,lost device,security_fraud
-Fitbit Coach,wearables,accessories_iot
-Flexible Credits program,plans,plan_change
-France,country support,roaming_international
-GHI Phone,device,device_support
-GPS tracking,GPS,device_support
-GPS,GPS,device_support
-Galaxy Watch app,wearables,accessories_iot
-GameFix,applications,value_added_services
-Germany,country support,roaming_international
-Global Calling,country support,roaming_international
-Global Data Pass,plans,plan_change
-Global Data Plan 500,plans,plan_change
-Global Data Plan,plans,plan_change
-Global Traveler,plans,plan_change
-Google Drive transfer,cloud,value_added_services
-Google Drive,cloud,value_added_services
-Google Messages,messaging,calls_messaging
-Google Pay,billing,billing
-Google Pixel,device,device_support
-Google Play Store,applications,value_added_services
-HD streaming,video services,value_added_services
-Hulu,video services,value_added_services
-ID,verification,account_sim
-IMEI number,other,other
-IP address,connectivity,network_coverage
-ISO 27001,security,security_fraud
-IT management software,applications,value_added_services
-Insurance,insurance,insurance_protection
-Intern Passport,kyc,account_sim
-International Calling Plan,plans,plan_change
-International Calling,plans,plan_change
-International Data Pack,plans,plan_change
-International Plus plan,plans,plan_change
-International Plusaming Plan,plans,plan_change
-International Roaming Plan,plans,plan_change
-IoT Developer Tools,IoT,accessories_iot
-IoT Support Services,IoT,accessories_iot
-IoT connectivity,IoT,accessories_iot
-IoT data processing,IoT,accessories_iot
-IoT device VPN connectivity issues,IoT,accessories_iot
-IoT device connectivity failure,IoT,accessories_iot
-IoT device security,IoT,accessories_iot
-IoT device,IoT,accessories_iot
-IoT devices,IoT,accessories_iot
-IoT,IoT,accessories_iot
-JKL Phone,device,device_support
-Japan premium plan,plans,plan_change
-Japan,country support,roaming_international
-LTE,LTE,network_coverage
-LastPass,applications,value_added_services
-League of Legends availability,applications,value_added_services
-Location Services,location,device_support
-MEID,device,device_support
-MNO Phone,device,device_support
-MacBook Pro,device,device_support
-MessageMe,messaging,calls_messaging
-Mexico,country support,roaming_international
-Mint Mobile,discounts,billing
-Mobile Data,Data,data_internet
-Mobile Hotspot,wifi,data_internet
-Mobile P2P payments,billing,billing
-Mobile Wi-Fi,wifi,data_internet
-Mobile wallet,billing,billing
-MotorG Grace LTE,device,device_support
-Move to,drop,drop
-MyUnion app,applications,value_added_services
-National Do Not Call Registry,calls,calls_messaging
-Nest app,IoT,accessories_iot
-Netflix,video services,value_added_services
-New Folder,drop,drop
-Nike Training Club,applications,value_added_services
-OTP,authentication,account_sim
-Oculus Quest 2,AR/VR,accessories_iot
-On Demand service,video services,value_added_services
-On,drop,drop
-OneDrive,cloud,value_added_services
-Overwatch availability,applications,value_added_services
-P2P payments,billing,billing
-PIN,authentication,account_sim
-Pay-As-You-Go,plans,plan_change
-Pay-Per-Use Data Plan,plans,plan_change
-Pay-Per-Use plan,plans,plan_change
-Pay-Per-Use,plans,plan_change
-Pay-as-you-go,plans,plan_change
-Philips Hue,IoT,accessories_iot
-Phone,device,device_support
-Plan B,plans,plan_change
-Prem Storage Plan,plans,plan_change
-Premium Content Bundle,plans,plan_change
-Premium Plan,plans,plan_change
-Premium Upgrade Program,plans,plan_change
-Premium VPN,vpn,data_internet
-Privacy,security,security_fraud
-Pro Gamer Plan,plans,plan_change
-Pro Plan,plans,plan_change
-Promo Plan,plans,plan_change
-QR code,billing,billing
-Remote Wipe,security,security_fraud
-Roadside Assistance,car,accessories_iot
-Roam Like Home,roaming,roaming_international
-Roku Express,device,device_support
-Runkeeper,applications,value_added_services
-SDKs,API,value_added_services
-SIM card activation,SIM card,account_sim
-SIM card,SIM card,account_sim
-SIM replacement request,SIM card,account_sim
-SIM,SIM card,account_sim
-SMS,messaging,calls_messaging
-SOC 2,security,security_fraud
-Safari,browser support,data_internet
-Samsung Galaxy Buds,accessories,accessories_iot
-Samsung Galaxy S21 order,orders,orders_delivery
-Samsung Galaxy S21 support,device,device_support
-Samsung Galaxy S21,device,device_support
-Samsung Galaxy S22 Ultra upgrade,upgrades,plan_change
-Samsung Galaxy,device,device_support
-Screen Share feature,applications,value_added_services
-Settings,device,device_support
-Setup,activate,account_sim
-Shared Data Plan,plans,plan_change
-Sice tower,connectivity,network_coverage
-Smart Home Security System,IoT,accessories_iot
-Smart Speaker,IoT,accessories_iot
-Social Security Number,verification,account_sim
-Sonos app,applications,value_added_services
-Spain,country support,roaming_international
-Standard Plan,plans,plan_change
-Streaming Perks,video services,value_added_services
-TV channels,plans,plan_change
-TV,device,device_support
-Thursday,drop,drop
-Time of Resolution,drop,drop
-Two-Factor Authentication,authentication,account_sim
-USB port,usb,device_support
-USB-C,usb,device_support
-Union Mobile Secure,vpn,data_internet
-Union Mobile Security app,malware,security_fraud
-Union Mobile account,account,account_sim
-Union Mobile app download,applications,value_added_services
-Union Mobile app,applications,value_added_services
-Union Mobile translation service,other,other
-Union Mobile,drop,drop
-United States,country support,roaming_international
-Unlimited Data Plan,plans,plan_change
-Unlimited Data plan,plans,plan_change
-Unlimited Plan,plans,plan_change
-Unlimited Plus,plans,plan_change
-VPN for Business,plans,plan_change
-VPN re-verification,VPN,data_internet
-VPN setup,VPN,data_internet
-VPN usage,VPN,data_internet
-VPN,VPN,data_internet
-VR headset connectivity issues,AR/VR,accessories_iot
-VR headset,AR/VR,accessories_iot
-VR headsets,AR/VR,accessories_iot
-Valueover plan,plans,plan_change
-Virtual Private Network,VPN,data_internet
-VoIP,voice services,calls_messaging
-Voice Assistant,voice assistant,accessories_iot
-Wear OS app,wearables,accessories_iot
-WhatsApp,messaging,calls_messaging
-Wi-Fi calling,wifi services,data_internet
-Wi-Fi extender,wifi services,data_internet
-Wi-Fi hotspot,wifi,data_internet
-Wi-Fi hotspots,wifi,data_internet
-Wi-Fi network,wifi services,data_internet
-Wi-Fi,wifi services,data_internet
-WiFi connection,wifi,data_internet
-WiFi network switch,wifi,data_internet
-WiFi network,wifi,data_internet
-World Traveler plan,plans,plan_change
-Wyze Cam,IoT,accessories_iot
-X2 Pro,device,device_support
-XYZ Phone,device,device_support
-Xiaomi Black Shark 3,device,device_support
-ZTE Blade A7 Prime,device,device_support
+7gb plan,plans,plan_change
+abc phone,device,device_support
+api access,API,value_added_services
+api,API,value_added_services
+apn,connectivity,network_coverage
+ar app update,AR/VR,accessories_iot
+ar glasses,AR/VR,accessories_iot
+ar streaming,AR/VR,accessories_iot
+add plan,plans,plan_change
+add tag,drop,drop
+advanced plan,plans,plan_change
+android 11,Android,device_support
+android,device,device_support
+app usage,usage,billing
+apple support,support,other
+apps,applications,value_added_services
+asus rog phone 2,device,device_support
+azerbaijan,country support,roaming_international
+basic content bundle,plans,plan_change
+basic plan,plans,plan_change
+block adult content,content filtering,security
+block pop-ups,content filtering,security
+bluetooth,bluetooth,device_support
+boxcryptor,cloud,value_added_services
+crm system,CRM,value_added_services
+crm,CRM,value_added_services
+call forwarding,calls,calls_messaging
+canada calling,country support,roaming_international
+canada,country support,roaming_international
+channel store,video services,value_added_services
+channel up,video services,value_added_services
+chrome,browser support,data_internet
+cloud backup,backups,value_added_services
+content & privacy restrictions,content filtering,security
+def phone,device,device_support
+data calculator app,Data,data_internet
+data capping,Data,data_internet
+data protection,security,security
+data recovery,backups,value_added_services
+data rollover,plans,plan_change
+data saction,Data,data_internet
+data usage,usage,billing
+discover plan,plans,plan_change
+dropbox,cloud,value_added_services
+esn,other,other
+elite plan,plans,plan_change
+enterprise services,API,value_added_services
+europe,country support,roaming_international
+extra data,plans,plan_change
+family plan,plans,plan_change
+find my device,lost device,security
+fitbit coach,wearables,accessories_iot
+flexible credits program,plans,plan_change
+france,country support,roaming_international
+ghi phone,device,device_support
+gps tracking,GPS,device_support
+gps,GPS,device_support
+galaxy watch app,wearables,accessories_iot
+gamefix,applications,value_added_services
+germany,roaming,roaming_international
+global calling,roaming,roaming_international
+global data pass,plans,plan_change
+global data plan 500,plans,plan_change
+global data plan,roaming,roaming_international
+global traveler,plans,plan_change
+google drive transfer,cloud,value_added_services
+google drive,cloud,value_added_services
+google messages,messaging,calls_messaging
+google pay,billing,billing
+google pixel,device,device_support
+google play store,applications,value_added_services
+hd streaming,video services,value_added_services
+hulu,video services,value_added_services
+id,verification,account_sim
+imei number,other,other
+ip address,connectivity,network_coverage
+iso 27001,security,security
+it management software,applications,value_added_services
+insurance,insurance,insurance
+intern passport,kyc,account_sim
+international calling plan,roaming,roaming_international
+international calling,roaming,roaming_international
+international data pack,plans,plan_change
+international plus plan,plans,plan_change
+international plusaming plan,plans,plan_change
+international roaming plan,plans,plan_change
+iot developer tools,IoT,accessories_iot
+iot support services,IoT,accessories_iot
+iot connectivity,IoT,accessories_iot
+iot data processing,IoT,accessories_iot
+iot device vpn connectivity issues,IoT,accessories_iot
+iot device connectivity failure,IoT,accessories_iot
+iot device security,IoT,accessories_iot
+iot device,IoT,accessories_iot
+iot devices,IoT,accessories_iot
+iot,IoT,accessories_iot
+jkl phone,device,device_support
+japan premium plan,plans,plan_change
+japan,country support,roaming_international
+lte,LTE,network_coverage
+lastpass,applications,value_added_services
+league of legends availability,applications,value_added_services
+location services,location,device_support
+meid,device,device_support
+mno phone,device,device_support
+macbook pro,device,device_support
+messageme,messaging,calls_messaging
+mexico,country support,roaming_international
+mint mobile,discounts,billing
+mobile data,Data,data_internet
+mobile hotspot,wifi,data_internet
+mobile p2p payments,billing,billing
+mobile wi-fi,wifi,data_internet
+mobile wallet,billing,billing
+motorg grace lte,device,device_support
+move to,drop,drop
+myunion app,applications,value_added_services
+national do not call registry,calls,calls_messaging
+nest app,IoT,accessories_iot
+netflix,video services,value_added_services
+new folder,drop,drop
+nike training club,applications,value_added_services
+otp,authentication,account_sim
+oculus quest 2,AR/VR,accessories_iot
+on demand service,video services,value_added_services
+on,drop,drop
+onedrive,cloud,value_added_services
+overwatch availability,applications,value_added_services
+p2p payments,billing,billing
+pin,authentication,account_sim
+pay-as-you-go,plans,plan_change
+pay-per-use data plan,plans,plan_change
+pay-per-use plan,plans,plan_change
+pay-per-use,plans,plan_change
+philips hue,IoT,accessories_iot
+phone,device,device_support
+plan b,plans,plan_change
+prem storage plan,plans,plan_change
+premium content bundle,plans,plan_change
+premium plan,plans,plan_change
+premium upgrade program,plans,plan_change
+premium vpn,vpn,data_internet
+privacy,security,security
+pro gamer plan,plans,plan_change
+pro plan,plans,plan_change
+promo plan,plans,plan_change
+qr code,billing,billing
+remote wipe,security,security
+roadside assistance,car,accessories_iot
+roam like home,roaming,roaming_international
+roku express,device,device_support
+runkeeper,applications,value_added_services
+sdks,API,value_added_services
+sim card activation,SIM card,account_sim
+sim card,SIM card,account_sim
+sim replacement request,SIM card,account_sim
+sim,SIM card,account_sim
+sms,messaging,calls_messaging
+soc 2,security,security
+safari,browser support,data_internet
+samsung galaxy buds,accessories,accessories_iot
+samsung galaxy s21 order,orders,orders_delivery
+samsung galaxy s21 support,device,device_support
+samsung galaxy s21,device,device_support
+samsung galaxy s22 ultra upgrade,upgrades,plan_change
+samsung galaxy,device,device_support
+screen share feature,applications,value_added_services
+settings,device,device_support
+setup,activate,account_sim
+shared data plan,plans,plan_change
+sice tower,connectivity,network_coverage
+smart home security system,IoT,accessories_iot
+smart speaker,IoT,accessories_iot
+social security number,verification,account_sim
+sonos app,applications,value_added_services
+spain,country support,roaming_international
+standard plan,plans,plan_change
+streaming perks,video services,value_added_services
+tv channels,plans,plan_change
+tv,device,device_support
+thursday,drop,drop
+time of resolution,drop,drop
+two-factor authentication,authentication,account_sim
+usb port,usb,device_support
+usb-c,usb,device_support
+union mobile secure,vpn,data_internet
+union mobile security app,malware,security
+union mobile account,account,account_sim
+union mobile app download,applications,value_added_services
+union mobile app,applications,value_added_services
+union mobile translation service,other,other
+union mobile,drop,drop
+united states,country support,roaming_international
+unlimited data plan,plans,plan_change
+unlimited plan,plans,plan_change
+unlimited plus,plans,plan_change
+vpn for business,vpn,data_internet
+vpn re-verification,VPN,data_internet
+vpn setup,VPN,data_internet
+vpn usage,VPN,data_internet
+vpn,vpn,data_internet
+vr headset connectivity issues,AR/VR,accessories_iot
+vr headset,AR/VR,accessories_iot
+vr headsets,AR/VR,accessories_iot
+valueover plan,plans,plan_change
+virtual private network,VPN,data_internet
+voip,voice services,calls_messaging
+voice assistant,voice assistant,accessories_iot
+wear os app,wearables,accessories_iot
+whatsapp,messaging,calls_messaging
+wi-fi calling,wifi,data_internet
+wi-fi extender,wifi services,data_internet
+wi-fi hotspot,wifi,data_internet
+wi-fi hotspots,wifi,data_internet
+wi-fi network,wifi services,data_internet
+wi-fi,wifi services,data_internet
+wifi connection,wifi,data_internet
+wifi network switch,wifi,data_internet
+wifi network,wifi,data_internet
+world traveler plan,plans,plan_change
+wyze cam,IoT,accessories_iot
+x2 pro,device,device_support
+xyz phone,device,device_support
+xiaomi black shark 3,device,device_support
+zte blade a7 prime,device,device_support
 abroad,roaming,roaming_international
 access code,verification,account_sim
-access controls,security,security_fraud
-access files and folders on Cloud platform,cloud,value_added_services
+access controls,security,security
+access files and folders on cloud platform,cloud,value_added_services
 access files in mobile cloud app,cloud,value_added_services
 access social media apps,applications,value_added_services
 access streaming content,video services,value_added_services
@@ -331,10 +320,10 @@ accessory pack,accessories,accessories_iot
 accessory selection,orders,orders_delivery
 accessory,accessories,accessories_iot
 accidental damage coverage,plans,plan_change
-accidental damage,device damage,insurance_protection
-account PIN request,verification,account_sim
-account PIN verification,verification,account_sim
-account PIN,verification,account_sim
+accidental damage,device damage,device_support
+account pin request,verification,account_sim
+account pin verification,verification,account_sim
+account pin,verification,account_sim
 account access issues,authentication,account_sim
 account access request,authentication,account_sim
 account access,authentication,account_sim
@@ -370,13 +359,11 @@ account manager,account,account_sim
 account number confirmation,verification,account_sim
 account number request,verification,account_sim
 account number,verification,account_sim
-account pin verification,verification,account_sim
-account pin,verification,account_sim
 account plan modification,plans,plan_change
 account problem,account,account_sim
 account record,account,account_sim
 account reset,authentication,account_sim
-account security,security,security_fraud
+account security,security,security
 account settings review,account,account_sim
 account settings,account,account_sim
 account status update,account,account_sim
@@ -397,8 +384,8 @@ activation process,activate,account_sim
 activation,activate,account_sim
 activity detection,activate,account_sim
 activity,activate,account_sim
-ad blocker,content filtering,security_fraud
-ad-blocking software,content filtering,security_fraud
+ad blocker,content filtering,security
+ad-blocking software,content filtering,security
 adapter,accessories,accessories_iot
 adapters,accessories,accessories_iot
 adaptive technologies,accessibility,device_support
@@ -415,31 +402,27 @@ additional fees,plans,plan_change
 address,other,other
 adhesion,accessories,accessories_iot
 ads,marketing opt-out,account_sim
-advanced plan,plans,plan_change
 advanced support,escalation,other
-advanced threat protection,security,security_fraud
+advanced threat protection,security,security
 advanced,other,other
-aes,security,security_fraud
+aes,security,security
 agricultural iot devices,IoT,accessories_iot
 air circulation,IoT,accessories_iot
 air quality,IoT,accessories_iot
 alcohol,other,other
 alerts,other,other
 algorithms,other,other
-allowed numbers,content filtering,security_fraud
+allowed numbers,content filtering,security
 analytics platform,analytics,value_added_services
 analytics,analytics,value_added_services
-android,device,device_support
-anti-virus,malware,security_fraud
-antivirus scanning,malware,security_fraud
-antivirus software,malware,security_fraud
-antivirus,malware,security_fraud
+anti-virus,malware,security
+antivirus scanning,malware,security
+antivirus software,malware,security
+antivirus,malware,security
 api key creation,API,value_added_services
 api key,API,value_added_services
 api management setup,API,value_added_services
-api,API,value_added_services
 apis,API,value_added_services
-apn,connectivity,network_coverage
 app blocker,applications,value_added_services
 app configuration,applications,value_added_services
 app corruption,applications,value_added_services
@@ -461,7 +444,6 @@ applications,applications,value_added_services
 applying new thermal paste,repair,device_support
 appointment scheduling,appointments,device_support
 appointment,appointments,device_support
-apps,applications,value_added_services
 ar accessories,AR/VR,accessories_iot
 ar features,AR/VR,accessories_iot
 area code,other,other
@@ -525,7 +507,6 @@ bandwidth optimization,connectivity,network_coverage
 bank account,other,other
 bank routing number,other,other
 basic plan switch,plans,plan_change
-basic plan,plans,plan_change
 battery calibration,battery,device_support
 battery drain,battery,device_support
 battery failure,battery,device_support
@@ -535,7 +516,7 @@ battery port,battery,device_support
 battery replacement,battery,device_support
 battery,battery,device_support
 battleon,other,other
-bedtime schedules,content filtering,security_fraud
+bedtime schedules,content filtering,security
 bill access,billing,billing
 bill accuracy,billing,billing
 bill clarification,billing,billing
@@ -570,14 +551,14 @@ biometric authentication,biometry,account_sim
 biometric payment system,biometry,account_sim
 biometric payment,biometry,account_sim
 biometric payments,biometry,account_sim
-block adult content setting,content filtering,security_fraud
+block adult content setting,content filtering,security
 block numbers,calls,calls_messaging
 block third-party marketers,marketing opt-out,account_sim
-block,content filtering,security_fraud
+block,content filtering,security
 blockchain services,blockchain,value_added_services
 blockchain,blockchain,value_added_services
-blocked websites,content filtering,security_fraud
-blocked,content filtering,security_fraud
+blocked websites,content filtering,security
+blocked,content filtering,security
 bluetooth connection failure,bluetooth,device_support
 bluetooth connectivity,bluetooth,device_support
 bluetooth device forget,bluetooth,device_support
@@ -586,14 +567,13 @@ bluetooth device power check,bluetooth,device_support
 bluetooth pairing,bluetooth,device_support
 bluetooth reset,bluetooth,device_support
 bluetooth speakers,bluetooth,device_support
-bluetooth,bluetooth,device_support
 blurry,device,device_support
-bricking,device damage,insurance_protection
+bricking,device damage,device_support
 bridge,IoT,accessories_iot
 broadcasting frequency,connectivity,network_coverage
 browser settings,applications,value_added_services
 browser,applications,value_added_services
-browsing protection,security,security_fraud
+browsing protection,security,security
 browsing,applications,value_added_services
 bubbles,accessories,accessories_iot
 budget,other,other
@@ -632,7 +612,6 @@ call blocking,calls,calls_messaging
 call closure,other,other
 call conferencing problem,calls,calls_messaging
 call date,calls,calls_messaging
-call forwarding,calls,calls_messaging
 call holding,calls,calls_messaging
 call logs,calls,calls_messaging
 call quality,calls,calls_messaging
@@ -653,7 +632,6 @@ call-blocking,calls,calls_messaging
 callback offer,other,other
 callback scheduling,other,other
 callback,other,other
-caller ID,calls,calls_messaging
 caller id,calls,calls_messaging
 calling circle,calls,calls_messaging
 calling circles,calls,calls_messaging
@@ -690,7 +668,7 @@ cell towers,connectivity,network_coverage
 cellular data,connectivity,network_coverage
 cellular signal,connectivity,network_coverage
 cellular,connectivity,network_coverage
-certificate installation,security,security_fraud
+certificate installation,security,security
 certified pre-owned,orders,orders_delivery
 channels,video services,value_added_services
 charge clarification,billing,billing
@@ -713,13 +691,13 @@ check data usage,usage,billing
 checking thermal paste on the processor,repair,device_support
 chemicals,other,other
 circle name change,calls,calls_messaging
-claim processing,claims,insurance_protection
-claim status,claims,insurance_protection
-claim,claims,insurance_protection
-claims department,claims,insurance_protection
-claims hotline,claims,insurance_protection
-claims process,claims,insurance_protection
-claims,claims,insurance_protection
+claim processing,claims,legal
+claim status,claims,legal
+claim,claims,legal
+claims department,claims,legal
+claims hotline,claims,legal
+claims process,claims,legal
+claims,claims,legal
 cleaning vents with compressed air,repair,device_support
 cleaning,repair,device_support
 clear cache,device,device_support
@@ -728,7 +706,6 @@ close,other,other
 cloud backup for business,cloud,value_added_services
 cloud backup for iot devices,cloud,value_added_services
 cloud backup migration error,cloud,value_added_services
-cloud backup,cloud,value_added_services
 cloud collaboration app issue,cloud,value_added_services
 cloud dvr compatibility,cloud,value_added_services
 cloud dvr software update,cloud,value_added_services
@@ -773,7 +750,7 @@ condition requirements review,other,other
 conference call number,calls,calls_messaging
 conference call,calls,calls_messaging
 conference calling,calls,calls_messaging
-confidentiality agreements,legal,other
+confidentiality agreements,legal,legal
 configuration error,device,device_support
 configuration,other,other
 confirmation email,authentication,account_sim
@@ -800,7 +777,7 @@ connectivity issues,connectivity,network_coverage
 connectivity problems,connectivity,network_coverage
 connectivity speed,connectivity,network_coverage
 connectivity,connectivity,network_coverage
-consent,legal,other
+consent,legal,legal
 contact information,other,other
 contact transfer,backups,value_added_services
 contactless payments,billing,billing
@@ -808,22 +785,22 @@ contacts sync,cloud,value_added_services
 contacts,applications,value_added_services
 content bundles activation,plans,plan_change
 content bundles,plans,plan_change
-content filtering configuration,content filtering,security_fraud
-content filtering service,content filtering,security_fraud
-content filtering,content filtering,security_fraud
-content filters,content filtering,security_fraud
+content filtering configuration,content filtering,security
+content filtering service,content filtering,security
+content filtering,content filtering,security
+content filters,content filtering,security
 content partnership,video services,value_added_services
 content partnerships,video services,value_added_services
 content provider,video services,value_added_services
-content restrictions,content filtering,security_fraud
+content restrictions,content filtering,security
 context,other,other
 contract renewal,billing,billing
-contract,legal,other
+contract,legal,legal
 controller connectivity,connectivity,network_coverage
 controller reconfiguration,IoT,accessories_iot
 controller settings,IoT,accessories_iot
 controller,accessories,accessories_iot
-conversation privacy concern,security,security_fraud
+conversation privacy concern,security,security
 cookies,applications,value_added_services
 cooling pad,accessories,accessories_iot
 cooling pads replacement,repair,device_support
@@ -842,11 +819,11 @@ courtesy data add-on,plans,plan_change
 coverage improvement,connectivity,network_coverage
 coverage map,connectivity,network_coverage
 coverage,connectivity,network_coverage
-cracked device,device damage,insurance_protection
-cracked lens,device damage,insurance_protection
-cracked screen,device damage,insurance_protection
-cracked screens,device damage,insurance_protection
-cracked,device damage,insurance_protection
+cracked device,device damage,device_support
+cracked lens,device damage,device_support
+cracked screen,device damage,device_support
+cracked screens,device damage,device_support
+cracked,device damage,device_support
 crashing,device,device_support
 credentials,authentication,account_sim
 credit application,billing,billing
@@ -856,10 +833,9 @@ credit issuance,billing,billing
 credit limit increase,billing,billing
 credit offer,billing,billing
 credit,billing,billing
-crime report,security,security_fraud
+crime report,security,security
 crm integration,CRM,value_added_services
 crm settings,CRM,value_added_services
-crm,CRM,value_added_services
 current location,GPS,device_support
 current plan,plans,plan_change
 custom greeting,voicemail,calls_messaging
@@ -869,13 +845,13 @@ customer service,other,other
 customer support number provision,other,other
 customer support,other,other
 customized plan,plans,plan_change
-cyber insurance,insurance,insurance_protection
-cybersecurity,security,security_fraud
+cyber insurance,insurance,insurance
+cybersecurity,security,security
 daily limit,plans,plan_change
 daily plan,plans,plan_change
-damage assessment,device damage,insurance_protection
-damage,device damage,insurance_protection
-damaged device,device damage,insurance_protection
+damage assessment,device damage,device_support
+damage,device damage,device_support
+damaged device,device damage,device_support
 data access,connectivity,network_coverage
 data add-on activation,plans,plan_change
 data add-on,plans,plan_change
@@ -888,7 +864,7 @@ data analytics access,analytics,value_added_services
 data analytics,analytics,value_added_services
 data backup,backups,value_added_services
 data boost,plans,plan_change
-data breach,security,security_fraud
+data breach,security,security
 data bundle,plans,plan_change
 data bundles,plans,plan_change
 data cap,plans,plan_change
@@ -902,10 +878,10 @@ data connectivity,connectivity,network_coverage
 data consumption reduction,usage,billing
 data costs,billing,billing
 data coverage,connectivity,network_coverage
-data erase,lost device,security_fraud
+data erase,lost device,security
 data expiration,plans,plan_change
 data increase,plans,plan_change
-data leaks,security,security_fraud
+data leaks,security,security
 data limit alerts,usage,billing
 data limit increase,plans,plan_change
 data limit,plans,plan_change
@@ -931,21 +907,18 @@ data plan upgrade,upgrades,plan_change
 data plan,plans,plan_change
 data plans,plans,plan_change
 data plusver,plans,plan_change
-data privacy,security,security_fraud
+data privacy,security,security
 data processing,other,other
-data protection,security,security_fraud
 data rates,billing,billing
-data recovery,backups,value_added_services
 data restoration,backups,value_added_services
-data retention,security,security_fraud
+data retention,security,security
 data roaming disable suggestion,roaming,roaming_international
 data roaming enablement,roaming,roaming_international
 data roaming,roaming,roaming_international
 data rollover add,plans,plan_change
 data rollover policy,plans,plan_change
-data rollover,plans,plan_change
-data security plan,security,security_fraud
-data security,security,security_fraud
+data security plan,security,security
+data security,security,security
 data service activation,activate,account_sim
 data settings,Data,data_internet
 data sharing,Data,data_internet
@@ -972,7 +945,6 @@ data usage review,usage,billing
 data usage tips,usage,billing
 data usage tracker,usage,billing
 data usage tracking,usage,billing
-data usage,usage,billing
 data,other,other
 data-based plan,plans,plan_change
 data-only,plans,plan_change
@@ -984,10 +956,10 @@ deals,discounts,billing
 debris,repair,device_support
 dedicated contact line,other,other
 dedicated line,other,other
-deductible,insurance,insurance_protection
-defect,warranty,insurance_protection
+deductible,insurance,insurance
+defect,warranty,legal
 defective phone case battery,battery,device_support
-delay in protection plan benefits,insurance,insurance_protection
+delay in protection plan benefits,insurance,insurance
 delay,other,other
 delayed device delivery,orders,orders_delivery
 delays,other,other
@@ -999,8 +971,8 @@ destinations,roaming,roaming_international
 developer account,API,value_added_services
 developer tools,API,value_added_services
 developers,API,value_added_services
-device ID,other,other
-device MEI number,other,other
+device id,other,other
+device mei number,other,other
 device activation,activate,account_sim
 device authentication,authentication,account_sim
 device charging troubleshooting,battery,device_support
@@ -1019,7 +991,7 @@ device connectivity check,device,device_support
 device connectivity issues,device,device_support
 device connectivity,device,device_support
 device control,device,device_support
-device damage,device damage,insurance_protection
+device damage,device damage,device_support
 device data restore,backups,value_added_services
 device details request,other,other
 device details,other,other
@@ -1027,12 +999,12 @@ device discount,discounts,billing
 device display issue,device,device_support
 device incompatibility,compatibility,device_support
 device inspection,device,device_support
-device insurance,insurance,insurance_protection
+device insurance,insurance,insurance
 device integration,API,value_added_services
 device issue,device,device_support
-device location verification,lost device,security_fraud
-device location,lost device,security_fraud
-device lock,lost device,security_fraud
+device location verification,lost device,security
+device location,lost device,security
+device lock,lost device,security
 device mailing,orders,orders_delivery
 device make/model,other,other
 device malfunction troubleshooting,device,device_support
@@ -1047,10 +1019,10 @@ device operating system incompatibility,compatibility,device_support
 device options presentation,orders,orders_delivery
 device options review,orders,orders_delivery
 device permissions,device,device_support
-device protection coverage,insurance,insurance_protection
-device protection plan,insurance,insurance_protection
-device protection repair,insurance,insurance_protection
-device protection,insurance,insurance_protection
+device protection coverage,insurance,insurance
+device protection plan,insurance,insurance
+device protection repair,insurance,insurance
+device protection,insurance,insurance
 device reconnection instruction,device,device_support
 device recycling,other,other
 device registration,activate,account_sim
@@ -1061,9 +1033,9 @@ device repair,repair,device_support
 device replacement,repair,device_support
 device reset,device,device_support
 device restart,device,device_support
-device security status verification,security,security_fraud
-device security tips,security,security_fraud
-device security,security,security_fraud
+device security status verification,security,security
+device security tips,security,security
+device security,security,security
 device selection,orders,orders_delivery
 device settings adjustment,device,device_support
 device settings check,device,device_support
@@ -1072,9 +1044,9 @@ device settings,device,device_support
 device setup,activate,account_sim
 device software,update,device_support
 device status,device,device_support
-device suspension,lost device,security_fraud
-device theft suspicion,lost device,security_fraud
-device tracking,lost device,security_fraud
+device suspension,lost device,security
+device theft suspicion,lost device,security
+device tracking,lost device,security
 device trade-in,upgrades,plan_change
 device transfer,backups,value_added_services
 device troubleshooting,device,device_support
@@ -1085,7 +1057,7 @@ device update,update,device_support
 device upgrade eligibility check,upgrades,plan_change
 device upgrade program,upgrades,plan_change
 device upgrade,upgrades,plan_change
-device wipe,lost device,security_fraud
+device wipe,lost device,security
 device,other,other
 devices,other,other
 diabetes,wearables,accessories_iot
@@ -1140,20 +1112,19 @@ dropped calls,connectivity,network_coverage
 due date,billing,billing
 duplicate call,calls,calls_messaging
 dust,repair,device_support
-eBook access,applications,value_added_services
-eSports streaming guidance,applications,value_added_services
-eSports,applications,value_added_services
+ebook access,applications,value_added_services
+esports streaming guidance,applications,value_added_services
+esports,applications,value_added_services
 earbuds,accessories,accessories_iot
 early termination fee waiver,cancellation,cancellation
 early termination fee,cancellation,cancellation
-earthquake,device damage,insurance_protection
+earthquake,device damage,device_support
 education and training plan offer,plans,plan_change
 electronic waste disposal,other,other
 eligibility check,other,other
 eligibility,other,other
 eligible models,compatibility,device_support
 eligible,other,other
-elite plan,plans,plan_change
 email address,email,value_added_services
 email app,email,value_added_services
 email confirmation,email,value_added_services
@@ -1162,11 +1133,11 @@ email issue,email,value_added_services
 email notification,email,value_added_services
 email,email,value_added_services
 emergency services,calls,calls_messaging
-encrypted connection,encryption,security_fraud
-encrypted systems,encryption,security_fraud
-encryption standards,encryption,security_fraud
-encryption,encryption,security_fraud
-end-to-end encryption,security,security_fraud
+encrypted connection,encryption,security
+encrypted systems,encryption,security
+encryption standards,encryption,security
+encryption,encryption,security
+end-to-end encryption,security,security
 energy bills,billing,billing
 engineering team,escalation,other
 engineering,escalation,other
@@ -1206,12 +1177,11 @@ expire,plans,plan_change
 expired,plans,plan_change
 export,cloud,value_added_services
 expressvpn,VPN,data_internet
-extended warranty,warranty,insurance_protection
+extended warranty,warranty,legal
 extensions,applications,value_added_services
 exterior wall,IoT,accessories_iot
 external hard drive,storage,device_support
-extra data,plans,plan_change
-face ID,biometry,account_sim
+face id,biometry,account_sim
 face,biometry,account_sim
 facebook,applications,value_added_services
 facial recognition,biometry,account_sim
@@ -1224,11 +1194,10 @@ factory settings,device,device_support
 failover,connectivity,network_coverage
 false alarms,IoT,accessories_iot
 family allowance setup,plans,plan_change
-family plan,plans,plan_change
 family plans,plans,plan_change
 fan setting,IoT,accessories_iot
-faultive,warranty,insurance_protection
-faulty,warranty,insurance_protection
+faultive,warranty,legal
+faulty,warranty,legal
 features,other,other
 fee disclosure,billing,billing
 fee waiver,billing,billing
@@ -1254,14 +1223,13 @@ financial arrangement program,billing,billing
 financial details request,other,other
 financing offer,billing,billing
 financing,billing,billing
-find my device,lost device,security_fraud
-find my phone,lost device,security_fraud
+find my phone,lost device,security
 fingerprint recognition,biometry,account_sim
 fingerprint registration,biometry,account_sim
 fingerprint sensor,biometry,account_sim
 fingerprint,biometry,account_sim
 fingerprints,biometry,account_sim
-firewalls,security,security_fraud
+firewalls,security,security
 firmware update failure identification,update,device_support
 firmware update identification,update,device_support
 firmware update,update,device_support
@@ -1273,7 +1241,7 @@ fitbit support,wearables,accessories_iot
 fitness tracker,wearables,accessories_iot
 fitness,wearables,accessories_iot
 fix,other,other
-flood,device damage,insurance_protection
+flood,device damage,device_support
 focus,other,other
 folder,cloud,value_added_services
 folders,cloud,value_added_services
@@ -1285,13 +1253,13 @@ forfeit,plans,plan_change
 forget device,bluetooth,device_support
 forum,other,other
 frame rate,video services,value_added_services
-fraud flag,security,security_fraud
-fraud prevention,security,security_fraud
-fraud,security,security_fraud
-fraudulent activity,security,security_fraud
-fraudulent charge,security,security_fraud
-fraudulent charges,security,security_fraud
-fraudulent,security,security_fraud
+fraud flag,security,security
+fraud prevention,security,security
+fraud,security,security
+fraudulent activity,security,security
+fraudulent charge,security,security
+fraudulent charges,security,security
+fraudulent,security,security
 free device,discounts,billing
 free line,discounts,billing
 free phone upgrade,discounts,billing
@@ -1322,16 +1290,13 @@ gaming-optimized phone cases,accessories,accessories_iot
 gaming-optimized phone,accessories,accessories_iot
 gear icon,device,device_support
 geofencing,IoT,accessories_iot
-germany,roaming,roaming_international
 gift card activation,billing,billing
 gift card balance check,billing,billing
 gift card number,other,other
 gift card usage for service payments,billing,billing
 gift card,billing,billing
 glasses,accessories,accessories_iot
-global calling,roaming,roaming_international
 global data plan 2,roaming,roaming_international
-global data plan,roaming,roaming_international
 global data pro,roaming,roaming_international
 global plus bundle,roaming,roaming_international
 global rovel,roaming,roaming_international
@@ -1345,26 +1310,23 @@ good standing,other,other
 google calendar,applications,value_added_services
 google drive access failure,cloud,value_added_services
 google maps,GPS,device_support
-google play store,applications,value_added_services
 google workspace integration,API,value_added_services
-government-issued ID,verification,account_sim
 government-issued id,verification,account_sim
 gps app,GPS,device_support
 gps issues,GPS,device_support
 gps navigation,GPS,device_support
-gps,GPS,device_support
 graphics cards,device,device_support
 graphics,applications,value_added_services
 greeting,voicemail,calls_messaging
 grip,accessories,accessories_iot
 guest network,wifi,data_internet
 guide,other,other
-hacking attempts,security,security_fraud
-hacking risk mitigation,security,security_fraud
+hacking attempts,security,security
+hacking risk mitigation,security,security
 handset,other,other
 hardware cleaning,repair,device_support
-hardware defect investigation,warranty,insurance_protection
-hardware defect,warranty,insurance_protection
+hardware defect investigation,warranty,legal
+hardware defect,warranty,legal
 hardware diagnosis,repair,device_support
 hardware failure,repair,device_support
 hardware failures,repair,device_support
@@ -1406,16 +1368,15 @@ hub power check,IoT,accessories_iot
 hub replacement scheduling,repair,device_support
 hub serial number request,other,other
 hub,IoT,accessories_iot
-hulu,video services,value_added_services
-iCloud,cloud,value_added_services
-iOS 14.4,update,device_support
-iPhone 12 Pro,device,device_support
-iPhone 12,device,device_support
-iPhone 13 Pro,device,device_support
-iPhone,device,device_support
+icloud,cloud,value_added_services
+ios 14.4,update,device_support
+iphone 12 pro,device,device_support
+iphone 12,device,device_support
+iphone 13 pro,device,device_support
+iphone,device,device_support
 identification,verification,account_sim
-identity theft protection,security,security_fraud
-identity theft,security,security_fraud
+identity theft protection,security,security
+identity theft,security,security
 identity verification,verification,account_sim
 identity,verification,account_sim
 imei request,other,other
@@ -1424,8 +1385,8 @@ immediate repair assistance,repair,device_support
 import,cloud,value_added_services
 inability to make calls,connectivity,network_coverage
 inability to send texts,messaging,calls_messaging
-inappropriate,content filtering,security_fraud
-incident response,security,security_fraud
+inappropriate,content filtering,security
+incident response,security,security
 incompatibility,compatibility,device_support
 incompatible,compatibility,device_support
 inconvenience,other,other
@@ -1449,18 +1410,17 @@ installation services,device,device_support
 installation,device,device_support
 installment plans,billing,billing
 instructions,other,other
-insurance plan,insurance,insurance_protection
-insurance policy,insurance,insurance_protection
-insurance transfer,insurance,insurance_protection
-insurance,insurance,insurance_protection
+insurance plan,insurance,insurance
+insurance policy,insurance,insurance
+insurance transfer,insurance,insurance
 integration,API,value_added_services
 integrations setup,API,value_added_services
 interference,connectivity,network_coverage
 internal error,error,device_support
-international SIM card,roaming,roaming_international
-international SMS plan,roaming,roaming_international
-international SMS,roaming,roaming_international
-international Wi-Fi calling,roaming,roaming_international
+international sim card,roaming,roaming_international
+international sms plan,roaming,roaming_international
+international sms,roaming,roaming_international
+international wi-fi calling,roaming,roaming_international
 international billing,billing,billing
 international bundle,roaming,roaming_international
 international bundles,roaming,roaming_international
@@ -1468,10 +1428,8 @@ international call forwarding setup,roaming,roaming_international
 international call,roaming,roaming_international
 international calling app,roaming,roaming_international
 international calling card,roaming,roaming_international
-international calling plan,roaming,roaming_international
 international calling plans,roaming,roaming_international
 international calling rates,roaming,roaming_international
-international calling,roaming,roaming_international
 international calls,roaming,roaming_international
 international compatibility,roaming,roaming_international
 international coverage,roaming,roaming_international
@@ -1503,8 +1461,8 @@ international messages,roaming,roaming_international
 international messaging rates,roaming,roaming_international
 international payment failure,billing,billing
 international payments,billing,billing
-international phone insurance policy renewal,insurance,insurance_protection
-international phone insurance,insurance,insurance_protection
+international phone insurance policy renewal,insurance,insurance
+international phone insurance,insurance,insurance
 international plan,roaming,roaming_international
 international plans,roaming,roaming_international
 international rates,roaming,roaming_international
@@ -1532,7 +1490,6 @@ international travel,roaming,roaming_international
 international voice roaming,roaming,roaming_international
 international voice,roaming,roaming_international
 international voicemail,roaming,roaming_international
-international wi-fi calling,roaming,roaming_international
 international,roaming,roaming_international
 internet access,connectivity,network_coverage
 internet connection,connectivity,network_coverage
@@ -1540,7 +1497,7 @@ internet connectivity,connectivity,network_coverage
 internet speed,connectivity,network_coverage
 internet,connectivity,network_coverage
 interruptions,connectivity,network_coverage
-intrusion detection systems,security,security_fraud
+intrusion detection systems,security,security
 invalid,error,device_support
 inventory management,other,other
 investigation department,escalation,other
@@ -1550,7 +1507,6 @@ iot cloud services account reset,cloud,value_added_services
 iot cloud services connectivity,cloud,value_added_services
 iot cloud services,cloud,value_added_services
 iot connectivity issues,IoT,accessories_iot
-iot connectivity,IoT,accessories_iot
 iot data plan consolidation,plans,plan_change
 iot data plan,plans,plan_change
 iot data plans,plans,plan_change
@@ -1560,18 +1516,14 @@ iot developer tools connectivity failure,IoT,accessories_iot
 iot device access error,IoT,accessories_iot
 iot device alerts,IoT,accessories_iot
 iot device certification,IoT,accessories_iot
-iot device connectivity failure,IoT,accessories_iot
 iot device connectivity issues,IoT,accessories_iot
 iot device connectivity,IoT,accessories_iot
 iot device data access,IoT,accessories_iot
 iot device data plan upgrade,plans,plan_change
 iot device management,IoT,accessories_iot
-iot device security,IoT,accessories_iot
 iot device tracking,IoT,accessories_iot
 iot device troubleshooting,IoT,accessories_iot
 iot device vpn configuration,IoT,accessories_iot
-iot device,IoT,accessories_iot
-iot devices,IoT,accessories_iot
 iot edge computing services,IoT,accessories_iot
 iot integration services,IoT,accessories_iot
 iot integration,IoT,accessories_iot
@@ -1581,19 +1533,15 @@ iot security,IoT,accessories_iot
 iot solutions,IoT,accessories_iot
 iot support team transfer,escalation,other
 iot troubleshooting,IoT,accessories_iot
-iot,IoT,accessories_iot
-iphone 12 pro,device,device_support
 iphone 14 pro,device,device_support
 iphone 8 eligibility,upgrades,plan_change
 iphone 8,device,device_support
-iphone,device,device_support
 iris,biometry,account_sim
 issue description,error,device_support
 issue resolution,other,other
 issue,error,device_support
 issueps,error,device_support
 italy,country support,roaming_international
-japan,country support,roaming_international
 jbl flip 4,device,device_support
 join,calls,calls_messaging
 keyboard,accessories,accessories_iot
@@ -1610,8 +1558,8 @@ late fees,billing,billing
 latency,connectivity,network_coverage
 leather case,accessories,accessories_iot
 led status check,device,device_support
-legal contract,legal,other
-legal document translation request,legal,other
+legal contract,legal,legal
+legal document translation request,legal,legal
 lens replacement,camera,device_support
 lifespan,other,other
 lifestyle changes,other,other
@@ -1624,8 +1572,8 @@ links,other,other
 live sports games,video services,value_added_services
 loaner device,repair,device_support
 loaner phone,repair,device_support
-local SIM card,SIM card,account_sim
-local SIM,SIM card,account_sim
+local sim card,SIM card,account_sim
+local sim,SIM card,account_sim
 local carrier,country support,roaming_international
 local spanish number,country support,roaming_international
 local storage,storage,device_support
@@ -1635,7 +1583,6 @@ location data deletion,location,device_support
 location data sharing inquiry,location,device_support
 location data,location,device_support
 location history,location,device_support
-location services,location,device_support
 location settings,location,device_support
 location sharing disable,location,device_support
 location sharing,location,device_support
@@ -1657,12 +1604,12 @@ login issue,authentication,account_sim
 login,authentication,account_sim
 logs,other,other
 loss of service,connectivity,network_coverage
-loss,lost device,security_fraud
-lost device,lost device,security_fraud
-lost handset,lost device,security_fraud
+loss,lost device,security
+lost device,lost device,security
+lost handset,lost device,security
 lost luggage,other,other
-lost mobile device,lost device,security_fraud
-lost,lost device,security_fraud
+lost mobile device,lost device,security
+lost,lost device,security
 low light,camera,device_support
 low-latency,connectivity,network_coverage
 loyalty department,loyalty,billing
@@ -1675,11 +1622,11 @@ mail-in repair,repair,device_support
 mailing address,account,account_sim
 maintenance,repair,device_support
 make and model,device,device_support
-malfunction in AI-powered customer service,support,other
+malfunction in ai-powered customer service,support,other
 malfunction,error,device_support
-malware detection,malware,security_fraud
-malware protection,malware,security_fraud
-malware,malware,security_fraud
+malware detection,malware,security
+malware protection,malware,security
+malware,malware,security
 mam,other,other
 managed services,other,other
 manual backup options explanation,backups,value_added_services
@@ -1687,7 +1634,7 @@ manual update,update,device_support
 manufacturer support,support,other
 manufacturer,device,device_support
 manufacturer's website,website,value_added_services
-manufacturing defects,warranty,insurance_protection
+manufacturing defects,warranty,legal
 manufacturing process,other,other
 mapping app,location,device_support
 mapping data,location,device_support
@@ -1700,7 +1647,7 @@ megabyte,Data,data_internet
 merchant system,billing,billing
 merchant,billing,billing
 mesh network,wifi,data_internet
-message blocking settings,content filtering,security_fraud
+message blocking settings,content filtering,security
 message delay,messaging,calls_messaging
 message forwarding,messaging,calls_messaging
 message usage,usage,billing
@@ -1714,40 +1661,37 @@ messaging service failures,messaging,calls_messaging
 messaging services,messaging,calls_messaging
 messaging,messaging,calls_messaging
 micro cloth,accessories,accessories_iot
-microSD card,storage,device_support
+microsd card,storage,device_support
 microfiber cloth,accessories,accessories_iot
 microphone issues,device,device_support
 microphone,device,device_support
-microsd card,storage,device_support
 microsoft office,applications,value_added_services
 middle-tier plan,plans,plan_change
 mint mobile promotion,discounts,billing
-mint mobile,discounts,billing
 minutes,plans,plan_change
 minutes-based plan,plans,plan_change
 minutes-based plans,plans,plan_change
 missed calls,calls,calls_messaging
 missed recordings,video services,value_added_services
 missing channels,video services,value_added_services
-missing device,lost device,security_fraud
+missing device,lost device,security
 mms marketing,marketing opt-out,account_sim
 mobile account management,account,account_sim
 mobile app development,other,other
 mobile app,applications,value_added_services
 mobile authentication,authentication,account_sim
-mobile content filtering,content filtering,security_fraud
+mobile content filtering,content filtering,security
 mobile data backup,backups,value_added_services
-mobile data,Data,data_internet
 mobile device acquisition,orders,orders_delivery
 mobile device connectivity,connectivity,network_coverage
-mobile device insurance,insurance,insurance_protection
+mobile device insurance,insurance,insurance
 mobile device integration,device management,device_support
 mobile device location,location,device_support
 mobile device management,device management,device_support
 mobile device monitoring,device management,device_support
 mobile device procurement,device management,device_support
 mobile device repair,repair,device_support
-mobile device security,security,security_fraud
+mobile device security,security,security
 mobile device,device,device_support
 mobile devices,device,device_support
 mobile hotspot compatibility,compatibility,device_support
@@ -1755,8 +1699,7 @@ mobile hotspot connectivity,wifi,data_internet
 mobile hotspot data,plans,plan_change
 mobile hotspot plan,plans,plan_change
 mobile hotspot setup,wifi,data_internet
-mobile hotspot,wifi,data_internet
-mobile identity protection,security,security_fraud
+mobile identity protection,security,security
 mobile marketing services,other,other
 mobile online,other,other
 mobile payment account,billing,billing
@@ -1765,8 +1708,8 @@ mobile phone,device,device_support
 mobile plan,plans,plan_change
 mobile plans,plans,plan_change
 mobile provider selection,discounts,billing
-mobile security app,malware,security_fraud
-mobile security software,malware,security_fraud
+mobile security app,malware,security
+mobile security software,malware,security
 mobile service plan,plans,plan_change
 mobile service,plans,plan_change
 mobile tethering,wifi,data_internet
@@ -1780,8 +1723,7 @@ mobile vpn,vpn,data_internet
 mobile wallet access,billing,billing
 mobile wallet linking,billing,billing
 mobile wallet payment failures,billing,billing
-mobile wallet security features,security,security_fraud
-mobile wallet,billing,billing
+mobile wallet security features,security,security
 mobile wi-fi connectivity,wifi,data_internet
 mobile,drop,drop
 mobilepn,vpn,data_internet
@@ -1805,7 +1747,7 @@ motion detection setup,IoT,accessories_iot
 mouse connectivity,accessories,accessories_iot
 mouse,accessories,accessories_iot
 movie rental,video services,value_added_services
-multi-device protection plan,insurance,insurance_protection
+multi-device protection plan,insurance,insurance
 multiple devices,device,device_support
 music package,music services,value_added_services
 music playback,music services,value_added_services
@@ -1816,11 +1758,9 @@ my location disable,location,device_support
 native messaging app,applications,value_added_services
 navigation app,location,device_support
 navigation,location,device_support
-nest app,IoT,accessories_iot
 nest integration,IoT,accessories_iot
 nest thermostat,IoT,accessories_iot
 nest,IoT,accessories_iot
-netflix,video services,value_added_services
 network adapter,connectivity,network_coverage
 network booster,connectivity,network_coverage
 network check,connectivity,network_coverage
@@ -1854,11 +1794,11 @@ network update,connectivity,network_coverage
 network upgrade,connectivity,network_coverage
 network,connectivity,network_coverage
 networkostat,connectivity,network_coverage
-new SIM card,SIM card,account_sim
+new sim card,SIM card,account_sim
 new account setup,activate,account_sim
 new contract,plans,plan_change
 new device,upgrades,plan_change
-new iPhone line,plans,plan_change
+new iphone line,plans,plan_change
 new line addition,plans,plan_change
 new line,plans,plan_change
 new phone number,account,account_sim
@@ -1867,7 +1807,7 @@ new phone,upgrades,plan_change
 next bill,billing,billing
 nightly backup verification,backups,value_added_services
 noise-cancelling,accessories,accessories_iot
-norton antivirus,malware,security_fraud
+norton antivirus,malware,security
 note export guidance,applications,value_added_services
 note import guidance,applications,value_added_services
 note-taking app,applications,value_added_services
@@ -1915,7 +1855,7 @@ order verification,orders,orders_delivery
 order,orders,orders_delivery
 organization tips,other,other
 os reset,update,device_support
-out of warranty,warranty,insurance_protection
+out of warranty,warranty,legal
 outage,connectivity,network_coverage
 outages,connectivity,network_coverage
 outdated software,update,device_support
@@ -1926,7 +1866,7 @@ overage charges prevention,billing,billing
 overage charges,billing,billing
 overage fees,billing,billing
 overpayment,billing,billing
-pCloud,cloud,value_added_services
+pcloud,cloud,value_added_services
 package activation,activate,account_sim
 package upgrade,plans,plan_change
 package,plans,plan_change
@@ -1934,9 +1874,9 @@ pair,bluetooth,device_support
 pairing fitbit device to phone,bluetooth,device_support
 pairing instructions,bluetooth,device_support
 pairing,bluetooth,device_support
-parental control settings,content filtering,security_fraud
-parental control,content filtering,security_fraud
-parental controls,content filtering,security_fraud
+parental control settings,content filtering,security
+parental control,content filtering,security
+parental controls,content filtering,security
 partial refund,billing,billing
 participants,calls,calls_messaging
 partner network,authorized partners,device_support
@@ -1957,9 +1897,7 @@ passwords,authentication,account_sim
 patch,update,device_support
 pay phone,billing,billing
 pay-per-use data,plans,plan_change
-pay-per-use plan,plans,plan_change
 pay-per-use roaming,roaming,roaming_international
-pay-per-use,plans,plan_change
 payee removal,billing,billing
 payment cancellation,billing,billing
 payment date,billing,billing
@@ -1986,18 +1924,17 @@ peripherals,accessories,accessories_iot
 perks offer,discounts,billing
 permissions,authorization,account_sim
 persistent transcription issues,voicemail,calls_messaging
-personal data,security,security_fraud
+personal data,security,security
 personal devices,device,device_support
 personal hotspot,wifi,data_internet
 personal information,account,account_sim
 personal use,other,other
 personalized recommendations,other,other
-philips hue,IoT,accessories_iot
-phishing attacks,malware,security_fraud
-phishing attempt,malware,security_fraud
-phishing attempts,malware,security_fraud
-phishing protection,malware,security_fraud
-phishing,malware,security_fraud
+phishing attacks,malware,security
+phishing attempt,malware,security
+phishing attempts,malware,security
+phishing protection,malware,security
+phishing,malware,security
 phone accessories,accessories,accessories_iot
 phone behavior,device,device_support
 phone bill,billing,billing
@@ -2005,7 +1942,7 @@ phone case replacement,accessories,accessories_iot
 phone case,accessories,accessories_iot
 phone cases,accessories,accessories_iot
 phone compatibility,compatibility,device_support
-phone damage,device damage,insurance_protection
+phone damage,device damage,device_support
 phone holder,accessories,accessories_iot
 phone issue,device,device_support
 phone model,device,device_support
@@ -2016,19 +1953,18 @@ phone number request,verification,account_sim
 phone number,account,account_sim
 phone rental,upgrades,plan_change
 phone repair,repair,device_support
-phone replacement,warranty,insurance_protection
+phone replacement,warranty,legal
 phone restart instruction,device,device_support
 phone settings,device,device_support
 phone stand,accessories,accessories_iot
 phone sync failure,applications,value_added_services
-phone,device,device_support
 photo storage,cloud,value_added_services
 photography,camera,device_support
 photos,camera,device_support
-physical damage,device damage,insurance_protection
+physical damage,device damage,device_support
 pickup instructions,orders,orders_delivery
 pickup,orders,orders_delivery
-plan A,plans,plan_change
+plan a,plans,plan_change
 plan activation,activate,account_sim
 plan cancellation,cancellation,cancellation
 plan change initiation,plans,plan_change
@@ -2066,20 +2002,20 @@ plans,plans,plan_change
 playback,video services,value_added_services
 plus sign,calls,calls_messaging
 point-in-time recovery,backups,value_added_services
-police report,lost device,security_fraud
-policy activation,insurance,insurance_protection
-policy cancellation,insurance,insurance_protection
+police report,lost device,security
+policy activation,insurance,insurance
+policy cancellation,insurance,insurance
 policy exception,plans,plan_change
-policy number request,insurance,insurance_protection
-policy number verification,insurance,insurance_protection
-policy number,insurance,insurance_protection
-policy,insurance,insurance_protection
+policy number request,insurance,insurance
+policy number verification,insurance,insurance
+policy number,insurance,insurance
+policy,insurance,insurance
 poor reception,connectivity,network_coverage
 poor signal strength,connectivity,network_coverage
 poor signal,connectivity,network_coverage
-pop-ups,content filtering,security_fraud
+pop-ups,content filtering,security
 post office,orders,orders_delivery
-post removal,content filtering,security_fraud
+post removal,content filtering,security
 post-call survey offer,support,other
 post-call survey request,support,other
 post-call survey,support,other
@@ -2091,24 +2027,23 @@ power delivery,charging,device_support
 pre-built integrations,API,value_added_services
 pre-installed apps,applications,value_added_services
 premium 5g plan,plans,plan_change
-premium IoT plan,plans,plan_change
+premium iot plan,plans,plan_change
 premium channels,video services,value_added_services
 premium cloud backup,cloud,value_added_services
 premium global travel,plans,plan_change
 premium gps service,GPS,device_support
 premium package,plans,plan_change
 premium plan details,plans,plan_change
-premium plan,plans,plan_change
-premium protection plan,insurance,insurance_protection
+premium protection plan,insurance,insurance
 premium service,plans,plan_change
 premium translation service,other,other
-premium travel protection plan,insurance,insurance_protection
-premium wearable device insurance,insurance,insurance_protection
+premium travel protection plan,insurance,insurance
+premium wearable device insurance,insurance,insurance
 premium,plans,plan_change
 prepaid department,plans,plan_change
 prepaid plan,plans,plan_change
-prepaid return labels,warranty,insurance_protection
-prepaid shipping label,warranty,insurance_protection
+prepaid return labels,warranty,legal
+prepaid shipping label,warranty,legal
 prepaid,plans,plan_change
 prescription,other,other
 pricing explanation,plans,plan_change
@@ -2116,15 +2051,13 @@ pricing options,plans,plan_change
 pricing plans,plans,plan_change
 pricing,plans,plan_change
 prioritized,other,other
-privacy data sharing,security,security_fraud
-privacy mode demonstration,security,security_fraud
-privacy policy explanation,security,security_fraud
-privacy policy,security,security_fraud
-privacy protection request,security,security_fraud
-privacy,security,security_fraud
+privacy data sharing,security,security
+privacy mode demonstration,security,security
+privacy policy explanation,security,security
+privacy policy,security,security
+privacy protection request,security,security
 private network,connectivity,network_coverage
 pro 5g plan,plans,plan_change
-pro plan,plans,plan_change
 pro-rated rate,billing,billing
 proactive support restrictions,support,other
 processing date setting,billing,billing
@@ -2142,31 +2075,29 @@ promotional credit,discounts,billing
 promotional discount,discounts,billing
 promotional offer,discounts,billing
 promotions department,discounts,billing
-proof of purchase,warranty,insurance_protection
+proof of purchase,warranty,legal
 proposal,other,other
 prorated credit,billing,billing
 proration,billing,billing
-protection options,insurance,insurance_protection
+protection options,insurance,insurance
 protection plan cancellation,cancellation,cancellation
-protection plan,insurance,insurance_protection
-protection plans,insurance,insurance_protection
+protection plan,insurance,insurance
+protection plans,insurance,insurance
 protector,accessories,accessories_iot
 protectors,accessories,accessories_iot
 protocol support,compatibility,device_support
 provision,activate,account_sim
-public Wi-Fi hotspot,wifi services,data_internet
-public Wi-Fi protection,security,security_fraud
-public Wi-Fi,wifi services,data_internet
+public wi-fi hotspot,wifi services,data_internet
+public wi-fi protection,security,security
 public wi-fi,wifi services,data_internet
 public wifi,wifi services,data_internet
 purchase offer,discounts,billing
 purchase,orders,orders_delivery
 push notifications,applications,value_added_services
 qr code payment assistance,billing,billing
-qr code payment system security,security,security_fraud
-qr code,billing,billing
+qr code payment system security,security,security
 quote,billing,billing
-ransomware,malware,security_fraud
+ransomware,malware,security
 rates,plans,plan_change
 re-enable,activate,account_sim
 re-pairing,bluetooth,device_support
@@ -2174,7 +2105,7 @@ re-test,other,other
 real-time data,other,other
 reboot wait instruction,device,device_support
 reboot,device,device_support
-recall notification,warranty,insurance_protection
+recall notification,warranty,legal
 receipt,billing,billing
 receive messages,messaging,calls_messaging
 receive,drop,drop
@@ -2203,14 +2134,13 @@ remote device delivery,orders,orders_delivery
 remote device management,device management,device_support
 remote diagnostics malfunction,error,device_support
 remote diagnostics,support,other
-remote lock,security,security_fraud
+remote lock,security,security
 remote monitoring,IoT,accessories_iot
 remote password reset,authentication,account_sim
 remote reset,SIM card,account_sim
 remote resolution,support,other
 remote temperature control,IoT,accessories_iot
 remote troubleshooting,support,other
-remote wipe,security,security_fraud
 renewal failure,plans,plan_change
 renewal options,plans,plan_change
 renewed,plans,plan_change
@@ -2232,28 +2162,28 @@ repair status,repair,device_support
 repair,repair,device_support
 repairing,repair,device_support
 repairs,repair,device_support
-replace,warranty,insurance_protection
-replacement SIM card,SIM card,account_sim
-replacement battery order,warranty,insurance_protection
+replace,warranty,legal
+replacement sim card,SIM card,account_sim
+replacement battery order,warranty,legal
 replacement case,accessories,accessories_iot
-replacement charger,warranty,insurance_protection
-replacement claim,warranty,insurance_protection
-replacement controller,warranty,insurance_protection
-replacement device,warranty,insurance_protection
+replacement charger,warranty,legal
+replacement claim,warranty,legal
+replacement controller,warranty,legal
+replacement device,warranty,legal
 replacement gift card,other,other
-replacement hub,warranty,insurance_protection
-replacement instructions,warranty,insurance_protection
-replacement order,warranty,insurance_protection
+replacement hub,warranty,legal
+replacement instructions,warranty,legal
+replacement order,warranty,legal
 replacement pair,accessories,accessories_iot
 replacement phone case,accessories,accessories_iot
-replacement phone,warranty,insurance_protection
-replacement request,warranty,insurance_protection
-replacement unit,warranty,insurance_protection
-replacement,warranty,insurance_protection
-replacements,warranty,insurance_protection
+replacement phone,warranty,legal
+replacement request,warranty,legal
+replacement unit,warranty,legal
+replacement,warranty,legal
+replacements,warranty,legal
 replug hub,wifi,data_internet
 report,other,other
-request alternative content,content filtering,security_fraud
+request alternative content,content filtering,security
 request credit for overage,billing,billing
 request feature,other,other
 resent,other,other
@@ -2281,7 +2211,7 @@ restocking fee,orders,orders_delivery
 restore data,backups,value_added_services
 restore services,backups,value_added_services
 restore,backups,value_added_services
-restrictions,content filtering,security_fraud
+restrictions,content filtering,security
 retail location,appointments,device_support
 retail stores,appointments,device_support
 retention transfer,cancellation,cancellation
@@ -2292,7 +2222,6 @@ reverse,billing,billing
 revert operating system,update,device_support
 revert,update,device_support
 rewards program,loyalty,billing
-roadside assistance,car,accessories_iot
 roaming add-ons,roaming,roaming_international
 roaming agreement,roaming,roaming_international
 roaming bundle,roaming,roaming_international
@@ -2325,7 +2254,6 @@ safety hazards,other,other
 sales department,escalation,other
 salesforce integration,API,value_added_services
 same-day appointment,appointments,device_support
-samsung galaxy s21,device,device_support
 sap integration,API,value_added_services
 satellite signal,connectivity,network_coverage
 satisfaction guarantee,plans,plan_change
@@ -2336,41 +2264,41 @@ scheduled call,other,other
 scheduled maintenance,connectivity,network_coverage
 scheduling system sync,applications,value_added_services
 scheduling,appointments,device_support
-screen damage,device damage,insurance_protection
+screen damage,device damage,device_support
 screen protector,accessories,accessories_iot
 screen reader software,accessibility,device_support
 screen repair,repair,device_support
 screen replacement,repair,device_support
 screen responsiveness,device,device_support
 screen size,device,device_support
-screen time,content filtering,security_fraud
-screen,device damage,insurance_protection
+screen time,content filtering,security
+screen,device damage,device_support
 search function,other,other
 secure file sharing app crashing,applications,value_added_services
 secure file sharing,cloud,value_added_services
 secure messaging,messaging,calls_messaging
-secure protocols,encryption,security_fraud
+secure protocols,encryption,security
 secure server center,cloud,value_added_services
 secure servers,cloud,value_added_services
 secure storage,cloud,value_added_services
-security app,malware,security_fraud
-security audits,security,security_fraud
+security app,malware,security
+security audits,security,security
 security camera,IoT,accessories_iot
 security department,other,other
-security features,security,security_fraud
+security features,security,security
 security patch update,update,device_support
-security patches update,security,security_fraud
-security patches,malware,security_fraud
-security policies,security,security_fraud
-security protocols,security,security_fraud
+security patches update,security,security
+security patches,malware,security
+security policies,security,security
+security protocols,security,security
 security question,verification,account_sim
-security recommendations,security,security_fraud
+security recommendations,security,security
 security requirements,authentication,account_sim
-security risks,security,security_fraud
-security scan,security,security_fraud
-security team,security,security_fraud
+security risks,security,security
+security scan,security,security
+security team,security,security
 security verification,verification,account_sim
-security,security,security_fraud
+security,security,security
 send messages,messaging,calls_messaging
 send,drop,drop
 sensor connection troubleshooting,IoT,accessories_iot
@@ -2420,14 +2348,11 @@ set data limit,usage,billing
 settings app,device,device_support
 settings configuration,device,device_support
 settings menu,device,device_support
-settings,device,device_support
 setup assistance,activate,account_sim
 setup error,activate,account_sim
 setup instructions,activate,account_sim
 setup link,activate,account_sim
-setup,activate,account_sim
 shared calendar,applications,value_added_services
-shared data plan,plans,plan_change
 shared plan,plans,plan_change
 ship,orders,orders_delivery
 shipment,orders,orders_delivery
@@ -2437,7 +2362,7 @@ shipping carrier,orders,orders_delivery
 shipping details,orders,orders_delivery
 shipping fee,orders,orders_delivery
 shipping information,orders,orders_delivery
-shipping label,warranty,insurance_protection
+shipping label,warranty,legal
 shipping,orders,orders_delivery
 sign up,activate,account_sim
 sign-up form,activate,account_sim
@@ -2450,11 +2375,9 @@ signal loss,connectivity,network_coverage
 signal strength check suggestion,connectivity,network_coverage
 signal strength,connectivity,network_coverage
 signal,connectivity,network_coverage
-sim card activation,SIM card,account_sim
 sim card compatibility issue,SIM card,account_sim
 sim card replacement,SIM card,account_sim
 sim card setup assistance,SIM card,account_sim
-sim card,SIM card,account_sim
 sleep goal,wearables,accessories_iot
 sleep tracking,wearables,accessories_iot
 slow connection,connectivity,network_coverage
@@ -2470,7 +2393,6 @@ smart home devices connection,IoT,accessories_iot
 smart home hub,IoT,accessories_iot
 smart home integration,IoT,accessories_iot
 smart home security setup error,IoT,accessories_iot
-smart home security system,IoT,accessories_iot
 smart home setup,IoT,accessories_iot
 smart home,IoT,accessories_iot
 smart hub,IoT,accessories_iot
@@ -2480,7 +2402,6 @@ smart plan,plans,plan_change
 smart speaker connectivity,IoT,accessories_iot
 smart speaker data usage,usage,billing
 smart speaker sound quality,IoT,accessories_iot
-smart speaker,IoT,accessories_iot
 smart speakers,IoT,accessories_iot
 smart thermostat backup,backups,value_added_services
 smart thermostat configuration,IoT,accessories_iot
@@ -2492,11 +2413,9 @@ smartwatch connectivity,wearables,accessories_iot
 smartwatch malfunction,wearables,accessories_iot
 smartwatch,wearables,accessories_iot
 sms marketing,marketing opt-out,account_sim
-sms,messaging,calls_messaging
 social media apps,applications,value_added_services
 social media management,other,other
 social media,applications,value_added_services
-social security number,verification,account_sim
 soft credit check,billing,billing
 soft reset,device,device_support
 software bug,error,device_support
@@ -2513,16 +2432,14 @@ software,update,device_support
 solar panel consultation request,other,other
 solution,other,other
 song request,music services,value_added_services
-sonos app,applications,value_added_services
 sound quality,accessories,accessories_iot
 sound,accessories,accessories_iot
-spain,country support,roaming_international
-spam filter,content filtering,security_fraud
-spam folder,content filtering,security_fraud
-spam messages,content filtering,security_fraud
-spam,content filtering,security_fraud
+spam filter,content filtering,security
+spam folder,content filtering,security
+spam messages,content filtering,security
+spam,content filtering,security
 spanish,other,other
-spare SIM card,SIM card,account_sim
+spare sim card,SIM card,account_sim
 speakbuds,accessories,accessories_iot
 speaker connectivity,bluetooth,device_support
 speaker malfunction diagnosis,repair,device_support
@@ -2537,13 +2454,12 @@ speed,connectivity,network_coverage
 speeds,plans,plan_change
 split,cloud,value_added_services
 stand,accessories,accessories_iot
-standard plan,plans,plan_change
 standard rates,plans,plan_change
 static,accessories,accessories_iot
 stock,orders,orders_delivery
-stolen device,lost device,security_fraud
+stolen device,lost device,security
 stolen wallet recovery,other,other
-stolen,lost device,security_fraud
+stolen,lost device,security
 storage capacity,storage,device_support
 storage space,storage,device_support
 storage,storage,device_support
@@ -2556,7 +2472,6 @@ store,appointments,device_support
 stores,appointments,device_support
 streaming add-on,video services,value_added_services
 streaming buffering,video services,value_added_services
-streaming perks,video services,value_added_services
 streaming plan,video services,value_added_services
 streaming quality,video services,value_added_services
 streaming restrictions apply,video services,value_added_services
@@ -2593,9 +2508,9 @@ survey,support,other
 suspend service,cancellation,cancellation
 suspend,cancellation,cancellation
 suspension,cancellation,cancellation
-suspicious activity,security,security_fraud
+suspicious activity,security,security
 suspicious charges,billing,billing
-suspicious files,malware,security_fraud
+suspicious files,malware,security
 suspicious payment,billing,billing
 sustainability department,other,other
 switch app,applications,value_added_services
@@ -2667,8 +2582,8 @@ text-to-pay,billing,billing
 text-to-speech,accessibility,device_support
 texting plans,plans,plan_change
 texts,messaging,calls_messaging
-theft protection,insurance,insurance_protection
-theft,insurance,insurance_protection
+theft protection,insurance,insurance
+theft,insurance,insurance
 thermostat app update,IoT,accessories_iot
 thermostat connection,IoT,accessories_iot
 thermostat connectivity issue,IoT,accessories_iot
@@ -2676,7 +2591,7 @@ thermostat connectivity problem,IoT,accessories_iot
 thermostat functionality,IoT,accessories_iot
 thermostat,IoT,accessories_iot
 third line,plans,plan_change
-third parties,security,security_fraud
+third parties,security,security
 third-party app,applications,value_added_services
 third-party applications,applications,value_added_services
 third-party apps,applications,value_added_services
@@ -2684,7 +2599,7 @@ third-party charges,billing,billing
 third-party integration platform,API,value_added_services
 third-party repair shops,authorized partners,device_support
 third-party services assistance,video services,value_added_services
-threats,malware,security_fraud
+threats,malware,security
 three-way calling,calls,calls_messaging
 throttling issues,plans,plan_change
 throttling,plans,plan_change
@@ -2695,7 +2610,7 @@ tissue paper,camera,device_support
 toggle,other,other
 top-up methods,billing,billing
 top-up,billing,billing
-touchscreen,device damage,insurance_protection
+touchscreen,device damage,device_support
 tour brackets,other,other
 tournamentelo,other,other
 tower failure,connectivity,network_coverage
@@ -2720,7 +2635,7 @@ transaction history check,billing,billing
 transaction,billing,billing
 transcription fix,voicemail,calls_messaging
 transfer to customer retention,cancellation,cancellation
-transfer to fraud department,security,security_fraud
+transfer to fraud department,security,security
 transfer to sales,escalation,other
 transfer to specialized team,escalation,other
 transfer to support line,escalation,other
@@ -2733,13 +2648,13 @@ transmission,IoT,accessories_iot
 travel accessories,accessories,accessories_iot
 travel advisory services enrollment,roaming,roaming_international
 travel dates,roaming,roaming_international
-travel insurance,insurance,insurance_protection
+travel insurance,insurance,insurance
 travel plans,roaming,roaming_international
 travel to canada,country support,roaming_international
 travel,roaming,roaming_international
 treatment plan,other,other
 trip cancellation,other,other
-troubleshoot Cloud Backup for IoT Devices,cloud,value_added_services
+troubleshoot cloud backup for iot devices,cloud,value_added_services
 troubleshoot smart speaker connectivity,IoT,accessories_iot
 troubleshooting advice,support,other
 troubleshooting guide,support,other
@@ -2747,11 +2662,10 @@ troubleshooting steps,support,other
 troubleshooting,support,other
 tv connectivity,connectivity,network_coverage
 two-factor authentication setup,authentication,account_sim
-two-factor authentication,authentication,account_sim
 unable to log into email,email,value_added_services
 unable to log into social media apps,applications,value_added_services
-unauthorized access,security,security_fraud
-unauthorized activity,security,security_fraud
+unauthorized access,security,security
+unauthorized activity,security,security
 unauthorized charge refund request,billing,billing
 unauthorized charge,billing,billing
 unauthorized charges,billing,billing
@@ -2759,7 +2673,7 @@ unauthorized data plan charge,billing,billing
 unauthorized data usage,billing,billing
 unauthorized payment,billing,billing
 unauthorized transaction,billing,billing
-unauthorized users,security,security_fraud
+unauthorized users,security,security
 unavailable,other,other
 unexpected charge,billing,billing
 unexpected charges,billing,billing
@@ -2768,32 +2682,29 @@ uninstall,applications,value_added_services
 union mobile app instructions,applications,value_added_services
 union mobile device settings,device,device_support
 union mobile gift card terms,other,other
-union mobile insurance plan,insurance,insurance_protection
+union mobile insurance plan,insurance,insurance
 union mobile integration,API,value_added_services
 union mobile promotion,discounts,billing
 union mobile x4,device,device_support
-union mobile,drop,drop
 union smart home package,IoT,accessories_iot
 union stream feature instructions,video services,value_added_services
 unionmobile.com,website,value_added_services
 unique identifier,verification,account_sim
 universal phone holder,accessories,accessories_iot
 unknown callers,calls,calls_messaging
-unlimited data plan,plans,plan_change
 unlimited data,plans,plan_change
 unlimited plan cancellation,cancellation,cancellation
-unlimited plan,plans,plan_change
 unlimited talk,plans,plan_change
 unlimited text,plans,plan_change
 unplug hub,wifi,data_internet
-unsecured network,security,security_fraud
-unsecured networks,security,security_fraud
+unsecured network,security,security
+unsecured networks,security,security
 unstable,connectivity,network_coverage
 ununlimited plus,plans,plan_change
 unused apps close,applications,value_added_services
-unwanted app recommendations,content filtering,security_fraud
-unwanted apps,content filtering,security_fraud
-unwanted software,malware,security_fraud
+unwanted app recommendations,content filtering,security
+unwanted apps,content filtering,security
+unwanted software,malware,security
 update payit card information,billing,billing
 update rollout,update,device_support
 update,update,device_support
@@ -2813,13 +2724,12 @@ usage statement offer,usage,billing
 usage,usage,billing
 usb cable,usb,device_support
 usb cables,usb,device_support
-usb port,usb,device_support
 usb,usb,device_support
 username correction,account,account_sim
 ussd,device,device_support
 utility bill request,kyc,account_sim
 utility bill,kyc,account_sim
-valid ID,kyc,account_sim
+valid id,kyc,account_sim
 vent mount,accessories,accessories_iot
 ventilation,device,device_support
 verification code,verification,account_sim
@@ -2839,18 +2749,16 @@ videos,video services,value_added_services
 view history,website,value_added_services
 virtual assistant,voice assistant,accessories_iot
 virtual item purchase failure,applications,value_added_services
-virtual private network,VPN,data_internet
 virtual reality,AR/VR,accessories_iot
 virtual server,cloud,value_added_services
 virtual try-on,AR/VR,accessories_iot
-virus scan,malware,security_fraud
-virus,malware,security_fraud
-viruses,malware,security_fraud
+virus scan,malware,security
+virus,malware,security
+viruses,malware,security
 visibility,location,device_support
 visit,appointments,device_support
 visiting a store,appointments,device_support
 visual voicemail setup,voicemail,calls_messaging
-voice assistant,voice assistant,accessories_iot
 voice assistants,voice assistant,accessories_iot
 voice calling,voice services,calls_messaging
 voice calls,voice services,calls_messaging
@@ -2877,28 +2785,24 @@ vpn connection issues,vpn,data_internet
 vpn connection,vpn,data_internet
 vpn connectivity issue,vpn,data_internet
 vpn connectivity,vpn,data_internet
-vpn for business,vpn,data_internet
 vpn issues,vpn,data_internet
 vpn plan,vpn,data_internet
 vpn protocols,vpn,data_internet
 vpn server switch,vpn,data_internet
 vpn speed optimization,vpn,data_internet
 vpn troubleshooting,vpn,data_internet
-vpn,vpn,data_internet
 vr accessories,AR/VR,accessories_iot
 vr advertising,AR/VR,accessories_iot
-vr headset,AR/VR,accessories_iot
-vr headsets,AR/VR,accessories_iot
 wait time,support,other
 warehouse,orders,orders_delivery
-warranty claim,warranty,insurance_protection
-warranty repair,warranty,insurance_protection
-warranty replacement,warranty,insurance_protection
-warranty,warranty,insurance_protection
+warranty claim,warranty,legal
+warranty repair,warranty,legal
+warranty replacement,warranty,legal
+warranty,warranty,legal
 watch,wearables,accessories_iot
-water damage,device damage,insurance_protection
+water damage,device damage,device_support
 waze,GPS,device_support
-weak Wi-Fi signal,wifi,data_internet
+weak wi-fi signal,wifi,data_internet
 weak signal,connectivity,network_coverage
 wearable connectivity,wearables,accessories_iot
 wearable device,wearables,accessories_iot
@@ -2910,15 +2814,13 @@ website blocking,website,value_added_services
 website restrictions,website,value_added_services
 website,website,value_added_services
 websites,website,value_added_services
-whitelisted,content filtering,security_fraud
-wi-fi calling,wifi,data_internet
+whitelisted,content filtering,security
 wi-fi encryption,wifi,data_internet
 wifi calling,wifi,data_internet
 wifi configuration,wifi,data_internet
 wifi connection issue,wifi,data_internet
 wifi connectivity check,wifi,data_internet
 wifi hotspot,wifi,data_internet
-wifi network,wifi,data_internet
 wifi protect,wifi,data_internet
 wifi suggestion,wifi,data_internet
 wifi switch check,wifi,data_internet
