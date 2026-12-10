@@ -52,37 +52,46 @@ JSON:"""
 
 
 def build_sankey_prompt_from_agent_replies(summary: str) -> str:
-    return f"""You are a telecom support analyst. Read the summary below. Extract the flow of keywords from client request to final state.
+    return f"""You are a telecom support analyst. Read the summary below. Extract the flow of keywords from the initial customer request to the final state.
 
 Output JSON only. No text outside JSON.
 
 JSON schema:
 {{
   "conversation_id": "<string>",
+  "customer_intent_keywords": ["<string>", ...],
+  "domain_keywords": ["<string>", ...],
   "agent_processing_keywords": ["<string>", ...],
   "resolved_keywords": ["<string>", ...],
   "cancelled_keywords": ["<string>", ...]
 }}
 
 Rules:
-- Use ASD-STE100 Simplified Technical English. Use short sentences. Use approved technical nouns.
-- agent_processing_keywords: List each action the agent took or offered. Use one keyword per action. Examples: "identity verification", "network status check", "software update", "network mode switch", "network settings reset", "network booster", "data boost", "bill discount", "escalation to engineering", "transfer to support line".
-- resolved_keywords: List the request keywords that the agent resolved or addressed in this conversation.
-- cancelled_keywords: List the request keywords that the agent did not resolve in this conversation.
-- Every item in agent_processing_keywords must appear in exactly one of resolved_keywords or cancelled_keywords.
+- Use ASD-STE100 Simplified Technical English. Use short sentences. Use approved technical nouns. Use one term for one item.
+- customer_intent_keywords: List the customer goal terms from the summary. Give 3 to 6 terms. Examples: "restore service", "change plan", "block number", "get refund".
+- domain_keywords: List the domain terms from the summary. Give 3 to 8 terms. Include service, device, fault, and network element terms. Examples: "VoLTE", "ONT", "no data", "HLR".
+- agent_processing_keywords: List each action the agent took or offered. Use one keyword per action. Examples: "identity verification", "network status check", "software update", "network mode switch", "network settings reset", "data boost", "bill discount", "escalation to engineering", "transfer to support line".
+- resolved_keywords: List the customer_intent_keywords that the agent resolved or addressed in this summary.
+- cancelled_keywords: List the customer_intent_keywords that the agent did not resolve in this summary.
+- Every item in customer_intent_keywords must appear in exactly one of resolved_keywords or cancelled_keywords.
 - Use lowercase. Use the same wording in all lists.
-- If the conversation ended without a clear resolution, put the unresolved keywords in cancelled_keywords.
+- If the summary says "not stated" or "not discussed", do not add that section to any list.
+- If the summary gives no clear resolution, put the unresolved intent keywords in cancelled_keywords.
 
 Example input:
-Agent response: Agent verified identity. Agent checked network status. Agent found a network outage. Agent escalated to engineering. Agent offered a data boost.
-Resolution: Client accepted the data boost. Network issue remained open.
+Summary:
+1. Initial request: Customer reported slow data.
+2. Agent response: Agent verified identity. Agent checked network status. Agent found a network outage. Agent escalated to engineering. Agent offered a data boost.
+3. Resolution: Customer accepted the data boost. Network issue remained open.
 
 Example output:
 {{
   "conversation_id": "98a6dbc997614ceb8e0734dda38b2524",
+  "customer_intent_keywords": ["restore service", "fix slow data"],
+  "domain_keywords": ["data", "network outage", "network element"],
   "agent_processing_keywords": ["identity verification", "network status check", "escalation to engineering", "data boost"],
-  "resolved_keywords": ["slow data"],
-  "cancelled_keywords": ["dropped calls"]
+  "resolved_keywords": ["fix slow data"],
+  "cancelled_keywords": ["restore service"]
 }}
 
 Conversation summary:

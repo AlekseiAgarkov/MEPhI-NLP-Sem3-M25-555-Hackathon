@@ -40,16 +40,29 @@ Technical summary:"""
 
 
 def summarize_agent_conversation(conversation_text: str, tokenizer, model) -> str:
-    prompt = f"""You are telecom support analyst.
-Read support angent answers below. Write a technical summary of the conversation in ASD-STE100 Simplified Technical English.
-Use short sentences. Use active voice. Use approved technical nouns.
+    prompt = f"""You are a telecom support analyst.
+Read the support agent answers below. The agent answers contain the customer request inside them. The agent restates the customer problem before the agent gives the fix.
+Write a technical summary in ASD-STE100 Simplified Technical English.
+Use short sentences. Use active voice. Use approved technical nouns. Use one term for one item.
 
-The summary must contain:
-1. Client's initial request
-2. Agent's response
-3. Resolution
-4. Customer intent description
-5. Keywords for services and problems in order of appearance
+The summary must contain these sections:
+
+1. Initial request: Extract the customer problem from the agent answer. State it in one or two sentences. Use the agent's words for the fault symptom.
+2. Agent response: State the agent action. Name each diagnostic step and each fix.
+3. Resolution: State the final status. Use one of these terms: resolved, not resolved, escalated, pending, canceled.
+4. Customer intent keywords: Give 1 to 4 terms. These terms name the customer goal (for example: restore service, change plan, block number, get refund).
+5. Domain keywords: Give 3 to 8 terms. Split them into these groups:
+   - Service: the telecom service (for example: VoLTE, MPLS, FTTH, SMS, Roaming, International Services).
+   - Device: the equipment (for example: ONT, router, SIM, handset model, VR headset, headphones). Write device name as it is written in text.
+   - Fault: the problem type (for example: no data, dropped call, one-way audio, authentication failure).
+6. Duration: State the issue duration only if the agent answer gives it. If the agent answer does not give it, write "not discussed".
+
+Rules:
+- Use only data from the agent answers.
+- If the agent answer does not state the customer request, write "not stated" in section 1.
+- Keep each keyword as a noun or a noun phrase.
+- Do not add facts that are not in the agent answers.
+- If a section has no data, write "not discussed".
 
 Conversation:
 {conversation_text}
