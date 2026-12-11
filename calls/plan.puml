@@ -44,10 +44,13 @@ wbsDiagram {
 *** [IgorS + AA] Выбрать k
 
 ** 4 NER:
-*** [AA + IgorS] Решить про duration
-*** [AA] Сократить количество domain keywords <<in_progress>>
-*** [AA] Подготовить слои с разметкой.
-*** [??] Дообучить NER модель.
+*** [AA + IgorS] Решить про duration <<done>>
+*** [IgorS] Проход LLM по репликам клиента: service, device, duration <<done>>
+*** [IgorS] Чистка общих слов <<done>>
+*** [IgorS] Эталон: 100 диалогов руками <<in_progress>>
+*** [IgorS] Entity-level F1 разметки LLM на эталоне
+*** [??] Дообучить NER модель
+*** [??] Entity-level F1 модели на эталоне
 
 ** 5 Sentiment analysis
 *** [VZ] Выбрать подходящую LLM
