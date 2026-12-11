@@ -1,0 +1,837 @@
+[
+  {
+    "customer_intent_keywords": [
+      "change plan",
+      "remove theft protection",
+      "switch plan",
+      "update coverage"
+    ],
+    "service": [
+      "Premium Plan",
+      "Standard Plan",
+      "accidental damage coverage",
+      "extended warranty"
+    ],
+    "device": [],
+    "fault": [],
+    "agent_processing_keywords": [
+      "verified identity",
+      "reviewed plan details",
+      "explained plan difference",
+      "offered plan switch",
+      "confirmed price difference",
+      "processed plan change"
+    ],
+    "resolution": "resolved",
+    "duration": "not discussed",
+    "conversation_id": "00547c0f210b4519827b65bf626c47b1"
+  },
+  {
+    "customer_intent_keywords": [
+      "access data",
+      "verify identity"
+    ],
+    "service": [
+      "Union Mobile"
+    ],
+    "device": [],
+    "fault": [
+      "system issue"
+    ],
+    "agent_processing_keywords": [
+      "identity verification",
+      "refused to bypass security protocols",
+      "transferred call"
+    ],
+    "resolution": "escalated",
+    "duration": "not discussed",
+    "conversation_id": "0064d6329bd643e0b6408ef4df9618bd"
+  },
+  {
+    "customer_intent_keywords": [
+      "locate device",
+      "find phone",
+      "mobile app",
+      "device tracking"
+    ],
+    "service": [
+      "mobile app",
+      "Find My Device"
+    ],
+    "device": [
+      "mobile phone"
+    ],
+    "fault": [
+      "lost phone"
+    ],
+    "agent_processing_keywords": [
+      "checked account details",
+      "guided customer to download Union Mobile app",
+      "provided web-based link"
+    ],
+    "resolution": "resolved",
+    "duration": "not discussed",
+    "conversation_id": "009dce5c31474c40b73330d22fff81b5"
+  },
+  {
+    "customer_intent_keywords": [
+      "international roaming",
+      "account access"
+    ],
+    "service": [
+      "international roaming"
+    ],
+    "device": [],
+    "fault": [],
+    "agent_processing_keywords": [
+      "transferred the call to the international roaming department"
+    ],
+    "resolution": "pending",
+    "duration": "not discussed",
+    "conversation_id": "00b40f50ffab4b118b42bf4d99fc5dfb"
+  },
+  {
+    "customer_intent_keywords": [
+      "secure messaging service",
+      "compatibility issue",
+      "technical support"
+    ],
+    "service": [
+      "secure messaging service"
+    ],
+    "device": [],
+    "fault": [
+      "compatibility issue"
+    ],
+    "agent_processing_keywords": [
+      "checked device",
+      "checked operating system",
+      "identified compatibility issue",
+      "transferred call"
+    ],
+    "resolution": "resolved",
+    "duration": "not discussed",
+    "conversation_id": "00ba1bf39b774856a554603f764e4c2e"
+  },
+  {
+    "customer_intent_keywords": [
+      "business messaging",
+      "identity verification",
+      "service credit",
+      "service discount"
+    ],
+    "service": [
+      "business-grade messaging"
+    ],
+    "device": [],
+    "fault": [
+      "area outage"
+    ],
+    "agent_processing_keywords": [
+      "verified identity",
+      "checked messaging service status",
+      "applied complimentary month",
+      "applied service discount"
+    ],
+    "resolution": "resolved",
+    "duration": "not discussed",
+    "conversation_id": "00cd8b2b7cf3475592e26bbcfebb922f"
+  },
+  {
+    "customer_intent_keywords": [
+      "reset verification code",
+      "verify account PIN",
+      "block unauthorized access",
+      "account security"
+    ],
+    "service": [
+      "account security"
+    ],
+    "device": [
+      "phone"
+    ],
+    "fault": [
+      "unauthorized access"
+    ],
+    "agent_processing_keywords": [
+      "checked the account",
+      "flagged the account",
+      "instructed the customer",
+      "sent the code"
+    ],
+    "resolution": "resolved",
+    "duration": "not discussed",
+    "conversation_id": "00d583916131477d86ae893dd94a4090"
+  },
+  {
+    "customer_intent_keywords": [
+      "reverse charge",
+      "freeze account",
+      "fraudulent charge",
+      "refund"
+    ],
+    "service": [
+      "subscription payments"
+    ],
+    "device": [],
+    "fault": [
+      "fraudulent charge"
+    ],
+    "agent_processing_keywords": [
+      "checked for suspicious activity",
+      "reversed charge",
+      "placed freeze on account"
+    ],
+    "resolution": "resolved",
+    "duration": "not discussed",
+    "conversation_id": "00d65c965f8546ef8f23b3929d1e4ae4"
+  },
+  {
+    "customer_intent_keywords": [
+      "replace mounts",
+      "fix phone holder",
+      "get discount",
+      "expedited shipping"
+    ],
+    "service": [
+      "Union Mobile"
+    ],
+    "device": [
+      "phone mounts and holders"
+    ],
+    "fault": [
+      "compatibility issue",
+      "damaged mounts"
+    ],
+    "agent_processing_keywords": [
+      "asked for account details",
+      "asked for device information",
+      "suggested cleaning mounts",
+      "suggested reattaching phone",
+      "offered replacement set",
+      "arranged expedited shipping"
+    ],
+    "resolution": "resolved",
+    "duration": "not discussed",
+    "conversation_id": "00ddde3719a94e53b3ea19bd7cc2450b"
+  },
+  {
+    "customer_intent_keywords": [
+      "device reset",
+      "hardware issue",
+      "repair appointment"
+    ],
+    "service": [
+      "repair center"
+    ],
+    "device": [
+      "Samsung"
+    ],
+    "fault": [
+      "hardware issue"
+    ],
+    "agent_processing_keywords": [
+      "power button reset",
+      "battery removal",
+      "battery reinsertion",
+      "SIM tray removal",
+      "boot into Safe Mode",
+      "scheduled repair appointment"
+    ],
+    "resolution": "escalated",
+    "duration": "not discussed",
+    "conversation_id": "00e94a149658411ca6e1ae17f7654a99"
+  },
+  {
+    "customer_intent_keywords": [
+      "slow speeds",
+      "increase data limit",
+      "international roaming"
+    ],
+    "service": [
+      "data plan"
+    ],
+    "device": [],
+    "fault": [
+      "slow speeds"
+    ],
+    "agent_processing_keywords": [
+      "asked for device type",
+      "requested account PIN",
+      "identified high network traffic",
+      "recommended switching to Wi-Fi",
+      "increased data limit",
+      "offered international roaming package"
+    ],
+    "resolution": "resolved",
+    "duration": "not discussed",
+    "conversation_id": "00eef3cfeacc4abdb3823f5f95aaac44"
+  },
+  {
+    "customer_intent_keywords": [
+      "connect devices",
+      "receive data",
+      "reset devices"
+    ],
+    "service": [
+      "Union Mobile"
+    ],
+    "device": [],
+    "fault": [
+      "software issue"
+    ],
+    "agent_processing_keywords": [
+      "checked the system",
+      "suggested restarting devices",
+      "verifying IoT platform and protocol settings",
+      "guided customer through a factory reset"
+    ],
+    "resolution": "resolved",
+    "duration": "not discussed",
+    "conversation_id": "01513da06fbb49c2a9e85b25cd4228ed"
+  },
+  {
+    "customer_intent_keywords": [
+      "track device",
+      "file claim",
+      "locate device"
+    ],
+    "service": [
+      "insurance line"
+    ],
+    "device": [],
+    "fault": [
+      "not found policy number"
+    ],
+    "agent_processing_keywords": [
+      "checked policy number",
+      "informed customer policy not found",
+      "directed customer to call insurance line"
+    ],
+    "resolution": "escalated",
+    "duration": "not discussed",
+    "conversation_id": "01c9b1b8e548466ab04da16f02853c9e"
+  },
+  {
+    "customer_intent_keywords": [
+      "disable location services",
+      "update location preferences",
+      "stop alerts"
+    ],
+    "service": [
+      "Union Mobile"
+    ],
+    "device": [],
+    "fault": [
+      "location-based alerts"
+    ],
+    "agent_processing_keywords": [
+      "turn off Location Services",
+      "disable Location Privacy",
+      "remove unwanted location-based alerts",
+      "log in to the website",
+      "update Location Preferences"
+    ],
+    "resolution": "resolved",
+    "duration": "not discussed",
+    "conversation_id": "07c8492be5cf456e92fb8faa50d54aaa"
+  },
+  {
+    "customer_intent_keywords": [
+      "trouble logging in",
+      "reset password",
+      "delete account",
+      "reset network settings",
+      "log in"
+    ],
+    "service": [
+      "email",
+      "social media"
+    ],
+    "device": [
+      "phone"
+    ],
+    "fault": [
+      "connectivity issues",
+      "phone settings"
+    ],
+    "agent_processing_keywords": [
+      "reset passwords",
+      "restarts the phone",
+      "delete and re-add email account",
+      "reset network settings"
+    ],
+    "resolution": "resolved",
+    "duration": "not discussed",
+    "conversation_id": "0b1546cb945941adbe6b258a12378d22"
+  },
+  {
+    "customer_intent_keywords": [
+      "connect VPN",
+      "fix configuration",
+      "update IP",
+      "remote access"
+    ],
+    "service": [
+      "VPN"
+    ],
+    "device": [
+      "IoT device"
+    ],
+    "fault": [
+      "VPN configuration",
+      "static IP",
+      "connectivity issue"
+    ],
+    "agent_processing_keywords": [
+      "checked firmware version",
+      "remotely accessed device",
+      "fixed VPN configuration",
+      "checked IP address type",
+      "updated IP address"
+    ],
+    "resolution": "resolved",
+    "duration": "not discussed",
+    "conversation_id": "0b1a4b42b0124b059d26533eab9f759b"
+  },
+  {
+    "customer_intent_keywords": [
+      "access call recording",
+      "system issue"
+    ],
+    "service": [
+      "call recording"
+    ],
+    "device": [],
+    "fault": [
+      "system issue"
+    ],
+    "agent_processing_keywords": [
+      "checked account",
+      "identified system issue",
+      "transferred customer"
+    ],
+    "resolution": "escalated",
+    "duration": "not discussed",
+    "conversation_id": "0ca538cba3e44d2b963ec07d95884e30"
+  },
+  {
+    "customer_intent_keywords": [
+      "projector issue",
+      "replacement projector",
+      "store repair"
+    ],
+    "service": [
+      "Union Mobile"
+    ],
+    "device": [
+      "projector"
+    ],
+    "fault": [
+      "projector malfunction"
+    ],
+    "agent_processing_keywords": [
+      "reset projector",
+      "unplug device",
+      "wait 30 seconds",
+      "offer replacement projector",
+      "offer troubleshooting steps via email",
+      "request store visit for repair"
+    ],
+    "resolution": "not resolved",
+    "duration": "not discussed",
+    "conversation_id": "1b61ca2fd6db4404b9f5f1678f6f3563"
+  },
+  {
+    "customer_intent_keywords": [
+      "service issue",
+      "get refund",
+      "get discount",
+      "verify identity"
+    ],
+    "service": [
+      "On Demand service"
+    ],
+    "device": [],
+    "fault": [
+      "not loading properly"
+    ],
+    "agent_processing_keywords": [
+      "verified identity",
+      "checked account",
+      "instructed to restart device",
+      "checked status internally",
+      "applied complimentary month"
+    ],
+    "resolution": "pending",
+    "duration": "not discussed",
+    "conversation_id": "22ccc28b979c4f318a548a4c783031ce"
+  },
+  {
+    "customer_intent_keywords": [
+      "sync calendar",
+      "fix Outlook",
+      "device sync",
+      "business system"
+    ],
+    "service": [
+      "calendar and scheduling system"
+    ],
+    "device": [
+      "mobile device"
+    ],
+    "fault": [
+      "syncing process issue"
+    ],
+    "agent_processing_keywords": [
+      "disable and re-enable Outlook app",
+      "reset app sync settings"
+    ],
+    "resolution": "not resolved",
+    "duration": "not discussed",
+    "conversation_id": "25fa69051fdc45598414ff0f9f70202a"
+  },
+  {
+    "customer_intent_keywords": [
+      "restart phone",
+      "restart headphones",
+      "technical support"
+    ],
+    "service": [
+      "Union Mobile"
+    ],
+    "device": [
+      "phone",
+      "headphones"
+    ],
+    "fault": [],
+    "agent_processing_keywords": [
+      "asked if customer had restarted phone",
+      "asked if customer had restarted headphones",
+      "transferred call to technical support team"
+    ],
+    "resolution": "escalated",
+    "duration": "not discussed",
+    "conversation_id": "263949202e9a4b92b782824b52354736"
+  },
+  {
+    "customer_intent_keywords": [
+      "call forwarding",
+      "service issue"
+    ],
+    "service": [
+      "call forwarding"
+    ],
+    "device": [],
+    "fault": [
+      "call forwarding issue"
+    ],
+    "agent_processing_keywords": [
+      "transfer to technical support team"
+    ],
+    "resolution": "escalated",
+    "duration": "not discussed",
+    "conversation_id": "277144d249a84fedb5cebc70a797c7ae"
+  },
+  {
+    "customer_intent_keywords": [
+      "secure device",
+      "public Wi-Fi",
+      "encryption",
+      "VPN"
+    ],
+    "service": [
+      "public Wi-Fi"
+    ],
+    "device": [
+      "device"
+    ],
+    "fault": [
+      "security concern"
+    ],
+    "agent_processing_keywords": [
+      "enabled Wi-Fi encryption",
+      "recommended using a Virtual Private Network (VPN)"
+    ],
+    "resolution": "resolved",
+    "duration": "not discussed",
+    "conversation_id": "27a1f07e2e574d6bb605692aa1a280b7"
+  },
+  {
+    "customer_intent_keywords": [
+      "compatibility issue",
+      "transfer to specialist"
+    ],
+    "service": [
+      "VR and AR support"
+    ],
+    "device": [
+      "Samsung phones",
+      "Zenith AR glasses"
+    ],
+    "fault": [
+      "compatibility issue"
+    ],
+    "agent_processing_keywords": [
+      "checked troubleshooting steps",
+      "transferred to technical support team"
+    ],
+    "resolution": "escalated",
+    "duration": "not discussed",
+    "conversation_id": "288a6213af6548a8953d2155d6b2d8ee"
+  },
+  {
+    "customer_intent_keywords": [
+      "IoT integration",
+      "smart thermostat setup",
+      "light bulb setup",
+      "app download"
+    ],
+    "service": [
+      "IoT integration services"
+    ],
+    "device": [
+      "Nest thermostat",
+      "Philips Hue bulbs"
+    ],
+    "fault": [],
+    "agent_processing_keywords": [
+      "activated IoT feature",
+      "verified compatibility",
+      "guided customer through app download",
+      "confirmed setup"
+    ],
+    "resolution": "resolved",
+    "duration": "not discussed",
+    "conversation_id": "3763308cb5784e72a702fd973549042f"
+  },
+  {
+    "customer_intent_keywords": [
+      "device issue",
+      "corrupted file",
+      "hardware inspection"
+    ],
+    "service": [
+      "Union Mobile"
+    ],
+    "device": [],
+    "fault": [
+      "corrupted file",
+      "hardware issue"
+    ],
+    "agent_processing_keywords": [
+      "remote session",
+      "delete corrupted file",
+      "restart device",
+      "recommend store visit"
+    ],
+    "resolution": "not resolved",
+    "duration": "not discussed",
+    "conversation_id": "3cd8067a996b420fb0836f426d445259"
+  },
+  {
+    "customer_intent_keywords": [
+      "reset data settings",
+      "improve streaming experience",
+      "data connection issue"
+    ],
+    "service": [
+      "Unlimited Data plan"
+    ],
+    "device": [],
+    "fault": [
+      "data connection problem"
+    ],
+    "agent_processing_keywords": [
+      "checked account information",
+      "confirmed device type",
+      "reset data settings"
+    ],
+    "resolution": "resolved",
+    "duration": "not discussed",
+    "conversation_id": "421071fbe1a04bcaba7a71cbb94299a0"
+  },
+  {
+    "customer_intent_keywords": [
+      "data allocation",
+      "dropped calls",
+      "connectivity"
+    ],
+    "service": [
+      "data plan"
+    ],
+    "device": [],
+    "fault": [
+      "data allocation issue",
+      "dropped calls",
+      "connectivity issue"
+    ],
+    "agent_processing_keywords": [
+      "verified identity",
+      "checked the account",
+      "corrected the data allocation",
+      "sent a signal boost"
+    ],
+    "resolution": "resolved",
+    "duration": "not discussed",
+    "conversation_id": "528be72205234b81b70984c368ce38c3"
+  },
+  {
+    "customer_intent_keywords": [
+      "upgrade plan",
+      "increase data",
+      "AR streaming",
+      "reduce data usage"
+    ],
+    "service": [
+      "5GB plan",
+      "10GB plan",
+      "data plan"
+    ],
+    "device": [],
+    "fault": [
+      "insufficient data",
+      "AR streaming needs"
+    ],
+    "agent_processing_keywords": [
+      "checked current plan",
+      "identified insufficient plan",
+      "offered 10GB plan",
+      "confirmed additional cost",
+      "offered discount",
+      "advised Wi-Fi usage",
+      "suggested AR settings adjustment",
+      "suggested data monitoring tool",
+      "updated plan to 10GB tier"
+    ],
+    "resolution": "resolved",
+    "duration": "not discussed",
+    "conversation_id": "7ed6aecf94b540b796e29964fbecba6d"
+  },
+  {
+    "customer_intent_keywords": [
+      "block number",
+      "spam filter",
+      "call blocking",
+      "forward calls"
+    ],
+    "service": [
+      "call blocking",
+      "spam filter",
+      "call forwarding"
+    ],
+    "device": [
+      "phone"
+    ],
+    "fault": [
+      "spam messages"
+    ],
+    "agent_processing_keywords": [
+      "explained call blocking feature",
+      "explained spam filter feature",
+      "requested account PIN",
+      "created ticket",
+      "suggested call forwarding feature"
+    ],
+    "resolution": "escalated",
+    "duration": "not discussed",
+    "conversation_id": "9539fe59b91b47d69a75c6a80d18612d"
+  },
+  {
+    "customer_intent_keywords": [
+      "contactless payments",
+      "restart phone",
+      "software update",
+      "technical support"
+    ],
+    "service": [
+      "contactless payments"
+    ],
+    "device": [],
+    "fault": [
+      "payment issue"
+    ],
+    "agent_processing_keywords": [
+      "restart phone",
+      "software update",
+      "transfer to technical support"
+    ],
+    "resolution": "escalated",
+    "duration": "not discussed",
+    "conversation_id": "a4329c62758d4310b874aa9c5182e13b"
+  },
+  {
+    "customer_intent_keywords": [
+      "data collection",
+      "reset devices",
+      "connect device"
+    ],
+    "service": [
+      "data collection"
+    ],
+    "device": [],
+    "fault": [
+      "connectivity issue"
+    ],
+    "agent_processing_keywords": [
+      "checked network status",
+      "requested account number",
+      "suggested resetting devices to factory settings",
+      "requested device serial number",
+      "checked hardware",
+      "suggested connecting device to different network"
+    ],
+    "resolution": "escalated",
+    "duration": "not discussed",
+    "conversation_id": "c0fbb716ce5d4381a6ae250f0a96169f"
+  },
+  {
+    "customer_intent_keywords": [
+      "purchase case",
+      "add to cart",
+      "process payment"
+    ],
+    "service": [
+      "Union Mobile"
+    ],
+    "device": [
+      "UM-T100"
+    ],
+    "fault": [],
+    "agent_processing_keywords": [
+      "verified identity",
+      "recommended rugged case",
+      "added to cart",
+      "processed payment"
+    ],
+    "resolution": "resolved",
+    "duration": "not discussed",
+    "conversation_id": "c33a02d049e94d5e9c0c6872d13aca38"
+  },
+  {
+    "customer_intent_keywords": [
+      "home automation",
+      "reset system",
+      "replace hub"
+    ],
+    "service": [
+      "home automation"
+    ],
+    "device": [
+      "SmartThings app",
+      "hub"
+    ],
+    "fault": [
+      "hub issue"
+    ],
+    "agent_processing_keywords": [
+      "asked about system type",
+      "checked for SmartThings app updates",
+      "reset the hub",
+      "sent a replacement hub"
+    ],
+    "resolution": "resolved",
+    "duration": "not discussed",
+    "conversation_id": "ed9b8f34349743f3a89273a93324fdf6"
+  }
+]
