@@ -1,0 +1,4 @@
+модель,где,ms на реплику,раз медленнее bert на MPS
+bert,"MacBook, MPS",8.9,1
+bert,"MacBook, CPU",30.4,3
+qwen,"Runpod, RTX 4090",1478.0,166
