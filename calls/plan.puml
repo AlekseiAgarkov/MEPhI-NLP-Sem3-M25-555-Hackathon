@@ -28,18 +28,25 @@ wbsDiagram {
 *** [IgorS + AA] определить структуру разметки для подзадач <<done>>
 
 ** 2 Разметка <<in_progress>>
-*** [IgorS] разметить диалоги <<done>>
-*** [IgorS] Оценить покрытие датасета полученной разметкой <<done>>
-*** [IgorS] Сократить разметку до ~20 меток <<in_progress>>
+*** [AA + IgorS] разработать промпты итерация 1 <<done>>
+*** [AA + IgorS] разработать промпты итерация 2 <<done>>
+*** [IgorS] Разметить selected_convos_agents промптами итерация 1 <<done>>
+*** [IgorS] Разметить selected_convos_agents промптами итерация 2 <<done>>
+*** [AA] Выполнить ручную проверку разметки итерация 2 <<done>>
+*** [IgorS] Оценить покрытие датасета полученной разметкой итерация 1 <<done>>
+*** [AA] Сократить Customer intent keywords до ~20 меток <<in_progress>>
+*** [AA] Оценить покрытие датасета полученной разметкой итерация 2 <<in_progress>>
+*** [AA] Сделать разметку для selected_convos_clients <<in_progress>>
 
-** 3 Intent inference
+** 3 Intent inference <<in_progress>>
 *** [IgorS + AA + VZ] Определить протокол обучения
 *** [IgorS + AA] Обучить модель
 *** [IgorS + AA] Выбрать k
 
 ** 4 NER:
-*** Решить про duration
-*** [??] Подготовить слои с разметкой.
+*** [AA + IgorS] Решить про duration
+*** [AA] Сократить количество domain keywords <<in_progress>>
+*** [AA] Подготовить слои с разметкой.
 *** [??] Дообучить NER модель.
 
 ** 5 Sentiment analysis
