@@ -34,16 +34,16 @@ wbsDiagram {
 *** [IgorS] Разметить selected_convos_agents промптами итерация 2 <<done>>
 *** [AA] Выполнить ручную проверку разметки итерация 2 <<done>>
 *** [IgorS] Оценить покрытие датасета полученной разметкой итерация 1 <<done>>
-*** [AA] Сократить Customer intent keywords до ~20 меток <<in_progress>>
-*** [AA] Оценить покрытие датасета полученной разметкой итерация 2 <<in_progress>>
-*** [AA] Сделать разметку для selected_convos_clients <<in_progress>>
+*** [AA] Сократить Customer intent keywords до ~20 меток <<done>>
+*** [AA] Оценить покрытие датасета полученной разметкой итерация 2 <<done>>
+*** [AA] Сделать разметку для selected_convos_clients <<done>>
 
 ** 3 Intent inference <<in_progress>>
 *** [IgorS + AA + VZ] Определить протокол обучения
 *** [IgorS + AA] Обучить модель
 *** [IgorS + AA] Выбрать k
 
-** 4 NER:
+** 4 NER <<in_progress>>
 *** [AA + IgorS] Решить про duration <<done>>
 *** [IgorS] Проход LLM по репликам клиента: service, device, duration <<done>>
 *** [IgorS] Чистка общих слов <<done>>
