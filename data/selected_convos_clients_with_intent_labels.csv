@@ -597,13 +597,13 @@ conversation_id,date_time,text,customer_intent_keywords
 097e724fe1dc46e8a5c2ef2b36edd8de,2023-11-30T10:59:37.692307+00:00,"Yes, please. That sounds great.","['Data & Connectivity', 'Plans & Subscriptions']"
 097e724fe1dc46e8a5c2ef2b36edd8de,2023-11-30T10:59:49.692307+00:00,"No, that's all for now. Thank you so much for your help, Mariam.","['Data & Connectivity', 'Plans & Subscriptions']"
 097e724fe1dc46e8a5c2ef2b36edd8de,2023-11-30T11:00:10.461538+00:00,"Thanks, you too! Bye for","['Data & Connectivity', 'Plans & Subscriptions']"
-0990a2404a5b4d1baf4c7e645741531d,2023-11-28T09:39:41.461538+00:00,"Hi Brady, I'm calling about virtual health services. I'm interested in learning more about telemedicine and remote monitoring options that can help me access healthcare services from home.",[]
-0990a2404a5b4d1baf4c7e645741531d,2023-11-28T09:40:21.153846+00:00,That sounds great! Can you tell me more about the telemedicine service? How does it work?,[]
-0990a2404a5b4d1baf4c7e645741531d,2023-11-28T09:40:58.076923+00:00,That's really convenient. What about remote monitoring? How does that work?,[]
-0990a2404a5b4d1baf4c7e645741531d,2023-11-28T09:41:33.615384+00:00,That sounds great. Can I sign up for both services?,[]
-0990a2404a5b4d1baf4c7e645741531d,2023-11-28T09:41:55.307692+00:00,"Sure, my name is Alana Smith and my date of birth is January 1st, 1995.",[]
-0990a2404a5b4d1baf4c7e645741531d,2023-11-28T09:42:42.384615+00:00,That sounds easy enough. Thank you so Brady!,[]
-0990a2404a5b4d1baf4c7e645741531d,2023-11-28T09:42:52.076923+00:00,"Nope, that wass all for now. Thanks again for your help!",[]
+0990a2404a5b4d1baf4c7e645741531d,2023-11-28T09:39:41.461538+00:00,"Hi Brady, I'm calling about virtual health services. I'm interested in learning more about telemedicine and remote monitoring options that can help me access healthcare services from home.",['Other']
+0990a2404a5b4d1baf4c7e645741531d,2023-11-28T09:40:21.153846+00:00,That sounds great! Can you tell me more about the telemedicine service? How does it work?,['Other']
+0990a2404a5b4d1baf4c7e645741531d,2023-11-28T09:40:58.076923+00:00,That's really convenient. What about remote monitoring? How does that work?,['Other']
+0990a2404a5b4d1baf4c7e645741531d,2023-11-28T09:41:33.615384+00:00,That sounds great. Can I sign up for both services?,['Other']
+0990a2404a5b4d1baf4c7e645741531d,2023-11-28T09:41:55.307692+00:00,"Sure, my name is Alana Smith and my date of birth is January 1st, 1995.",['Other']
+0990a2404a5b4d1baf4c7e645741531d,2023-11-28T09:42:42.384615+00:00,That sounds easy enough. Thank you so Brady!,['Other']
+0990a2404a5b4d1baf4c7e645741531d,2023-11-28T09:42:52.076923+00:00,"Nope, that wass all for now. Thanks again for your help!",['Other']
 09a0f6ea561a43af9643f20a992a92a4,2023-11-17T13:24:45.307692+00:00,"Hi Gretchen, I'm calling about my family plan. I have a question about the data usage.","['Data & Connectivity', 'Other', 'Plans & Subscriptions']"
 09a0f6ea561a43af9643f20a992a92a4,2023-11-17T13:25:09.769230+00:00,"Sure, my account PIN is 1234.","['Data & Connectivity', 'Other', 'Plans & Subscriptions']"
 09a0f6ea561a43af9643f20a992a92a4,2023-11-17T13:25:33.307692+00:00,"Well, I'm not sure if we're getting over our limit, but my kids are always on their phones and I'm worried that we might go over. Can you tell me how much data we have left?","['Data & Connectivity', 'Other', 'Plans & Subscriptions']"
@@ -1176,14 +1176,14 @@ conversation_id,date_time,text,customer_intent_keywords
 15e8aaae44f949a0bc3f433a1767ca64,2023-11-03T14:06:36.307692+00:00,"It just says that my password is incorrect, but I know I'm using the right one.",['Account & Login']
 15e8aaae44f949a0bc3f433a1767ca64,2023-11-03T14:07:06.769230+00:00,"Okay, that sounds good. Thank you, much, Nell.",['Account & Login']
 15e8aaae44f949a0bc3f433a1767ca64,2023-11-03T14:07:16.461538+00:00,"No, that was all. Thanks again for your help, Nell.",['Account & Login']
-16119667578b4149814f828ab1d39c57,2023-11-04T09:06:29.846154+00:00,"Hi Jonathan, I'm calling about my insurance. I was promised that my issue would be resolved by your company, but it hasn't been addressed yet.",[]
-16119667578b4149814f828ab1d39c57,2023-11-04T09:06:50.153847+00:00,"Sure, my phone number is 555-1234.",[]
-16119667578b4149814f828ab1d39c57,2023-11-04T09:07:01.230770+00:00,"My name is Ashleigh Smith, and my account PIN is 1234.",[]
-16119667578b4149814f828ab1d39c57,2023-11-04T09:07:22.000001+00:00,"Sure, thank you.",[]
-16119667578b4149814f828ab1d39c57,2023-11-04T09:07:36.769231+00:00,Yeah's unacceptable. I was promised that it would be fixed.,[]
-16119667578b4149814f828ab1d39c57,2023-11-04T09:08:02.153847+00:00,"Okay, that sounds good. Thank you, Jonathan.",[]
-16119667578b4149814f828ab1d39c57,2023-11-04T09:08:11.384616+00:00,"No, that's all. Thank you for your help.",[]
-16119667578b4149814f828ab1d39c57,2023-11-04T09:08:21.076924+00:00,"Thanks you, Jonathan. Goodbye.",[]
+16119667578b4149814f828ab1d39c57,2023-11-04T09:06:29.846154+00:00,"Hi Jonathan, I'm calling about my insurance. I was promised that my issue would be resolved by your company, but it hasn't been addressed yet.",['Other']
+16119667578b4149814f828ab1d39c57,2023-11-04T09:06:50.153847+00:00,"Sure, my phone number is 555-1234.",['Other']
+16119667578b4149814f828ab1d39c57,2023-11-04T09:07:01.230770+00:00,"My name is Ashleigh Smith, and my account PIN is 1234.",['Other']
+16119667578b4149814f828ab1d39c57,2023-11-04T09:07:22.000001+00:00,"Sure, thank you.",['Other']
+16119667578b4149814f828ab1d39c57,2023-11-04T09:07:36.769231+00:00,Yeah's unacceptable. I was promised that it would be fixed.,['Other']
+16119667578b4149814f828ab1d39c57,2023-11-04T09:08:02.153847+00:00,"Okay, that sounds good. Thank you, Jonathan.",['Other']
+16119667578b4149814f828ab1d39c57,2023-11-04T09:08:11.384616+00:00,"No, that's all. Thank you for your help.",['Other']
+16119667578b4149814f828ab1d39c57,2023-11-04T09:08:21.076924+00:00,"Thanks you, Jonathan. Goodbye.",['Other']
 16173d43efa9471f91462b87b4087071,2023-09-18T17:24:05.846154+00:00,"Hi, I'm calling about my Self-Service Portal. I'm having some trouble logging in.","['Account & Login', 'Support & Service']"
 16173d43efa9471f91462b87b4087071,2023-09-18T17:24:25.692308+00:00,"Yeah, I've tried both of that. It just keeps saying that my login credentials are incorrect.","['Account & Login', 'Support & Service']"
 16173d43efa9471f91462b87b4087071,2023-09-18T17:24:44.153846+00:00,"Sure. My name is Gabriel, and my account number is 1234567890.","['Account & Login', 'Support & Service']"
@@ -1419,12 +1419,12 @@ conversation_id,date_time,text,customer_intent_keywords
 1964a040ad55435695019d19af422a44,2023-10-07T12:16:14.384615+00:00,That's reassuring. How do I know if there are any maintenance or outage issues with the servers?,['Support & Service']
 1964a040ad55435695019d19af422a44,2023-10-07T12:16:38.384615+00:00,"Okay, I think that covers all my concerns. Thank you for your help, Raymond.",['Support & Service']
 1964a040ad55435695019d19af422a44,2023-10-07T12:16:50.846153+00:00,"No, that's all. now. Thanks again.",['Support & Service']
-19a2e79154334ad996ddacb4eea6a4d2,2023-12-05T08:39:13.846154+00:00,"Hi Deron, I'm calling about the geofencing feature on my phone. I'm concerned about the data usage and privacy implications of using it. Can you help me understand how it works and what information is collected?",[]
-19a2e79154334ad996ddacb4eea6a4d2,2023-12-05T08:40:03.230770+00:00,Okay makes sense. But what about privacy? Does Union Mobile collect any personal data from my device when I use geofencing?,[]
-19a2e79154334ad996ddacb4eea6a4d2,2023-12-05T08:40:39.230770+00:00,That's reassuring to hear. But what if third-party apps that use geofencing? Do they have access to my location data too?,[]
-19a2e79154334ad996ddacb4eea6a4d2,2023-12-05T08:41:09.230770+00:00,"Okay see. So, it sounds like there are some benefits to using geofencing, but I'm still a bit concerned about the privacy implications. Is there anything else I can do to protect my privacy while using this feature?",[]
-19a2e79154334ad996ddacb4eea6a4d2,2023-12-05T08:41:51.230770+00:00,"That's helpful, thank you. I think I'll consider adjust geofencing, but I'll definitely be mindful of my privacy settings.",[]
-19a2e79154334ad996ddacb4eea6a4d2,2023-12-05T08:42:15.692309+00:00,"No, that's all for now. Thanks for your help, Deron.",[]
+19a2e79154334ad996ddacb4eea6a4d2,2023-12-05T08:39:13.846154+00:00,"Hi Deron, I'm calling about the geofencing feature on my phone. I'm concerned about the data usage and privacy implications of using it. Can you help me understand how it works and what information is collected?",['Other']
+19a2e79154334ad996ddacb4eea6a4d2,2023-12-05T08:40:03.230770+00:00,Okay makes sense. But what about privacy? Does Union Mobile collect any personal data from my device when I use geofencing?,['Other']
+19a2e79154334ad996ddacb4eea6a4d2,2023-12-05T08:40:39.230770+00:00,That's reassuring to hear. But what if third-party apps that use geofencing? Do they have access to my location data too?,['Other']
+19a2e79154334ad996ddacb4eea6a4d2,2023-12-05T08:41:09.230770+00:00,"Okay see. So, it sounds like there are some benefits to using geofencing, but I'm still a bit concerned about the privacy implications. Is there anything else I can do to protect my privacy while using this feature?",['Other']
+19a2e79154334ad996ddacb4eea6a4d2,2023-12-05T08:41:51.230770+00:00,"That's helpful, thank you. I think I'll consider adjust geofencing, but I'll definitely be mindful of my privacy settings.",['Other']
+19a2e79154334ad996ddacb4eea6a4d2,2023-12-05T08:42:15.692309+00:00,"No, that's all for now. Thanks for your help, Deron.",['Other']
 19b3e0f0461549a1897d6ce4d9a8a787,2023-09-29T14:52:33.846154+00:00,"Hi, I'm calling about my 5G plan. I'm not sure if I'm getting the best deal. Can you help me with that?","['Account & Login', 'Plans & Subscriptions', 'Promotions & Loyalty']"
 19b3e0f0461549a1897d6ce4d9a8a787,2023-09-29T14:52:56.923077+00:00,"Sure, my account number is 1234567890.","['Account & Login', 'Plans & Subscriptions', 'Promotions & Loyalty']"
 19b3e0f0461549a1897d6ce4d9a8a787,2023-09-29T14:53:14.923077+00:00,"Well, I'm not sure if this plan is really the best fit for my needs. I don't want to overpay for data or features I don't use.","['Account & Login', 'Plans & Subscriptions', 'Promotions & Loyalty']"
@@ -1667,12 +1667,12 @@ conversation_id,date_time,text,customer_intent_keywords
 1d86d46a91e6474cb796b645439f38d4,2023-11-19T17:37:08.923077+00:00,"Yes would be great, thank you!","['Billing & Payments', 'Data & Connectivity', 'Entertainment & Streaming', 'Plans & Subscriptions']"
 1d86d46a91e6474cb796b645439f38d4,2023-11-19T17:37:27.846154+00:00,"No, that takes care of everything. Thanks for your help, Venessa!","['Billing & Payments', 'Data & Connectivity', 'Entertainment & Streaming', 'Plans & Subscriptions']"
 1d86d46a91e6474cb796b645439f38d4,2023-11-19T17:37:56.923077+00:00,"Thanks, you too!","['Billing & Payments', 'Data & Connectivity', 'Entertainment & Streaming', 'Plans & Subscriptions']"
-1dab05409fe143f79f89849733d15367,2023-10-10T17:29:14.384615+00:00,*speaking rudely* I'm having a problem with my USB cables and adapters. I need someone to help me fix this issue right now.,[]
-1dab05409fe143f79f89849733d15367,2023-10-10T17:29:47.153846+00:00,*sighs* Fine. But this is ridiculous. I can't you guys just handle everything?,[]
-1dab05409fe143f79f89849733d15367,2023-10-10T17:30:18.076923+00:00,*muttering* her breath* Whatever. Can you at least give me the number for technical support?,[]
-1dab05409fe143f79f89849733d15367,2023-10-10T17:30:32.384615+00:00,*pauses* Fine. I'll call them now.,[]
-1dab05409fe143f79f89849733d15367,2023-10-10T17:30:46.692308+00:00,"*sighs* No, that's all. Just get me the hell off this phone call.",[]
-1dab05409fe143f79f89849733d15367,2023-10-10T17:31:01.923077+00:00,*hangs up the phone*,[]
+1dab05409fe143f79f89849733d15367,2023-10-10T17:29:14.384615+00:00,*speaking rudely* I'm having a problem with my USB cables and adapters. I need someone to help me fix this issue right now.,['Other']
+1dab05409fe143f79f89849733d15367,2023-10-10T17:29:47.153846+00:00,*sighs* Fine. But this is ridiculous. I can't you guys just handle everything?,['Other']
+1dab05409fe143f79f89849733d15367,2023-10-10T17:30:18.076923+00:00,*muttering* her breath* Whatever. Can you at least give me the number for technical support?,['Other']
+1dab05409fe143f79f89849733d15367,2023-10-10T17:30:32.384615+00:00,*pauses* Fine. I'll call them now.,['Other']
+1dab05409fe143f79f89849733d15367,2023-10-10T17:30:46.692308+00:00,"*sighs* No, that's all. Just get me the hell off this phone call.",['Other']
+1dab05409fe143f79f89849733d15367,2023-10-10T17:31:01.923077+00:00,*hangs up the phone*,['Other']
 1db03ae592ea4e87b76d463939cefde4,2023-09-22T16:51:31.307692+00:00,"Hi, I'm having some trouble setting up my phone's messaging app while using my phone grip and stand. Can you help me with that?","['Apps & Software', 'Devices & Hardware', 'Support & Service']"
 1db03ae592ea4e87b76d463939cefde4,2023-09-22T16:51:51.615384+00:00,"Well, I just got this new phone grip and stand, but every time I try to send a message, the app keeps crashing. I'm not sure if it's because of the grip or the stand, but I'm not sure how to fix it.","['Apps & Software', 'Devices & Hardware', 'Support & Service']"
 1db03ae592ea4e87b76d463939cefde4,2023-09-22T16:52:18.846153+00:00,"Yeah, I tried that and the app still crashes. I'm pretty sure it has something to do with the grip and stand.","['Apps & Software', 'Devices & Hardware', 'Support & Service']"
@@ -2319,12 +2319,12 @@ conversation_id,date_time,text,customer_intent_keywords
 286b1407fec74fcfafce41274b153837,2023-10-29T15:12:29.846152+00:00,"Okay, that sounds good.","['Apps & Software', 'Devices & Hardware', 'Support & Service']"
 286b1407fec74fcfafce41274b153837,2023-10-29T15:12:31.692306+00:00,"Okay, I just sent a message and it went through. Thank you so much!","['Apps & Software', 'Devices & Hardware', 'Support & Service']"
 286b1407fec74fcfafce41274b153837,2023-10-29T15:12:38.153844+00:00,"No, that was the only issue I was having. Thank you again.","['Apps & Software', 'Devices & Hardware', 'Support & Service']"
-287a3f398abb4dfa81f436c036f77aed,2023-11-30T11:48:59.307692+00:00,"Hi Viola, I'm calling about I'm interested in learning more about the technology used for virtual reality ads. Can you help me with that?",[]
-287a3f398abb4dfa81f436c036f77aed,2023-11-30T11:49:26.538461+00:00,That sounds fascinating! Can you tell me more about the hardware and software used?,[]
-287a3f398abb4dfa81f436c036f77aed,2023-11-30T11:49:50.999999+00:00,"Wow, that's impressive. How do you ensure that the ads are targeted to the right audience?",[]
-287a3f398abb4dfa81f436c036f77aed,2023-11-30T11:50:15.461537+00:00,That makes sense. Can you walk me through an process of creating a VR ad?,[]
-287a3f398abb4dfa81f436c036f77aed,2023-11-30T11:50:52.384614+00:00,"That's really interesting. Thank you for explaining everything in detail, Viola.",[]
-287a3f398abb4dfa81f436c036f77aed,2023-11-30T11:51:06.692306+00:00,"No, that was all the information I needed. Thanks you again for your help.",[]
+287a3f398abb4dfa81f436c036f77aed,2023-11-30T11:48:59.307692+00:00,"Hi Viola, I'm calling about I'm interested in learning more about the technology used for virtual reality ads. Can you help me with that?",['Other']
+287a3f398abb4dfa81f436c036f77aed,2023-11-30T11:49:26.538461+00:00,That sounds fascinating! Can you tell me more about the hardware and software used?,['Other']
+287a3f398abb4dfa81f436c036f77aed,2023-11-30T11:49:50.999999+00:00,"Wow, that's impressive. How do you ensure that the ads are targeted to the right audience?",['Other']
+287a3f398abb4dfa81f436c036f77aed,2023-11-30T11:50:15.461537+00:00,That makes sense. Can you walk me through an process of creating a VR ad?,['Other']
+287a3f398abb4dfa81f436c036f77aed,2023-11-30T11:50:52.384614+00:00,"That's really interesting. Thank you for explaining everything in detail, Viola.",['Other']
+287a3f398abb4dfa81f436c036f77aed,2023-11-30T11:51:06.692306+00:00,"No, that was all the information I needed. Thanks you again for your help.",['Other']
 288a6213af6548a8953d2155d6b2d8ee,2023-10-04T08:52:51+00:00,"Hi, I'm having trouble connecting my AR glasses to my phone. Can you help me with","['Other', 'Support & Service']"
 288a6213af6548a8953d2155d6b2d8ee,2023-10-04T08:53:07.153846+00:00,"Yeah, sure. I've tried everything, but it just won't connect. It's really frustrating.","['Other', 'Support & Service']"
 288a6213af6548a8953d2155d6b2d8ee,2023-10-04T08:53:26.538461+00:00,I have a Samsung Galaxy S21 and the AR glasses are made by Zenith.,"['Other', 'Support & Service']"
@@ -3164,12 +3164,12 @@ conversation_id,date_time,text,customer_intent_keywords
 37e11cd3512b4101985715f6cf85d32b,2023-10-20T16:14:33.230770+00:00,"Yeah, that would be great. Thank you so much for your help, Michel.","['Data & Connectivity', 'Other', 'Support & Service']"
 37e11cd3512b4101985715f6cf85d32b,2023-10-20T16:14:50.307693+00:00,"Yes, that works perfectly. Thank you again, Michel.","['Data & Connectivity', 'Other', 'Support & Service']"
 37e11cd3512b4101985715f6cf85d32b,2023-10-20T16:15:00.000001+00:00,"No, that's all for Thanks again!","['Data & Connectivity', 'Other', 'Support & Service']"
-38292b3042d14bd09f759343864431a9,2023-11-26T12:25:59.846154+00:00,"Hi Caitlin, I havem calling because I have some questions about the VPN protocols and encryption used by your mobile service. Can you help me with that?",[]
-38292b3042d14bd09f759343864431a9,2023-11-26T12:26:27.538461+00:00,"Sure, my account PIN is 1234.",[]
-38292b3042d14bd09f759343864431a9,2023-11-26T12:26:45.076923+00:00,That's great to hear. But can you explain to in simpler terms? I'm not sure I understand what that means.,[]
-38292b3042d14bd09f759343864431a9,2023-11-26T12:27:14.153846+00:00,"Oh, I see. So, it's like a digital lock on my data.",[]
-38292b3042d14bd09f759343864431a9,2023-11-26T12:27:28.923077+00:00,That's reassuring. Thanks for explaining it in a way that makes sense to me.,[]
-38292b3042d14bd09f759343864431a9,2023-11-26T12:27:41.384615+00:00,"No, that was my main question. Thanks for your help, Caitlin.",[]
+38292b3042d14bd09f759343864431a9,2023-11-26T12:25:59.846154+00:00,"Hi Caitlin, I havem calling because I have some questions about the VPN protocols and encryption used by your mobile service. Can you help me with that?",['Other']
+38292b3042d14bd09f759343864431a9,2023-11-26T12:26:27.538461+00:00,"Sure, my account PIN is 1234.",['Other']
+38292b3042d14bd09f759343864431a9,2023-11-26T12:26:45.076923+00:00,That's great to hear. But can you explain to in simpler terms? I'm not sure I understand what that means.,['Other']
+38292b3042d14bd09f759343864431a9,2023-11-26T12:27:14.153846+00:00,"Oh, I see. So, it's like a digital lock on my data.",['Other']
+38292b3042d14bd09f759343864431a9,2023-11-26T12:27:28.923077+00:00,That's reassuring. Thanks for explaining it in a way that makes sense to me.,['Other']
+38292b3042d14bd09f759343864431a9,2023-11-26T12:27:41.384615+00:00,"No, that was my main question. Thanks for your help, Caitlin.",['Other']
 38b288deff6a4696bbd39fa149f50cdf,2023-09-29T10:59:01+00:00,"Hello, I'm calling about my Mobile Virtual Private Network (VPN) with Union Mobile. Can you help me with that?","['Account & Login', 'Data & Connectivity']"
 38b288deff6a4696bbd39fa149f50cdf,2023-09-29T10:59:27.307693+00:00,"Sure, my account number is 1234567890.","['Account & Login', 'Data & Connectivity']"
 38b288deff6a4696bbd39fa149f50cdf,2023-09-29T10:59:44.846155+00:00,"Yes, I'm having trouble connecting to the VPN. Every time I try to log in, it says ""Invalid credentials.""","['Account & Login', 'Data & Connectivity']"
@@ -3206,18 +3206,18 @@ conversation_id,date_time,text,customer_intent_keywords
 392b035f338c4d4faebcbfc414e8e6d0,2023-09-17T15:24:31.538461+00:00,"*sighs* Fine. Thanks, I guess.","['Billing & Payments', 'Calls & Messaging', 'Other']"
 392b035f338c4d4faebcbfc414e8e6d0,2023-09-17T15:24:39.846153+00:00,"No, that's all.","['Billing & Payments', 'Calls & Messaging', 'Other']"
 392b035f338c4d4faebcbfc414e8e6d0,2023-09-17T15:24:53.230768+00:00,*hangs up*,"['Billing & Payments', 'Calls & Messaging', 'Other']"
-39448a71feb845c08a66e8cb4a6fe263,2023-10-11T13:39:02.846154+00:00,"Hi Sonia, I'm calling because I have concerns about the impact my smart thermostat is having on my home's air quality.",[]
-39448a71feb845c08a66e8cb4a6fe263,2023-10-11T13:39:27.769231+00:00,"Well, I've been noticing that the air in my home seems stuffier than usual, and I'm worried that the thermostat might be causing it.",[]
-39448a71feb845c08a66e8cb4a6fe263,2023-10-11T13:39:47.615385+00:00,"Yes, I've tried adjusting the settings, but it doesn't seem to be making a difference.",[]
-39448a71feb845c08a66e8cb4a6fe263,2023-10-11T13:40:11.615385+00:00,"Okay, that sounds good. Thank you, Sonia.",[]
-39448a71feb845c08a66e8cb4a6fe263,2023-10-11T13:40:36.538462+00:00,"Thank you, Sonia. I appreciate your help.",[]
-39448a71feb845c08a66e8cb4a6fe263,2023-10-11T13:40:43+00:00,"Sure. I've been noticing that the air in my home feels stuffier than usual, and I'm worried that the thermostat might be causing it. I've tried adjusting the settings, but it doesn't seem to be making a difference.",[]
-39448a71feb845c08a66e8cb4a6fe263,2023-10-11T13:41:00.538462+00:00,"Sure. I have a smart thermostat, and I think it's connected to my forced-air heating and cooling system.",[]
-39448a71feb845c08a66e8cb4a6fe263,2023-10-11T13:41:08.846154+00:00,"Sure, no problem.",[]
-39448a71feb845c08a66e8cb4a6fe263,2023-10-11T13:41:10.230769+00:00,"Oh, okay. That sounds good. When can someone come out?",[]
-39448a71feb845c08a66e8cb4a6fe263,2023-10-11T13:41:14.846154+00:00,"Yes, that works perfect. Thank you so much for your help.",[]
-39448a71feb845c08a66e8cb4a6fe263,2023-10-11T13:41:19.923077+00:00,"No, that's all. Thank you again.",[]
-39448a71feb845c08a66e8cb4a6fe263,2023-10-11T13:41:22.692308+00:00,Thank you. Have a great day.,[]
+39448a71feb845c08a66e8cb4a6fe263,2023-10-11T13:39:02.846154+00:00,"Hi Sonia, I'm calling because I have concerns about the impact my smart thermostat is having on my home's air quality.",['Other']
+39448a71feb845c08a66e8cb4a6fe263,2023-10-11T13:39:27.769231+00:00,"Well, I've been noticing that the air in my home seems stuffier than usual, and I'm worried that the thermostat might be causing it.",['Other']
+39448a71feb845c08a66e8cb4a6fe263,2023-10-11T13:39:47.615385+00:00,"Yes, I've tried adjusting the settings, but it doesn't seem to be making a difference.",['Other']
+39448a71feb845c08a66e8cb4a6fe263,2023-10-11T13:40:11.615385+00:00,"Okay, that sounds good. Thank you, Sonia.",['Other']
+39448a71feb845c08a66e8cb4a6fe263,2023-10-11T13:40:36.538462+00:00,"Thank you, Sonia. I appreciate your help.",['Other']
+39448a71feb845c08a66e8cb4a6fe263,2023-10-11T13:40:43+00:00,"Sure. I've been noticing that the air in my home feels stuffier than usual, and I'm worried that the thermostat might be causing it. I've tried adjusting the settings, but it doesn't seem to be making a difference.",['Other']
+39448a71feb845c08a66e8cb4a6fe263,2023-10-11T13:41:00.538462+00:00,"Sure. I have a smart thermostat, and I think it's connected to my forced-air heating and cooling system.",['Other']
+39448a71feb845c08a66e8cb4a6fe263,2023-10-11T13:41:08.846154+00:00,"Sure, no problem.",['Other']
+39448a71feb845c08a66e8cb4a6fe263,2023-10-11T13:41:10.230769+00:00,"Oh, okay. That sounds good. When can someone come out?",['Other']
+39448a71feb845c08a66e8cb4a6fe263,2023-10-11T13:41:14.846154+00:00,"Yes, that works perfect. Thank you so much for your help.",['Other']
+39448a71feb845c08a66e8cb4a6fe263,2023-10-11T13:41:19.923077+00:00,"No, that's all. Thank you again.",['Other']
+39448a71feb845c08a66e8cb4a6fe263,2023-10-11T13:41:22.692308+00:00,Thank you. Have a great day.,['Other']
 3984122474024cef8508a62c8ecedad4,2023-12-03T16:03:43.846154+00:00,"Hey, I'm calling about my call waiting. It's not working properly.","['Account & Login', 'Calls & Messaging', 'Devices & Hardware']"
 3984122474024cef8508a62c8ecedad4,2023-12-03T16:03:54.923077+00:00,"Yeah, sure. My name number is 555-1234.","['Account & Login', 'Calls & Messaging', 'Devices & Hardware']"
 3984122474024cef8508a62c8ecedad4,2023-12-03T16:04:07.384615+00:00,"(agitated) What, come on! I just gave it to you!","['Account & Login', 'Calls & Messaging', 'Devices & Hardware']"
@@ -5141,13 +5141,13 @@ conversation_id,date_time,text,customer_intent_keywords
 578141095110436ea30423700b72ede5,2023-10-26T14:01:36.461538+00:00,I think I'll go with the clear case.,"['Devices & Hardware', 'Orders, Shipping & Returns', 'Promotions & Loyalty']"
 578141095110436ea30423700b72ede5,2023-10-26T14:01:49.384615+00:00,"No, that's all for now. Thank you for your help, Jerrod.","['Devices & Hardware', 'Orders, Shipping & Returns', 'Promotions & Loyalty']"
 578141095110436ea30423700b72ede5,2023-10-26T14:02:08.307692+00:00,"Thanks, you too. Bye for now.","['Devices & Hardware', 'Orders, Shipping & Returns', 'Promotions & Loyalty']"
-57a35c55c3984428903ac1475f905103,2023-11-14T13:30:27.076923+00:00,"Hi Grady, I'm having some trouble understanding the difference between 3G, 4G, and LTE networks. Can you explain it to me? simple terms?",[]
-57a35c55c3984428903ac1475f905103,2023-11-14T13:31:00.769231+00:00,"Okay, that sounds like it might be helpful. But how you give me some real-world examples?",[]
-57a35c55c3984428903ac1475f905103,2023-11-14T13:31:49.692308+00:00,"Hmm, that think I understand now. But what about coverage? Does one have better coverage than the others?",[]
-57a35c55c3984428903ac1475f905103,2023-11-14T13:32:17.384615+00:00,"Okayright, that makes sense. Thanks for explaining it to me, Grady.",[]
-57a35c55c3984428903ac1475f905103,2023-11-14T13:32:28.461538+00:00,"Nope, that's all for now. Thanks again.",[]
-57a35c55c3984428903ac1475f905103,2023-11-14T13:32:45.076922+00:00,"Sure, I guess so.",[]
-57a35c55c3984428903ac1475f905103,2023-11-14T13:32:55.692307+00:00,"Thanks, Grady. Bye for now.",[]
+57a35c55c3984428903ac1475f905103,2023-11-14T13:30:27.076923+00:00,"Hi Grady, I'm having some trouble understanding the difference between 3G, 4G, and LTE networks. Can you explain it to me? simple terms?",['Other']
+57a35c55c3984428903ac1475f905103,2023-11-14T13:31:00.769231+00:00,"Okay, that sounds like it might be helpful. But how you give me some real-world examples?",['Other']
+57a35c55c3984428903ac1475f905103,2023-11-14T13:31:49.692308+00:00,"Hmm, that think I understand now. But what about coverage? Does one have better coverage than the others?",['Other']
+57a35c55c3984428903ac1475f905103,2023-11-14T13:32:17.384615+00:00,"Okayright, that makes sense. Thanks for explaining it to me, Grady.",['Other']
+57a35c55c3984428903ac1475f905103,2023-11-14T13:32:28.461538+00:00,"Nope, that's all for now. Thanks again.",['Other']
+57a35c55c3984428903ac1475f905103,2023-11-14T13:32:45.076922+00:00,"Sure, I guess so.",['Other']
+57a35c55c3984428903ac1475f905103,2023-11-14T13:32:55.692307+00:00,"Thanks, Grady. Bye for now.",['Other']
 57b1c4866c1944edb858c3098b0ccc61,2023-09-12T14:41:54+00:00,"Hi, thank you for answering my call. I'm having some issues with my gaming-optimized phone from Union Mobile.","['Apps & Software', 'Support & Service']"
 57b1c4866c1944edb858c3098b0ccc61,2023-09-12T14:42:16.153846+00:00,"Yes, sure. I've noticed that my phone has been heating up a lot lately, and sometimes it slows down during games. It's really frustrating because I rely my phone for gaming a lot.","['Apps & Software', 'Support & Service']"
 57b1c4866c1944edb858c3098b0ccc61,2023-09-12T14:42:45.230769+00:00,"Yes, I have tried that but it doesn't seem to make a difference.","['Apps & Software', 'Support & Service']"
@@ -5522,21 +5522,21 @@ conversation_id,date_time,text,customer_intent_keywords
 5fb94cc0991d48de89710e3b444ba075,2023-09-01T10:49:11.999999+00:00,"Sure, no problem.","['Apps & Software', 'Data & Connectivity', 'Support & Service']"
 5fb94cc0991d48de89710e3b444ba075,2023-09-01T10:49:44.769229+00:00,"Okay, that sounds good. Thank you for your help, Ollie.","['Apps & Software', 'Data & Connectivity', 'Support & Service']"
 5fb94cc0991d48de89710e3b444ba075,2023-09-01T10:50:07.846152+00:00,"No, that's all for now. Thanks again, Ollie.","['Apps & Software', 'Data & Connectivity', 'Support & Service']"
-5fcac6f0c5b6491484185f207feed1e6,2023-09-10T17:03:33.076923+00:00,"Hi Francis, I'm calling because I'm interested in learning more about your mobile marketing services. Can you tell me a little bit more about what you offer?",[]
-5fcac6f0c5b6491484185f207feed1e6,2023-09-10T17:04:02.615384+00:00,That sounds great! Can you tell me a little bit more about how it works?,[]
-5fcac6f0c5b6491484185f207feed1e6,2023-09-10T17:04:44.615384+00:00,That sounds really interesting. Can you give me an example of how a business might use these services?,[]
-5fcac6f0c5b6491484185f207feed1e6,2023-09-10T17:05:24.307691+00:00,That's really cool! How do you track businesses get started with these services?,[]
-5fcac6f0c5b6491484185f207feed1e6,2023-09-10T17:05:58.923076+00:00,That sounds like a really comprehensive approach. Can you give me an idea of how much this would cost?,[]
-5fcac6f0c5b6491484185f207feed1e6,2023-09-10T17:06:30.769230+00:00,"Okay, that makes sense. Can you put me in touch with someone who can help me get started?",[]
-5fcac6f0c5b6491484185f207feed1e6,2023-09-10T17:06:57.538460+00:00,"Yes, that would be great. Thank you so much for your help, Francis!",[]
-5fcac6f0c5b6491484185f207feed1e6,2023-09-10T17:07:16.923075+00:00,Sure! I own a small boutique and I'm looking to increase awareness of my brand and drive more sales. I'm interested in using SMS marketing and MMS marketing to reach my customers.,[]
-5fcac6f0c5b6491484185f207feed1e6,2023-09-10T17:07:31.692306+00:00,"Sure, my customers are mostly women between the ages of 25 and 45 who are interested in fashion and style. They're busy professionals who are always on the go, so they appreciate convenience and ease. They",[]
-5fcac6f0c5b6491484185f207feed1e6,2023-09-10T17:07:48.307691+00:00,"That sounds great! Can you give me an idea of what the mess would look like, and how long it would take to get started?",[]
-5fcac6f0c5b6491484185f207feed1e6,2023-09-10T17:07:59.846153+00:00,That sounds like a really efficient process. Can you give me an idea of the cost for this service?,[]
-5fcac6f0c5b6491484185f207feed1e6,2023-09-10T17:08:08.615384+00:00,"Okay, that sounds good. Can you send me a proposal with all the details?",[]
-5fcac6f0c5b6491484185f207feed1e6,2023-09-10T17:08:15.076922+00:00,"Thank you, Sarah! I'm looking forward to working with you.",[]
-5fcac6f0c5b6491484185f207feed1e6,2023-09-10T17:08:19.692307+00:00,"(reading the proposal) Wow, this looks great! I'm excited im to get started with Union Mobile.",[]
-5fcac6f0c5b6491484185f207feed1e6,2023-09-10T17:08:27.076922+00:00,"Thanks, Sarah! I'm excited to see started. Havealk to you soon!",[]
+5fcac6f0c5b6491484185f207feed1e6,2023-09-10T17:03:33.076923+00:00,"Hi Francis, I'm calling because I'm interested in learning more about your mobile marketing services. Can you tell me a little bit more about what you offer?",['Other']
+5fcac6f0c5b6491484185f207feed1e6,2023-09-10T17:04:02.615384+00:00,That sounds great! Can you tell me a little bit more about how it works?,['Other']
+5fcac6f0c5b6491484185f207feed1e6,2023-09-10T17:04:44.615384+00:00,That sounds really interesting. Can you give me an example of how a business might use these services?,['Other']
+5fcac6f0c5b6491484185f207feed1e6,2023-09-10T17:05:24.307691+00:00,That's really cool! How do you track businesses get started with these services?,['Other']
+5fcac6f0c5b6491484185f207feed1e6,2023-09-10T17:05:58.923076+00:00,That sounds like a really comprehensive approach. Can you give me an idea of how much this would cost?,['Other']
+5fcac6f0c5b6491484185f207feed1e6,2023-09-10T17:06:30.769230+00:00,"Okay, that makes sense. Can you put me in touch with someone who can help me get started?",['Other']
+5fcac6f0c5b6491484185f207feed1e6,2023-09-10T17:06:57.538460+00:00,"Yes, that would be great. Thank you so much for your help, Francis!",['Other']
+5fcac6f0c5b6491484185f207feed1e6,2023-09-10T17:07:16.923075+00:00,Sure! I own a small boutique and I'm looking to increase awareness of my brand and drive more sales. I'm interested in using SMS marketing and MMS marketing to reach my customers.,['Other']
+5fcac6f0c5b6491484185f207feed1e6,2023-09-10T17:07:31.692306+00:00,"Sure, my customers are mostly women between the ages of 25 and 45 who are interested in fashion and style. They're busy professionals who are always on the go, so they appreciate convenience and ease. They",['Other']
+5fcac6f0c5b6491484185f207feed1e6,2023-09-10T17:07:48.307691+00:00,"That sounds great! Can you give me an idea of what the mess would look like, and how long it would take to get started?",['Other']
+5fcac6f0c5b6491484185f207feed1e6,2023-09-10T17:07:59.846153+00:00,That sounds like a really efficient process. Can you give me an idea of the cost for this service?,['Other']
+5fcac6f0c5b6491484185f207feed1e6,2023-09-10T17:08:08.615384+00:00,"Okay, that sounds good. Can you send me a proposal with all the details?",['Other']
+5fcac6f0c5b6491484185f207feed1e6,2023-09-10T17:08:15.076922+00:00,"Thank you, Sarah! I'm looking forward to working with you.",['Other']
+5fcac6f0c5b6491484185f207feed1e6,2023-09-10T17:08:19.692307+00:00,"(reading the proposal) Wow, this looks great! I'm excited im to get started with Union Mobile.",['Other']
+5fcac6f0c5b6491484185f207feed1e6,2023-09-10T17:08:27.076922+00:00,"Thanks, Sarah! I'm excited to see started. Havealk to you soon!",['Other']
 5fe8b80d943c4dc78fc8c11680b53c7e,2023-09-03T11:13:45.076923+00:00,"Hi Mikel, I'm calling because I'm having some issues with my integration with other services on my mobile plan. Can you help me with that?","['Data & Connectivity', 'Support & Service']"
 5fe8b80d943c4dc78fc8c11680b53c7e,2023-09-03T11:14:13.692308+00:00,"Well, I've been trying to use my mobile data to access certain apps and websites, but it keeps saying that I don't have enough data available. But I know I have plenty of data left on my plan.","['Data & Connectivity', 'Support & Service']"
 5fe8b80d943c4dc78fc8c11680b53c7e,2023-09-03T11:14:47.846155+00:00,"Sure, it's 1234.","['Data & Connectivity', 'Support & Service']"
@@ -5874,13 +5874,13 @@ conversation_id,date_time,text,customer_intent_keywords
 65681970f9424505b3a101a2e7cc1f58,2023-10-18T10:48:05.615383+00:00,Okay's understandable. Can you please provide me with more information on how I can verify my identity?,"['Account & Login', 'Security & Privacy']"
 65681970f9424505b3a101a2e7cc1f58,2023-10-18T10:48:32.384614+00:00,"Okay, thank you for your help, Maryann.","['Account & Login', 'Security & Privacy']"
 65681970f9424505b3a101a2e7cc1f58,2023-10-18T10:48:46.692306+00:00,"No, that's all for now. Thank you for your time.","['Account & Login', 'Security & Privacy']"
-657cd554e88b4d2a81a4a35bc455c060,2023-10-27T12:42:53.307692+00:00,"Hi Brenda, I'm calling because I havem concerned about the security of my mobile device. Can you tell me about your mobile device security protocols?",[]
-657cd554e88b4d2a81a4a35bc455c060,2023-10-27T12:43:18.692308+00:00,That's great to hear. Can you walk me through some of those measures?,[]
-657cd554e88b4d2a81a4a35bc455c060,2023-10-27T12:43:54.692308+00:00,That sounds good. What else do you have in place?,[]
-657cd554e88b4d2a81a4a35bc455c060,2023-10-27T12:44:21.461539+00:00,That's reassuring. But what if I accidentally download a malicious app or click on a phishing link?,[]
-657cd554e88b4d2a81a4a35bc455c060,2023-10-27T12:44:46.846155+00:00,That's great! Is feel much better now. Is there anything else I can do to protect my device?,[]
-657cd554e88b4d2a81a4a35bc455c060,2023-10-27T12:45:11.769232+00:00,"Thanks for the advice, Brenda. I think that covers everything.",[]
-657cd554e88b4d2a81a4a35bc455c060,2023-10-27T12:45:22.384617+00:00,"No, that's all for now. Thank you for your help.",[]
+657cd554e88b4d2a81a4a35bc455c060,2023-10-27T12:42:53.307692+00:00,"Hi Brenda, I'm calling because I havem concerned about the security of my mobile device. Can you tell me about your mobile device security protocols?",['Other']
+657cd554e88b4d2a81a4a35bc455c060,2023-10-27T12:43:18.692308+00:00,That's great to hear. Can you walk me through some of those measures?,['Other']
+657cd554e88b4d2a81a4a35bc455c060,2023-10-27T12:43:54.692308+00:00,That sounds good. What else do you have in place?,['Other']
+657cd554e88b4d2a81a4a35bc455c060,2023-10-27T12:44:21.461539+00:00,That's reassuring. But what if I accidentally download a malicious app or click on a phishing link?,['Other']
+657cd554e88b4d2a81a4a35bc455c060,2023-10-27T12:44:46.846155+00:00,That's great! Is feel much better now. Is there anything else I can do to protect my device?,['Other']
+657cd554e88b4d2a81a4a35bc455c060,2023-10-27T12:45:11.769232+00:00,"Thanks for the advice, Brenda. I think that covers everything.",['Other']
+657cd554e88b4d2a81a4a35bc455c060,2023-10-27T12:45:22.384617+00:00,"No, that's all for now. Thank you for your help.",['Other']
 657ebe3757954a8dadeed061293794ea,2023-11-08T09:41:17.846154+00:00,"Hi Sadye, I'm having some issues with my smart thermostat. It's not connecting to my Wi and I'm not sure why.","['Apps & Software', 'Devices & Hardware', 'Other']"
 657ebe3757954a8dadeed061293794ea,2023-11-08T09:41:42.307693+00:00,"Yeah, I've tried all and it's still not working. I'm not sure what's going on.","['Apps & Software', 'Devices & Hardware', 'Other']"
 657ebe3757954a8dadeed061293794ea,2023-11-08T09:42:04.923078+00:00,"Sure, my account number is 1234567890 and I have a Nest thermostat.","['Apps & Software', 'Devices & Hardware', 'Other']"
@@ -6218,13 +6218,13 @@ conversation_id,date_time,text,customer_intent_keywords
 6a9a82e763b64be288552497d4fc5b99,2023-11-23T11:50:34.846153+00:00,"Oh no, that's disappointing. Is there anything else I can do in the meantime?","['Apps & Software', 'Data & Connectivity', 'Devices & Hardware']"
 6a9a82e763b64be288552497d4fc5b99,2023-11-23T11:50:54.230768+00:00,"Okay, I'll give that a try. Thank you, Dane.","['Apps & Software', 'Data & Connectivity', 'Devices & Hardware']"
 6a9a82e763b64be288552497d4fc5b99,2023-11-23T11:51:15.923076+00:00,"No, that's all for now. Thank you for your help, Dane.","['Apps & Software', 'Data & Connectivity', 'Devices & Hardware']"
-6aa929c202144bd8aa9011a37750094b,2023-10-04T09:36:19.076923+00:00,"Hi Leta, thanks for picking up my call. I just got an upgraded smartphone from Union Mobile, and I'm having trouble accessing my phone's settings and customizing my device. Can you help me with that?",[]
-6aa929c202144bd8aa9011a37750094b,2023-10-04T09:37:03.846154+00:00,"Yeah, I'm not not sure how to navigate the settings menu and I'm not trouble finding what I need. Every time I try to access certain features, it keeps taking me back to the home screen. It's really frustrating because I feel like I shouldm missing out on all these great features that my new phone has to offer.",[]
-6aa929c202144bd8aa9011a37750094b,2023-10-04T09:37:50+00:00,"Oh, I think I see what you mean! Yeah, I've tried that, but it just takes me to the screen with a bunch of random options that I don't understand.",[]
-6aa929c202144bd8aa9011a37750094b,2023-10-04T09:38:23.692308+00:00,"Oh, I see! That makes more sense now. But how do I find specific settings like each category?",[]
-6aa929c202144bd8aa9011a37750094b,2023-10-04T09:38:51.846154+00:00,"That's helpful, thank you! But what if I want to change something that's not in one of those categories?",[]
-6aa929c202144bd8aa9011a37750094b,2023-10-04T09:39:16.769231+00:00,"Ah, that's genius much easier! Thank you, Leta. I think I'm starting to get the hang of this now.",[]
-6aa929c202144bd8aa9011a37750094b,2023-10-04T09:39:31.538462+00:00,"Nope, that was the main thing I needed help with. Thanks again for your patience and guidance!",[]
+6aa929c202144bd8aa9011a37750094b,2023-10-04T09:36:19.076923+00:00,"Hi Leta, thanks for picking up my call. I just got an upgraded smartphone from Union Mobile, and I'm having trouble accessing my phone's settings and customizing my device. Can you help me with that?",['Other']
+6aa929c202144bd8aa9011a37750094b,2023-10-04T09:37:03.846154+00:00,"Yeah, I'm not not sure how to navigate the settings menu and I'm not trouble finding what I need. Every time I try to access certain features, it keeps taking me back to the home screen. It's really frustrating because I feel like I shouldm missing out on all these great features that my new phone has to offer.",['Other']
+6aa929c202144bd8aa9011a37750094b,2023-10-04T09:37:50+00:00,"Oh, I think I see what you mean! Yeah, I've tried that, but it just takes me to the screen with a bunch of random options that I don't understand.",['Other']
+6aa929c202144bd8aa9011a37750094b,2023-10-04T09:38:23.692308+00:00,"Oh, I see! That makes more sense now. But how do I find specific settings like each category?",['Other']
+6aa929c202144bd8aa9011a37750094b,2023-10-04T09:38:51.846154+00:00,"That's helpful, thank you! But what if I want to change something that's not in one of those categories?",['Other']
+6aa929c202144bd8aa9011a37750094b,2023-10-04T09:39:16.769231+00:00,"Ah, that's genius much easier! Thank you, Leta. I think I'm starting to get the hang of this now.",['Other']
+6aa929c202144bd8aa9011a37750094b,2023-10-04T09:39:31.538462+00:00,"Nope, that was the main thing I needed help with. Thanks again for your patience and guidance!",['Other']
 6aae64685ccd487498161616a3c3e4b2,2023-10-06T14:28:50.846154+00:00,"Hi Pearl, I'm calling about my health tracking device. I was on a call with your customer service team earlier, but we got disconnected.","['Apps & Software', 'Data & Connectivity', 'Other']"
 6aae64685ccd487498161616a3c3e4b2,2023-10-06T14:29:15.769231+00:00,"Sure, my name is Milford, and my phone number is 555-1234.","['Apps & Software', 'Data & Connectivity', 'Other']"
 6aae64685ccd487498161616a3c3e4b2,2023-10-06T14:29:29.615385+00:00,"Yeah, I'm not getting any data from my device on my app. It just says ""no data"" even though I've been wearing it all day.","['Apps & Software', 'Data & Connectivity', 'Other']"
@@ -6715,12 +6715,12 @@ conversation_id,date_time,text,customer_intent_keywords
 711266f5182143adb1ad4cd350758a1c,2023-09-07T14:22:10.538462+00:00,Sure.,"['Apps & Software', 'Billing & Payments', 'Devices & Hardware']"
 711266f5182143adb1ad4cd350758a1c,2023-09-07T14:22:24.846154+00:00,"Oh, great! Thank you so much, Abram. You've been very helpful.","['Apps & Software', 'Billing & Payments', 'Devices & Hardware']"
 711266f5182143adb1ad4cd350758a1c,2023-09-07T14:22:35.923077+00:00,Nope that was the only issue I was having. Thanks again!,"['Apps & Software', 'Billing & Payments', 'Devices & Hardware']"
-712ee874a8a844b2abfed165b3a66d0c,2023-11-24T16:30:50.307692+00:00,"(rde) Yeah, I'm calling about my mobile hotspot plan for my business. I was promised that my issue would be resolved last week, but it has happened.",[]
-712ee874a8a844b2abfed165b3a66d0c,2023-11-24T16:31:13.384615+00:00,(sighs) Fine. My account number is 1234567890.,[]
-712ee874a8a844b2abfed165b3a66d0c,2023-11-24T16:31:39.230769+00:00,(frustrated) That's unacceptable! I was promised that it would be taken care of. week.,[]
-712ee874a8a844b2abfed165b3a66d0c,2023-11-24T16:32:02.769230+00:00,"(skeptical) Okay, I'll believe it when I see it.",[]
-712ee874a8a844b2abfed165b3a66d0c,2023-11-24T16:32:24.923076+00:00,"(slightly annoyed) No, just get this issue fixed.",[]
-712ee874a8a844b2abfed165b3a66d0c,2023-11-24T16:32:42.461538+00:00,(hangs up the phone),[]
+712ee874a8a844b2abfed165b3a66d0c,2023-11-24T16:30:50.307692+00:00,"(rde) Yeah, I'm calling about my mobile hotspot plan for my business. I was promised that my issue would be resolved last week, but it has happened.",['Other']
+712ee874a8a844b2abfed165b3a66d0c,2023-11-24T16:31:13.384615+00:00,(sighs) Fine. My account number is 1234567890.,['Other']
+712ee874a8a844b2abfed165b3a66d0c,2023-11-24T16:31:39.230769+00:00,(frustrated) That's unacceptable! I was promised that it would be taken care of. week.,['Other']
+712ee874a8a844b2abfed165b3a66d0c,2023-11-24T16:32:02.769230+00:00,"(skeptical) Okay, I'll believe it when I see it.",['Other']
+712ee874a8a844b2abfed165b3a66d0c,2023-11-24T16:32:24.923076+00:00,"(slightly annoyed) No, just get this issue fixed.",['Other']
+712ee874a8a844b2abfed165b3a66d0c,2023-11-24T16:32:42.461538+00:00,(hangs up the phone),['Other']
 717ec784acab4f72b7b7e5be2a190ead,2023-10-06T17:14:56.846154+00:00,"Hi Shay, I have a question about my warranty or protection plans for my home entertainment devices. Can you help me with that?",['Repairs & Warranty']
 717ec784acab4f72b7b7e5be2a190ead,2023-10-06T17:15:19.000001+00:00,"Sure, my account number is 1234567890.",['Repairs & Warranty']
 717ec784acab4f72b7b7e5be2a190ead,2023-10-06T17:15:41.615386+00:00,"Yes, that would be great.",['Repairs & Warranty']
@@ -6960,12 +6960,12 @@ conversation_id,date_time,text,customer_intent_keywords
 75b916aa19f243548a045f8beec9fc63,2023-12-05T16:07:36.307690+00:00,Got it. And how long will it take for the cancellation to be processed?,"['Billing & Payments', 'Orders, Shipping & Returns', 'Plans & Subscriptions', 'Support & Service']"
 75b916aa19f243548a045f8beec9fc63,2023-12-05T16:07:49.692305+00:00,"Alright, that sounds good. Thanks for your help, Will.","['Billing & Payments', 'Orders, Shipping & Returns', 'Plans & Subscriptions', 'Support & Service']"
 75b916aa19f243548a045f8beec9fc63,2023-12-05T16:07:59.846151+00:00,"No, that's all. Thanks you again.","['Billing & Payments', 'Orders, Shipping & Returns', 'Plans & Subscriptions', 'Support & Service']"
-7604e748b9bf4b4081aac8eb1fb57b7c,2023-11-21T14:30:28.307692+00:00,"Hi Myrtie, I'm calling because I have some questions about the entertainment and productivity apps that are available for my device. Can'm not sure which ones will work with my new smartt.",[]
-7604e748b9bf4b4081aac8eb1fb57b7c,2023-11-21T14:30:55.538461+00:00,It's an Android tablet.,[]
-7604e748b9bf4b4081aac8eb1fb57b7c,2023-11-21T14:31:22.769230+00:00,"Sure, I was thinking about downloading Netflix and Hulu. Will those work on my tablet?",[]
-7604e748b9bf4b4081aac8eb1fb57b7c,2023-11-21T14:31:42.615384+00:00,That's great! What about Microsoft Office? Will that work on my tablet?,[]
-7604e748b9bf4b4081aac8eb1fb57b7c,2023-11-21T14:32:02.923077+00:00,"Thatfect! Thank you so much for your help, Myrtie.",[]
-7604e748b9bf4b4081aac8eb1fb57b7c,2023-11-21T14:32:13.076923+00:00,"No, that was all I needed. Thanks again!",[]
+7604e748b9bf4b4081aac8eb1fb57b7c,2023-11-21T14:30:28.307692+00:00,"Hi Myrtie, I'm calling because I have some questions about the entertainment and productivity apps that are available for my device. Can'm not sure which ones will work with my new smartt.",['Other']
+7604e748b9bf4b4081aac8eb1fb57b7c,2023-11-21T14:30:55.538461+00:00,It's an Android tablet.,['Other']
+7604e748b9bf4b4081aac8eb1fb57b7c,2023-11-21T14:31:22.769230+00:00,"Sure, I was thinking about downloading Netflix and Hulu. Will those work on my tablet?",['Other']
+7604e748b9bf4b4081aac8eb1fb57b7c,2023-11-21T14:31:42.615384+00:00,That's great! What about Microsoft Office? Will that work on my tablet?,['Other']
+7604e748b9bf4b4081aac8eb1fb57b7c,2023-11-21T14:32:02.923077+00:00,"Thatfect! Thank you so much for your help, Myrtie.",['Other']
+7604e748b9bf4b4081aac8eb1fb57b7c,2023-11-21T14:32:13.076923+00:00,"No, that was all I needed. Thanks again!",['Other']
 76156ca8b4e34f6c98a55665b0618ee8,2023-09-24T08:51:46.846154+00:00,"Hi, I'm calling about my home devices. I had called previously about the same issue, but I didn't get what I needed, so I'm calling back.","['Billing & Payments', 'Data & Connectivity', 'Devices & Hardware']"
 76156ca8b4e34f6c98a55665b0618ee8,2023-09-24T08:52:12.692308+00:00,"Sure, my name is Terra, and my account number is 1234567890.","['Billing & Payments', 'Data & Connectivity', 'Devices & Hardware']"
 76156ca8b4e34f6c98a55665b0618ee8,2023-09-24T08:52:31.153846+00:00,"Yes, I'm having trouble connecting my devices to the internet. I've tried restarting the router and modem, but it's still not working.","['Billing & Payments', 'Data & Connectivity', 'Devices & Hardware']"
@@ -9056,12 +9056,12 @@ conversation_id,date_time,text,customer_intent_keywords
 98edc579eaf64bc1b2b4a972b7bb6380,2023-10-07T09:07:19.615384+00:00,"Okay, that sounds good. But how do I sign up for the Pay-As-You-Go plan?","['Apps & Software', 'Plans & Subscriptions']"
 98edc579eaf64bc1b2b4a972b7bb6380,2023-10-07T09:07:44.538460+00:00,"Oh, okay. That's a of a bummer. Can you at least give me the number for the gaming support line?","['Apps & Software', 'Plans & Subscriptions']"
 98edc579eaf64bc1b2b4a972b7bb6380,2023-10-07T09:08:08.076921+00:00,"Alright, thanks for your help Grayce.","['Apps & Software', 'Plans & Subscriptions']"
-98f44dd415af47fdba1e8c9701857dee,2023-12-17T13:39:37.846154+00:00,"Hi, I'm calling about my Cloud-based services. I'm concerned about data sovereignty and I want to know where my data is being stored.",[]
-98f44dd415af47fdba1e8c9701857dee,2023-12-17T13:39:57.230770+00:00,"Yeah, sure. My account number is 1234567890.",[]
-98f44dd415af47fdba1e8c9701857dee,2023-12-17T13:40:08.769231+00:00,"*sighs* Fine. My name is Bobbi Smith and my address is 123 Main Street. Now, can you tell me where my data is being stored?",[]
-98f44dd415af47fdba1e8c9701857dee,2023-12-17T13:40:37.846155+00:00,*sighs* Fine.,[]
-98f44dd415af47fdba1e8c9701857dee,2023-12-17T13:40:57.692309+00:00,"*, that's all. Thanks for finally getting back to me. I",[]
-98f44dd415af47fdba1e8c9701857dee,2023-12-17T13:41:15.230770+00:00,"No, that's all. Goodbye.",[]
+98f44dd415af47fdba1e8c9701857dee,2023-12-17T13:39:37.846154+00:00,"Hi, I'm calling about my Cloud-based services. I'm concerned about data sovereignty and I want to know where my data is being stored.",['Other']
+98f44dd415af47fdba1e8c9701857dee,2023-12-17T13:39:57.230770+00:00,"Yeah, sure. My account number is 1234567890.",['Other']
+98f44dd415af47fdba1e8c9701857dee,2023-12-17T13:40:08.769231+00:00,"*sighs* Fine. My name is Bobbi Smith and my address is 123 Main Street. Now, can you tell me where my data is being stored?",['Other']
+98f44dd415af47fdba1e8c9701857dee,2023-12-17T13:40:37.846155+00:00,*sighs* Fine.,['Other']
+98f44dd415af47fdba1e8c9701857dee,2023-12-17T13:40:57.692309+00:00,"*, that's all. Thanks for finally getting back to me. I",['Other']
+98f44dd415af47fdba1e8c9701857dee,2023-12-17T13:41:15.230770+00:00,"No, that's all. Goodbye.",['Other']
 9942c213eb2e46c2949c2596a24c926a,2023-10-27T08:47:42.384615+00:00,"Hi, I'm calling about my tablet accessories. I'm having some issues with them.","['Account & Login', 'Security & Privacy']"
 9942c213eb2e46c2949c2596a24c926a,2023-10-27T08:47:58.538461+00:00,"Sure, my account number is... (provides account number)","['Account & Login', 'Security & Privacy']"
 9942c213eb2e46c2949c2596a24c926a,2023-10-27T08:48:16.538461+00:00,(frustrated) I don't understand why I is so difficult. I justve been a customer for years and I've never had to go through this before.,"['Account & Login', 'Security & Privacy']"
@@ -9334,13 +9334,13 @@ conversation_id,date_time,text,customer_intent_keywords
 9ee94fd2a91243859706c50bc779e092,2023-10-22T13:59:54.615385+00:00,That sounds great. How do I sign up for that?,"['Devices & Hardware', 'Repairs & Warranty', 'Security & Privacy']"
 9ee94fd2a91243859706c50bc779e092,2023-10-22T14:00:09.846155+00:00,"Sure, it's [dunccan@email.com](mailto:duncan@email.com).","['Devices & Hardware', 'Repairs & Warranty', 'Security & Privacy']"
 9ee94fd2a91243859706c50bc779e092,2023-10-22T14:00:20.000001+00:00,"No, that's all. Thanks for your help, Nella.","['Devices & Hardware', 'Repairs & Warranty', 'Security & Privacy']"
-9eeda371e0c24d98bfe24566e8c296aa,2023-09-25T14:42:04.846154+00:00,"Hi Vergie, I'm calling because I want to understand your data retention policies. How long do you keep my data on file?",[]
-9eeda371e0c24d98bfe24566e8c296aa,2023-09-25T14:42:33+00:00,That sounds good. Can you tell me more about how long you keep my data?,[]
-9eeda371e0c24d98bfe24566e8c296aa,2023-09-25T14:42:56.538462+00:00,"Okay, that makes sense. And what kind of data do you collect and store?",[]
-9eeda371e0c24d98bfe24566e8c296aa,2023-09-25T14:43:21.461538+00:00,That see. And how do you protect my data from unauthorized access?,[]
-9eeda371e0c24d98bfe24566e8c296aa,2023-09-25T14:43:47.769231+00:00,That's reassuring. What happens if there's a data breach?,[]
-9eeda371e0c24d98bfe24566e8c296aa,2023-09-25T14:44:08.076923+00:00,"Okay, I's good to know. Thank you for explaining all of this to me, Vergie. I feel much better now.",[]
-9eeda371e0c24d98bfe24566e8c296aa,2023-09-25T14:44:30.692307+00:00,"No, that was my only question. Thanks again, Vergie.",[]
+9eeda371e0c24d98bfe24566e8c296aa,2023-09-25T14:42:04.846154+00:00,"Hi Vergie, I'm calling because I want to understand your data retention policies. How long do you keep my data on file?",['Other']
+9eeda371e0c24d98bfe24566e8c296aa,2023-09-25T14:42:33+00:00,That sounds good. Can you tell me more about how long you keep my data?,['Other']
+9eeda371e0c24d98bfe24566e8c296aa,2023-09-25T14:42:56.538462+00:00,"Okay, that makes sense. And what kind of data do you collect and store?",['Other']
+9eeda371e0c24d98bfe24566e8c296aa,2023-09-25T14:43:21.461538+00:00,That see. And how do you protect my data from unauthorized access?,['Other']
+9eeda371e0c24d98bfe24566e8c296aa,2023-09-25T14:43:47.769231+00:00,That's reassuring. What happens if there's a data breach?,['Other']
+9eeda371e0c24d98bfe24566e8c296aa,2023-09-25T14:44:08.076923+00:00,"Okay, I's good to know. Thank you for explaining all of this to me, Vergie. I feel much better now.",['Other']
+9eeda371e0c24d98bfe24566e8c296aa,2023-09-25T14:44:30.692307+00:00,"No, that was my only question. Thanks again, Vergie.",['Other']
 9f0f4c2544ca4c85abfa95a819425666,2023-10-31T14:55:24.384615+00:00,"Hi Paulette, I'm having some issues with my online community forum. I'm unable to log in and I'm getting an error message.","['Account & Login', 'Support & Service']"
 9f0f4c2544ca4c85abfa95a819425666,2023-10-31T14:55:47.923076+00:00,"Yes, I've tried both of those things and the issue persists. I'm worried that my account may have been hacked or something.","['Account & Login', 'Support & Service']"
 9f0f4c2544ca4c85abfa95a819425666,2023-10-31T14:56:13.307691+00:00,"It's saying that my username and password are incorrect, but I know I'm using the right ones.","['Account & Login', 'Support & Service']"
@@ -10372,14 +10372,14 @@ b0303f3da1b8416fb08c0dbd240a92d3,2023-12-03T15:25:09.846155+00:00,"Yes, please. 
 b0303f3da1b8416fb08c0dbd240a92d3,2023-12-03T15:25:28.307693+00:00,"No, that's all. Just cancel my service, please.","['Orders, Shipping & Returns', 'Support & Service']"
 b0303f3da1b8416fb08c0dbd240a92d3,2023-12-03T15:25:50.000001+00:00,"No, that's all. Thanks for your help, Lyla.","['Orders, Shipping & Returns', 'Support & Service']"
 b0303f3da1b8416fb08c0dbd240a92d3,2023-12-03T15:26:13.538463+00:00,"Thanks, Lyla. You too.","['Orders, Shipping & Returns', 'Support & Service']"
-b037658afcfb4c8e8ca8f280580c94cd,2023-09-02T10:19:15.846154+00:00,"Hi, I'm calling because I need help understanding the difference between 3G, 4G, and 5G data speeds. I'm getting frustrated because I don't understand why my phone isn't working as fast as it should be.",[]
-b037658afcfb4c8e8ca8f280580c94cd,2023-09-02T10:19:56.461538+00:00,"Okay, that makes sense. So why does my phone sometimes feel slow than others?",[]
-b037658afcfb4c8e8ca8f280580c94cd,2023-09-02T10:20:25.999999+00:00,"That's helpful, but how do I know which plan is right for me?",[]
-b037658afcfb4c8e8ca8f280580c94cd,2023-09-02T10:20:56.461537+00:00,"Okay, that makes sense. Can you tell me more about the plans you offer?",[]
-b037658afcfb4c8e8ca8f280580c94cd,2023-09-02T10:21:24.153844+00:00,"Hmm, I think I need more data than what the basic plan offers. But I don't want to pay too much either. What would you recommend?",[]
-b037658afcfb4c8e8ca8f280580c94cd,2023-09-02T10:21:51.846152+00:00,"Alright, that sounds good. Can I switch to that plan now?",[]
-b037658afcfb4c8e8ca8f280580c94cd,2023-09-02T10:22:11.230767+00:00,"No, that's okay. I think I'm good for now. Thank you for your help, Ella.",[]
-b037658afcfb4c8e8ca8f280580c94cd,2023-09-02T10:22:24.153844+00:00,"No, that's all. Thanks again.",[]
+b037658afcfb4c8e8ca8f280580c94cd,2023-09-02T10:19:15.846154+00:00,"Hi, I'm calling because I need help understanding the difference between 3G, 4G, and 5G data speeds. I'm getting frustrated because I don't understand why my phone isn't working as fast as it should be.",['Other']
+b037658afcfb4c8e8ca8f280580c94cd,2023-09-02T10:19:56.461538+00:00,"Okay, that makes sense. So why does my phone sometimes feel slow than others?",['Other']
+b037658afcfb4c8e8ca8f280580c94cd,2023-09-02T10:20:25.999999+00:00,"That's helpful, but how do I know which plan is right for me?",['Other']
+b037658afcfb4c8e8ca8f280580c94cd,2023-09-02T10:20:56.461537+00:00,"Okay, that makes sense. Can you tell me more about the plans you offer?",['Other']
+b037658afcfb4c8e8ca8f280580c94cd,2023-09-02T10:21:24.153844+00:00,"Hmm, I think I need more data than what the basic plan offers. But I don't want to pay too much either. What would you recommend?",['Other']
+b037658afcfb4c8e8ca8f280580c94cd,2023-09-02T10:21:51.846152+00:00,"Alright, that sounds good. Can I switch to that plan now?",['Other']
+b037658afcfb4c8e8ca8f280580c94cd,2023-09-02T10:22:11.230767+00:00,"No, that's okay. I think I'm good for now. Thank you for your help, Ella.",['Other']
+b037658afcfb4c8e8ca8f280580c94cd,2023-09-02T10:22:24.153844+00:00,"No, that's all. Thanks again.",['Other']
 b0699d28e4084c239bbd79badddc04ea,2023-11-09T13:43:07+00:00,"Hi Connie, yeah, I'm having some trouble with Wi-Fi calling. I tried on a call and it suddenly dropped, and now I can't seem to connect again.","['Account & Login', 'Apps & Software', 'Calls & Messaging']"
 b0699d28e4084c239bbd79badddc04ea,2023-11-09T13:43:30.538461+00:00,"Sure, I'm using a Samsung Galaxy S21.","['Account & Login', 'Apps & Software', 'Calls & Messaging']"
 b0699d28e4084c239bbd79badddc04ea,2023-11-09T13:43:39.769230+00:00,"Yeah, I've tried that already.","['Account & Login', 'Apps & Software', 'Calls & Messaging']"
@@ -10458,13 +10458,13 @@ b19fb1e5398e4d6ab5e36b6cb2fb6d86,2023-10-23T12:14:00.846154+00:00,"My apologies,
 b19fb1e5398e4d6ab5e36b6cb2fb6d86,2023-10-23T12:14:20.692307+00:00,"Okay, the last four digits are 5678.","['Security & Privacy', 'Support & Service']"
 b19fb1e5398e4d6ab5e36b6cb2fb6d86,2023-10-23T12:14:40.076922+00:00,"Oh, okay. That's fine. Thank you, Matt.","['Security & Privacy', 'Support & Service']"
 b19fb1e5398e4d6ab5e36b6cb2fb6d86,2023-10-23T12:14:51.615383+00:00,"No, that's all. Have a great day!","['Security & Privacy', 'Support & Service']"
-b1bda79af1a7402e88b8c940eb590491,2023-11-23T15:53:41.692308+00:00,"Hi Noe, my apologies for having trouble with that. My account PIN is 1234.",[]
-b1bda79af1a7402e88b8c940eb590491,2023-11-23T15:53:54.615384+00:00,"Hi Noe, I was wondering if you could help me figure out which devices are compatible with biometric payments? I'm not sure if my phone supports it.",[]
-b1bda79af1a7402e88b8c940eb590491,2023-11-23T15:54:19.538460+00:00,"Sure, I have a Samsung Galaxy S21.",[]
-b1bda79af1a7402e88b8c940eb590491,2023-11-23T15:54:37.538460+00:00,"No, I haven't. Can you guide me through the process?",[]
-b1bda79af1a7402e88b8c940eb590491,2023-11-23T15:55:03.384614+00:00,That sounds easy enough. But what if I want to use my different biometric method than the ones available on my device?,[]
-b1bda79af1a7402e88b8c940eb590491,2023-11-23T15:55:33.384614+00:00,"Okay, that makes sense. Thanks for the clarification, Noe.",[]
-b1bda79af1a7402e88b8c940eb590491,2023-11-23T15:55:43.538460+00:00,"Nope, that's all for now. Thank you so much for your help!",[]
+b1bda79af1a7402e88b8c940eb590491,2023-11-23T15:53:41.692308+00:00,"Hi Noe, my apologies for having trouble with that. My account PIN is 1234.",['Other']
+b1bda79af1a7402e88b8c940eb590491,2023-11-23T15:53:54.615384+00:00,"Hi Noe, I was wondering if you could help me figure out which devices are compatible with biometric payments? I'm not sure if my phone supports it.",['Other']
+b1bda79af1a7402e88b8c940eb590491,2023-11-23T15:54:19.538460+00:00,"Sure, I have a Samsung Galaxy S21.",['Other']
+b1bda79af1a7402e88b8c940eb590491,2023-11-23T15:54:37.538460+00:00,"No, I haven't. Can you guide me through the process?",['Other']
+b1bda79af1a7402e88b8c940eb590491,2023-11-23T15:55:03.384614+00:00,That sounds easy enough. But what if I want to use my different biometric method than the ones available on my device?,['Other']
+b1bda79af1a7402e88b8c940eb590491,2023-11-23T15:55:33.384614+00:00,"Okay, that makes sense. Thanks for the clarification, Noe.",['Other']
+b1bda79af1a7402e88b8c940eb590491,2023-11-23T15:55:43.538460+00:00,"Nope, that's all for now. Thank you so much for your help!",['Other']
 b1eb4ec98aca4a80a7b57b629ecd57c8,2023-09-08T16:59:15+00:00,"(in a rude tone) Yeah, I'm calling about the device trade-in program. I tried to do it online, but it's not working.","['Devices & Hardware', 'Orders, Shipping & Returns']"
 b1eb4ec98aca4a80a7b57b629ecd57c8,2023-09-08T16:59:38.076923+00:00,"(sighing) Fine. I tried to enter my device's information, but the website keeps saying it's not eligible for trade-in. But I know it's a qualified device.","['Devices & Hardware', 'Orders, Shipping & Returns']"
 b1eb4ec98aca4a80a7b57b629ecd57c8,2023-09-08T17:00:07.615385+00:00,(sighing again) Alright. It's a Samsung Galaxy S10.,"['Devices & Hardware', 'Orders, Shipping & Returns']"
@@ -10577,13 +10577,13 @@ b3db08dec4984a7195f0a4b61a5549b6,2023-10-13T16:08:25.461539+00:00,"Thanks, Dorca
 b3db08dec4984a7195f0a4b61a5549b6,2023-10-13T16:08:43.461539+00:00,"Thanks, Dorcas. I appreciate your help.","['Other', 'Support & Service']"
 b3db08dec4984a7195f0a4b61a5549b6,2023-10-13T16:08:52.230770+00:00,"No, that's all for now. Thanks again.","['Other', 'Support & Service']"
 b3db08dec4984a7195f0a4b61a5549b6,2023-10-13T16:09:07.000001+00:00,"Thanks, you too. Bye.","['Other', 'Support & Service']"
-b4189fc9dc9b42859b7814a4f25da8ab,2023-10-03T16:17:57.846154+00:00,"Hi Esther, I'm calling because I havem concerned about the privacy and security of my conversations when using your language translation services. Can you help me with this?",[]
-b4189fc9dc9b42859b7814a4f25da8ab,2023-10-03T16:18:30.153846+00:00,"Sure, my account PIN is 1234.",[]
-b4189fc9dc9b42859b7814a4f25da8ab,2023-10-03T16:19:11.230770+00:00,That's good to hear. But how can I know that my conversations are actually secure?,[]
-b4189fc9dc9b42859b7814a4f25da8ab,2023-10-03T16:19:46.769232+00:00,"Okay, that makes me feel a bit better. But what if my conversation is sensitive and I don't want anyone to know about it?",[]
-b4189fc9dc9b42859b7814a4f25da8ab,2023-10-03T16:20:20.923078+00:00,That sounds good. How much does that cost?,[]
-b4189fc9dc9b42859b7814a4f25da8ab,2023-10-03T16:20:34.769232+00:00,"Yes, that sounds great. Thank you for your help, Esther.",[]
-b4189fc9dc9b42859b7814a4f25da8ab,2023-10-03T16:20:45.384617+00:00,"No, that's all for now. Thanks again.",[]
+b4189fc9dc9b42859b7814a4f25da8ab,2023-10-03T16:17:57.846154+00:00,"Hi Esther, I'm calling because I havem concerned about the privacy and security of my conversations when using your language translation services. Can you help me with this?",['Other']
+b4189fc9dc9b42859b7814a4f25da8ab,2023-10-03T16:18:30.153846+00:00,"Sure, my account PIN is 1234.",['Other']
+b4189fc9dc9b42859b7814a4f25da8ab,2023-10-03T16:19:11.230770+00:00,That's good to hear. But how can I know that my conversations are actually secure?,['Other']
+b4189fc9dc9b42859b7814a4f25da8ab,2023-10-03T16:19:46.769232+00:00,"Okay, that makes me feel a bit better. But what if my conversation is sensitive and I don't want anyone to know about it?",['Other']
+b4189fc9dc9b42859b7814a4f25da8ab,2023-10-03T16:20:20.923078+00:00,That sounds good. How much does that cost?,['Other']
+b4189fc9dc9b42859b7814a4f25da8ab,2023-10-03T16:20:34.769232+00:00,"Yes, that sounds great. Thank you for your help, Esther.",['Other']
+b4189fc9dc9b42859b7814a4f25da8ab,2023-10-03T16:20:45.384617+00:00,"No, that's all for now. Thanks again.",['Other']
 b419ed924c0f4f39a4d40ee293b19527,2023-11-08T10:42:15.846154+00:00,"Hi Charlotte, I'm having some issues with my online gaming experience. I'm experiencing a lot of lag and disconnections, and I was hoping you could help me optimize my bandwidth to improve it.","['Data & Connectivity', 'Entertainment & Streaming']"
 b419ed924c0f4f39a4d40ee293b19527,2023-11-08T10:42:48.615385+00:00,Sure. I have the Premium plan with 10GB of data and I'm using a Samsung Galaxy S21.,"['Data & Connectivity', 'Entertainment & Streaming']"
 b419ed924c0f4f39a4d40ee293b19527,2023-11-08T10:43:09.846154+00:00,"Yeah, I checked and I still have 6GB left.","['Data & Connectivity', 'Entertainment & Streaming']"
@@ -11583,15 +11583,15 @@ c7cb110307dd4546ad229c1646025774,2023-11-21T12:02:33.538460+00:00,"Okay, my addr
 c7cb110307dd4546ad229c1646025774,2023-11-21T12:02:57.538460+00:00,"Yeah, I guess so. But I'm still a bit confused about why this is happening. My there anything else I can do to",['Devices & Hardware']
 c7cb110307dd4546ad229c1646025774,2023-11-21T12:03:27.538460+00:00,"Alright, got it. Thanks for your help, Ivy.",['Devices & Hardware']
 c7cb110307dd4546ad229c1646025774,2023-11-21T12:03:37.230768+00:00,"No, that's all for now. Thanks again.",['Devices & Hardware']
-c805e93ad1c74245a6222c20ea8c2213,2023-12-01T09:34:13.846154+00:00,"Hi Luvenia, I'm calling about my mobile gift card. I want to know about the terms and conditions associated",[]
-c805e93ad1c74245a6222c20ea8c2213,2023-12-01T09:34:32.769231+00:00,"Great, thank you.",[]
-c805e93ad1c74245a6222c20ea8c2213,2023-12-01T09:34:45.692308+00:00,"Okay, that makes sense.",[]
-c805e93ad1c74245a6222c20ea8c2213,2023-12-01T09:35:01.384616+00:00,Got it. And what if I want to check my balance?,[]
-c805e93ad1c74245a6222c20ea8c2213,2023-12-01T09:35:16.153847+00:00,That's easy enough. What if I want to top up my balance?,[]
-c805e93ad1c74245a6222c20ea8c2213,2023-12-01T09:35:39.230771+00:00,That sounds convenient. Is there an expiration date on the gift card?,[]
-c805e93ad1c74245a6222c20ea8c2213,2023-12-01T09:35:57.230771+00:00,"Okay, I see. And can I use the gift card to roaming?",[]
-c805e93ad1c74245a6222c20ea8c2213,2023-12-01T09:36:12.461541+00:00,"Alright, that's all I needed to know. Thank you so much for your help, Luvenia.",[]
-c805e93ad1c74245a6222c20ea8c2213,2023-12-01T09:36:31.846156+00:00,"Thanks, I will. Bye for now.",[]
+c805e93ad1c74245a6222c20ea8c2213,2023-12-01T09:34:13.846154+00:00,"Hi Luvenia, I'm calling about my mobile gift card. I want to know about the terms and conditions associated",['Other']
+c805e93ad1c74245a6222c20ea8c2213,2023-12-01T09:34:32.769231+00:00,"Great, thank you.",['Other']
+c805e93ad1c74245a6222c20ea8c2213,2023-12-01T09:34:45.692308+00:00,"Okay, that makes sense.",['Other']
+c805e93ad1c74245a6222c20ea8c2213,2023-12-01T09:35:01.384616+00:00,Got it. And what if I want to check my balance?,['Other']
+c805e93ad1c74245a6222c20ea8c2213,2023-12-01T09:35:16.153847+00:00,That's easy enough. What if I want to top up my balance?,['Other']
+c805e93ad1c74245a6222c20ea8c2213,2023-12-01T09:35:39.230771+00:00,That sounds convenient. Is there an expiration date on the gift card?,['Other']
+c805e93ad1c74245a6222c20ea8c2213,2023-12-01T09:35:57.230771+00:00,"Okay, I see. And can I use the gift card to roaming?",['Other']
+c805e93ad1c74245a6222c20ea8c2213,2023-12-01T09:36:12.461541+00:00,"Alright, that's all I needed to know. Thank you so much for your help, Luvenia.",['Other']
+c805e93ad1c74245a6222c20ea8c2213,2023-12-01T09:36:31.846156+00:00,"Thanks, I will. Bye for now.",['Other']
 c82632d7bbf34755953581b483e58933,2023-09-30T12:56:25.307692+00:00,"Hi Summer, I'm calling about my service credits. I was supposed to receive a credit for my last month's bill, but I didn't received it yet. Can you help me with that?","['Account & Login', 'Billing & Payments', 'Data & Connectivity', 'Support & Service']"
 c82632d7bbf34755953581b483e58933,2023-09-30T12:56:52.538461+00:00,"Sure, it's #1234567890.","['Account & Login', 'Billing & Payments', 'Data & Connectivity', 'Support & Service']"
 c82632d7bbf34755953581b483e58933,2023-09-30T12:57:06.384614+00:00,"Oh no, that's frustrating. Can you tell me what's going on?","['Account & Login', 'Billing & Payments', 'Data & Connectivity', 'Support & Service']"
@@ -12067,13 +12067,13 @@ cd9f91aeb6d946f4a6b5e3d224f8f0c4,2023-11-21T10:55:11.769232+00:00,"(pauses) Okay
 cd9f91aeb6d946f4a6b5e3d224f8f0c4,2023-11-21T10:55:29.307693+00:00,"(abpatiently) No, I don't have time for that. Just get me off this call.","['Account & Login', 'Other', 'Security & Privacy']"
 cd9f91aeb6d946f4a6b5e3d224f8f0c4,2023-11-21T10:55:44.538462+00:00,"(abruptly) No, that's all. Bye.","['Account & Login', 'Other', 'Security & Privacy']"
 cd9f91aeb6d946f4a6b5e3d224f8f0c4,2023-11-21T10:55:58.846154+00:00,(hangs up the phone),"['Account & Login', 'Other', 'Security & Privacy']"
-cdc67a741eae440d80533f15ffb619c0,2023-09-07T17:26:01.846154+00:00,"Hi Maricela, I'm calling about my developer tools and APIs. I have some questions about their uptime and reliability.",[]
-cdc67a741eae440d80533f15ffb619c0,2023-09-07T17:26:20.769231+00:00,"Yeah, I've been experiencing some issues with downtime and errors when using the APIs, and I wanted to check what kind of uptime and reliability guarantees Union Mobile offers.",[]
-cdc67a741eae440d80533f15ffb619c0,2023-09-07T17:26:54.923077+00:00,That's good to hear. Can you tell me more about the redundancies you have in place?,[]
-cdc67a741eae440d80533f15ffb619c0,2023-09-07T17:27:30+00:00,That sounds very. Can you also tell me about your monitoring and maintenance procedures?,[]
-cdc67a741eae440d80533f15ffb619c0,2023-09-07T17:27:56.307692+00:00,"That's reassuring to hear. Thank you for explaining all of this to me, Maricela.",[]
-cdc67a741eae440d80533f15ffb619c0,2023-09-07T17:28:08.769230+00:00,"No, that covers my main concern. Thanks again for your help.",[]
-cdc67a741eae440d80533f15ffb619c0,2023-09-07T17:28:23.538461+00:00,"Will do, thanks. Bye for now.",[]
+cdc67a741eae440d80533f15ffb619c0,2023-09-07T17:26:01.846154+00:00,"Hi Maricela, I'm calling about my developer tools and APIs. I have some questions about their uptime and reliability.",['Other']
+cdc67a741eae440d80533f15ffb619c0,2023-09-07T17:26:20.769231+00:00,"Yeah, I've been experiencing some issues with downtime and errors when using the APIs, and I wanted to check what kind of uptime and reliability guarantees Union Mobile offers.",['Other']
+cdc67a741eae440d80533f15ffb619c0,2023-09-07T17:26:54.923077+00:00,That's good to hear. Can you tell me more about the redundancies you have in place?,['Other']
+cdc67a741eae440d80533f15ffb619c0,2023-09-07T17:27:30+00:00,That sounds very. Can you also tell me about your monitoring and maintenance procedures?,['Other']
+cdc67a741eae440d80533f15ffb619c0,2023-09-07T17:27:56.307692+00:00,"That's reassuring to hear. Thank you for explaining all of this to me, Maricela.",['Other']
+cdc67a741eae440d80533f15ffb619c0,2023-09-07T17:28:08.769230+00:00,"No, that covers my main concern. Thanks again for your help.",['Other']
+cdc67a741eae440d80533f15ffb619c0,2023-09-07T17:28:23.538461+00:00,"Will do, thanks. Bye for now.",['Other']
 cdd36937921c428d9b7fe8c9ded44a32,2023-09-09T14:13:30.846154+00:00,"Hi Reginald, I'm calling about my IoT connectivity services. I was speaking with an agent earlier, but the call got disconnected.","['Data & Connectivity', 'Other', 'Plans & Subscriptions', 'Support & Service']"
 cdd36937921c428d9b7fe8c9ded44a32,2023-09-09T14:13:52.076924+00:00,"Sure, it's 1234567890.","['Data & Connectivity', 'Other', 'Plans & Subscriptions', 'Support & Service']"
 cdd36937921c428d9b7fe8c9ded44a32,2023-09-09T14:14:16.538462+00:00,"Yes, I'm trying to activate a new device. I followed a new smart thermostat and I'm having trouble connecting it to my Wi-Fi network.","['Data & Connectivity', 'Other', 'Plans & Subscriptions', 'Support & Service']"
@@ -13005,13 +13005,13 @@ ded365d9426342bc807b87d5556d48c8,2023-12-21T08:10:48.692307+00:00,"Okay, that so
 ded365d9426342bc807b87d5556d48c8,2023-12-21T08:11:12.692307+00:00,"That's great to hear. Thank you so much for your help, Maddison.","['Apps & Software', 'Data & Connectivity']"
 ded365d9426342bc807b87d5556d48c8,2023-12-21T08:11:24.230769+00:00,"No, that's all for now. Thanks again for your help.","['Apps & Software', 'Data & Connectivity']"
 ded365d9426342bc807b87d5556d48c8,2023-12-21T08:11:39+00:00,"Thanks, Maddison. Bye for now.","['Apps & Software', 'Data & Connectivity']"
-df0ea1df96fc48b1b987976bb21eeab4,2023-10-26T09:29:11.846154+00:00,"Hi Mattie, I'm calling about my mobile device insurance. I need to know what the deductible or excess fee is for a claim.",[]
-df0ea1df96fc48b1b987976bb21eeab4,2023-10-26T09:29:32.615385+00:00,"Sure, it's XXXXXXX.",[]
-df0ea1df96fc48b1b987976bb21eeab4,2023-10-26T09:29:39.076923+00:00,"Yes, that's correct.",[]
-df0ea1df96fc48b1b987976bb21eeab4,2023-10-26T09:30:04.461538+00:00,"Okay, that's helpful. What if I want to upgrade my phone? Will I have to pay the deductible again?",[]
-df0ea1df96fc48b1b987976bb21eeab4,2023-10-26T09:30:33.538461+00:00,That it. And how long does the claims process usually take?,[]
-df0ea1df96fc48b1b987976bb21eeab4,2023-10-26T09:30:58.461538+00:00,"Thanks for your help, Mattie.",[]
-df0ea1df96fc48b1b987976bb21eeab4,2023-10-26T09:31:06.769230+00:00,"No, that's all for Have a great day!",[]
+df0ea1df96fc48b1b987976bb21eeab4,2023-10-26T09:29:11.846154+00:00,"Hi Mattie, I'm calling about my mobile device insurance. I need to know what the deductible or excess fee is for a claim.",['Other']
+df0ea1df96fc48b1b987976bb21eeab4,2023-10-26T09:29:32.615385+00:00,"Sure, it's XXXXXXX.",['Other']
+df0ea1df96fc48b1b987976bb21eeab4,2023-10-26T09:29:39.076923+00:00,"Yes, that's correct.",['Other']
+df0ea1df96fc48b1b987976bb21eeab4,2023-10-26T09:30:04.461538+00:00,"Okay, that's helpful. What if I want to upgrade my phone? Will I have to pay the deductible again?",['Other']
+df0ea1df96fc48b1b987976bb21eeab4,2023-10-26T09:30:33.538461+00:00,That it. And how long does the claims process usually take?,['Other']
+df0ea1df96fc48b1b987976bb21eeab4,2023-10-26T09:30:58.461538+00:00,"Thanks for your help, Mattie.",['Other']
+df0ea1df96fc48b1b987976bb21eeab4,2023-10-26T09:31:06.769230+00:00,"No, that's all for Have a great day!",['Other']
 df3be57e518a40459c7d1c1cb029f1bb,2023-09-04T11:28:29.846154+00:00,"Hi Jasmin, I'm calling about my international data-only plan. I want to check if my plan allows for international data roaming.","['Other', 'Roaming & International']"
 df3be57e518a40459c7d1c1cb029f1bb,2023-09-04T11:28:48.307693+00:00,"Sure, it's 1234567890.","['Other', 'Roaming & International']"
 df3be57e518a40459c7d1c1cb029f1bb,2023-09-04T11:29:08.615385+00:00,"Yes, please.","['Other', 'Roaming & International']"
@@ -14053,13 +14053,13 @@ f0de73815af445b486daff3ffa25d479,2023-09-01T12:36:02.230769+00:00,"Okay, I've do
 f0de73815af445b486daff3ffa25d479,2023-09-01T12:36:21.153846+00:00,"Okay, I've paired the devices now. But I'm still having trouble connecting them.","['Apps & Software', 'Data & Connectivity', 'Devices & Hardware']"
 f0de73815af445b486daff3ffa25d479,2023-09-01T12:36:38.230769+00:00,"Okay, I've done that. And... it worked! My phone is finally connected to my car's Bluetooth system. Thank you so much, Josefina!","['Apps & Software', 'Data & Connectivity', 'Devices & Hardware']"
 f0de73815af445b486daff3ffa25d479,2023-09-01T12:36:58.538461+00:00,"No, that was the only issue I had. Thanks again, Josefina. Have a great day!","['Apps & Software', 'Data & Connectivity', 'Devices & Hardware']"
-f11832f02c544aea855fb16d3bba3337,2023-09-14T13:22:27.230769+00:00,"Hi Filomena, I'm calling because I have some questions about the DIY repair kits you offer. Can you tell me a little bit more about them?",[]
-f11832f02c544aea855fb16d3bba3337,2023-09-14T13:23:00+00:00,That sounds great! How much do the kits cost?,[]
-f11832f02c544aea855fb16d3bba3337,2023-09-14T13:23:28.615384+00:00,"Okay, that would be great. I'm looking at the screen repair kit for my iPhone 8. How much is that one?",[]
-f11832f02c544aea855fb16d3bba3337,2023-09-14T13:23:49.384615+00:00,That sounds reasonable. What's the process like for ordering and receiving the kit?,[]
-f11832f02c544aea855fb16d3bba3337,2023-09-14T13:24:12.461538+00:00,That's great. And what kind of support do you offer if I run into any issues during the repair process?,[]
-f11832f02c544aea855fb16d3bba3337,2023-09-14T13:24:42.461538+00:00,"That's really helpful. Thank you for taking everything to me, Filomena. I think I'll go ahead and order the kit now.",[]
-f11832f02c544aea855fb16d3bba3337,2023-09-14T13:24:59.538461+00:00,"No, that's all for now. Thanks again!",[]
+f11832f02c544aea855fb16d3bba3337,2023-09-14T13:22:27.230769+00:00,"Hi Filomena, I'm calling because I have some questions about the DIY repair kits you offer. Can you tell me a little bit more about them?",['Other']
+f11832f02c544aea855fb16d3bba3337,2023-09-14T13:23:00+00:00,That sounds great! How much do the kits cost?,['Other']
+f11832f02c544aea855fb16d3bba3337,2023-09-14T13:23:28.615384+00:00,"Okay, that would be great. I'm looking at the screen repair kit for my iPhone 8. How much is that one?",['Other']
+f11832f02c544aea855fb16d3bba3337,2023-09-14T13:23:49.384615+00:00,That sounds reasonable. What's the process like for ordering and receiving the kit?,['Other']
+f11832f02c544aea855fb16d3bba3337,2023-09-14T13:24:12.461538+00:00,That's great. And what kind of support do you offer if I run into any issues during the repair process?,['Other']
+f11832f02c544aea855fb16d3bba3337,2023-09-14T13:24:42.461538+00:00,"That's really helpful. Thank you for taking everything to me, Filomena. I think I'll go ahead and order the kit now.",['Other']
+f11832f02c544aea855fb16d3bba3337,2023-09-14T13:24:59.538461+00:00,"No, that's all for now. Thanks again!",['Other']
 f11df11e21a742a3a03dd734c71a61a3,2023-12-09T13:27:54.076923+00:00,"Hi Adrienne, thanks for picking up my call. I'm having some trouble with my data connection. It's been really slow and unstableliable lately.","['Data & Connectivity', 'Devices & Hardware', 'Support & Service']"
 f11df11e21a742a3a03dd734c71a61a3,2023-12-09T13:28:16.692308+00:00,"Sure, it's a Samsung Galaxy S21.","['Data & Connectivity', 'Devices & Hardware', 'Support & Service']"
 f11df11e21a742a3a03dd734c71a61a3,2023-12-09T13:28:27.307693+00:00,"Yes, I've tried that already.","['Data & Connectivity', 'Devices & Hardware', 'Support & Service']"
@@ -14852,12 +14852,12 @@ fde360919b0747d0b8a5de1e79944386,2023-12-26T16:03:19.076924+00:00,"Yes, that wou
 fde360919b0747d0b8a5de1e79944386,2023-12-26T16:03:43.538462+00:00,"Okay, got it. Thanks for the instructions! Eda.","['Account & Login', 'Apps & Software', 'Devices & Hardware']"
 fde360919b0747d0b8a5de1e79944386,2023-12-26T16:03:53.230770+00:00,"Nope, that was all I needed. Thanks again for your help!","['Account & Login', 'Apps & Software', 'Devices & Hardware']"
 fde360919b0747d0b8a5de1e79944386,2023-12-26T16:04:04.769231+00:00,"You too, Eda. Bye for now!","['Account & Login', 'Apps & Software', 'Devices & Hardware']"
-fe16e60f6de64eaba277b13d64d782a6,2023-10-30T08:47:14.846154+00:00,"Hi, I'm having trouble finding the information I need on your online community forum. Can you help me?",[]
-fe16e60f6de64eaba277b13d64d782a6,2023-10-30T08:47:37.461538+00:00,"(, I'm trying to find out how to troubleshoot my phone's connectivity issues, but I the threads I find are from years ago.",[]
-fe16e60f6de64eaba277b13d64d782a6,2023-10-30T08:48:02.846154+00:00,"Yeah, I didn't think of that. Let me try that real quick.",[]
-fe16e60f6de64eaba277b13d64d782a6,2023-10-30T08:48:18.538462+00:00,"Okay, I see it now. Thanks.",[]
-fe16e60f6de64eaba277b13d64d782a6,2023-10-30T08:48:27.307693+00:00,"No, that's all. Thanks for your help.",[]
-fe16e60f6de64eaba277b13d64d782a6,2023-10-30T08:48:43.461539+00:00,"Yeah, yeah. Bye. (hang call)",[]
+fe16e60f6de64eaba277b13d64d782a6,2023-10-30T08:47:14.846154+00:00,"Hi, I'm having trouble finding the information I need on your online community forum. Can you help me?",['Other']
+fe16e60f6de64eaba277b13d64d782a6,2023-10-30T08:47:37.461538+00:00,"(, I'm trying to find out how to troubleshoot my phone's connectivity issues, but I the threads I find are from years ago.",['Other']
+fe16e60f6de64eaba277b13d64d782a6,2023-10-30T08:48:02.846154+00:00,"Yeah, I didn't think of that. Let me try that real quick.",['Other']
+fe16e60f6de64eaba277b13d64d782a6,2023-10-30T08:48:18.538462+00:00,"Okay, I see it now. Thanks.",['Other']
+fe16e60f6de64eaba277b13d64d782a6,2023-10-30T08:48:27.307693+00:00,"No, that's all. Thanks for your help.",['Other']
+fe16e60f6de64eaba277b13d64d782a6,2023-10-30T08:48:43.461539+00:00,"Yeah, yeah. Bye. (hang call)",['Other']
 fe7ce78375fa4d54a38443352a48d9e2,2023-12-02T11:55:36+00:00,"Hi Justine, yeah, I'm having some trouble with my data connection. It's really slow and it's been like this for a few days now. I tried restarting my phone and checking my settings, but nothing seems to be working.","['Account & Login', 'Data & Connectivity', 'Support & Service']"
 fe7ce78375fa4d54a38443352a48d9e2,2023-12-02T11:56:09.230769+00:00,"Sure, I have an iPhone 12 Pro and it's running iOS 14.3.","['Account & Login', 'Data & Connectivity', 'Support & Service']"
 fe7ce78375fa4d54a38443352a48d9e2,2023-12-02T11:56:25.846154+00:00,"Yeah, I've tried that already. Like didn't work.","['Account & Login', 'Data & Connectivity', 'Support & Service']"
