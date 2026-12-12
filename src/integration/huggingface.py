@@ -6,9 +6,9 @@ def convert_labels(example, label2id):
     return example
 
 
-def create_repo_and_upload(dataset_dict, api: HfApi, dataset_path: str, repo_name: str):
+def create_repo_and_upload(dataset_dict, api: HfApi, dataset_path: str, repo_name: str, private=True):
     create_repo(repo_name, repo_type="dataset", exist_ok=True)
-    dataset_dict.push_to_hub(repo_name, private=True, commit_message="Initial commit")
+    dataset_dict.push_to_hub(repo_name, private=private, commit_message="Initial commit")
 
     api.upload_file(
         path_or_fileobj=f"{dataset_path}/README.md",
