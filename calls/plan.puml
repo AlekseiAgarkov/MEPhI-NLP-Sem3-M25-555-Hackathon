@@ -27,7 +27,7 @@ wbsDiagram {
 *** [AA] сформировать подвыборки <<done>>
 *** [IgorS + AA] определить структуру разметки для подзадач <<done>>
 
-** 2 Разметка <<in_progress>>
+** 2 Разметка <<done>>
 *** [AA + IgorS] разработать промпты итерация 1 <<done>>
 *** [AA + IgorS] разработать промпты итерация 2 <<done>>
 *** [IgorS] Разметить selected_convos_agents промптами итерация 1 <<done>>
@@ -39,7 +39,7 @@ wbsDiagram {
 *** [AA] Сделать разметку для selected_convos_clients <<done>>
 
 ** 3 Intent inference <<in_progress>>
-*** [IgorS + AA + VZ] Определить протокол обучения
+*** [IgorS + AA + VZ] Определить протокол обучения <<done>>
 *** [IgorS + AA] Обучить модель
 *** [IgorS + AA] Выбрать k
 
@@ -52,13 +52,13 @@ wbsDiagram {
 *** [??] Дообучить NER модель
 *** [??] Entity-level F1 модели на эталоне
 
-** 5 Sentiment analysis
-*** [VZ] Выбрать подходящую LLM
-*** [VZ + IgorS + AA] Определить контракт sentiment analysis
-*** [VZ] Разработать sentiment inference
-*** [VZ] Провести оценку
+** 5 Sentiment analysis <<in_progress>>
+*** [VZ] Выбрать подходящую LLM <<done>>
+*** [VZ + IgorS + AA] Определить контракт sentiment analysis <<in_progress>>
+*** [VZ] Разработать sentiment inference <<done>>
+*** [VZ] Провести оценку <<done>>
 
-** 6 Urgency analysis
+** 6 Urgency analysis <<in_progress>>
 *** [??] поизучать тему
 *** [??] выбрать подходящую LLM
 *** [??] построить пайплайн \n для анализа срочности \n на основе текста клиента
@@ -71,10 +71,10 @@ wbsDiagram {
 
 ** 8 Собрать решение <<in_progress>>
 *** [AA] Разработать шаблон для загрузки моделей и датасетов <<done>>
-*** [AA] Подготовить датасеты и карточки
-*** [AA] Подготовить модели и карточки
-*** [AA] Загрузить датасеты и карточки
-*** [AA] Загрузить модели и карточки
+*** [AA] Подготовить датасеты и карточки <<done>>
+*** [AA] Подготовить модели и карточки <<in_progress>>
+*** [AA] Загрузить датасеты и карточки <<done>>
+*** [AA] Загрузить модели и карточки <<in_progress>>
 *** AA + IgorS] Определить контракт inference пайплайна
 *** [AA + IgorS] Разработать логику сборки inference пайплайна
 *** [AA + IgorS] Протестировать inference
