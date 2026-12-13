@@ -224,3 +224,6 @@ __marimo__/
 
 # Project data
 data/raw/
+
+# дообученные веса, в репозиторий не кладём
+models/

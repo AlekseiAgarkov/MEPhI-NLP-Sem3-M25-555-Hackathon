@@ -1,0 +1,3897 @@
+[
+  {
+    "service": [
+      "protection plan",
+      "premium plan"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "00547c0f210b4519827b65bf626c47b1",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "0064d6329bd643e0b6408ef4df9618bd",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "mobile device tracking"
+    ],
+    "device": [
+      "phone"
+    ],
+    "duration": [],
+    "conversation_id": "009dce5c31474c40b73330d22fff81b5",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "international roaming plan"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "00b40f50ffab4b118b42bf4d99fc5dfb",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "secure messaging app"
+    ],
+    "device": [
+      "iPhone"
+    ],
+    "duration": [],
+    "conversation_id": "00ba1bf39b774856a554603f764e4c2e",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "messaging service"
+    ],
+    "device": [
+      "iPhonePhones"
+    ],
+    "duration": [
+      "for hours"
+    ],
+    "conversation_id": "00cd8b2b7cf3475592e26bbcfebb922f",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "phone"
+    ],
+    "duration": [],
+    "conversation_id": "00d583916131477d86ae893dd94a4090",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "00d65c965f8546ef8f23b3929d1e4ae4",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "iPhone 12 Pro"
+    ],
+    "duration": [],
+    "conversation_id": "00ddde3719a94e53b3ea19bd7cc2450b",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "Galaxy S21"
+    ],
+    "duration": [],
+    "conversation_id": "00e94a149658411ca6e1ae17f7654a99",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "shared data plan",
+      "streaming browsing"
+    ],
+    "device": [
+      "iPhone 12 Pro"
+    ],
+    "duration": [],
+    "conversation_id": "00eef3cfeacc4abdb3823f5f95aaac44",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "data-only plan"
+    ],
+    "device": [],
+    "duration": [
+      "A few hours"
+    ],
+    "conversation_id": "00f72b9c359f49dab29c1323c48888d3",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "IoT platform",
+      "connect"
+    ],
+    "device": [
+      "temperature sensor",
+      "humidity sensor"
+    ],
+    "duration": [],
+    "conversation_id": "01513da06fbb49c2a9e85b25cd4228ed",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "device insurance"
+    ],
+    "device": [
+      "phone"
+    ],
+    "duration": [],
+    "conversation_id": "01c9b1b8e548466ab04da16f02853c9e",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "mobile service"
+    ],
+    "device": [],
+    "duration": [
+      "immediately"
+    ],
+    "conversation_id": "01d8a75d66ac4ed9980807551a79dcb0",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "Mobile P2P payments"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "01dd91fe3b364fcaa7513fb563ac565a",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "Cyber insurance"
+    ],
+    "device": [],
+    "duration": [
+      "for the past week"
+    ],
+    "conversation_id": "01f4ec576547495e9702d31354406398",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "roaming protection",
+      "international roaming"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "020c473f83fa44f180944fc9ef3573b0",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "025a4ab4819c48c68031a3980f780b31",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "education and training",
+      "plan",
+      "data"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "02786a8dcb654d8982aaae3ab217b359",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "IoT network management"
+    ],
+    "device": [
+      "router",
+      "modem"
+    ],
+    "duration": [],
+    "conversation_id": "02aef3362ac54009b62602a142c4c563",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "international voice",
+      "data plans"
+    ],
+    "device": [
+      "phone"
+    ],
+    "duration": [],
+    "conversation_id": "03039370e5fc4b389dd6a5f74291ffa0",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "IoT network management",
+      "mobile hotspot"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "030e951839004451bf02297d4afcc4b6",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "IoT device",
+      "smart thermostat",
+      "Wi-Fi network",
+      "phone",
+      "computer"
+    ],
+    "duration": [],
+    "conversation_id": "0312547ab0ab41a2b6969fc84c106132",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "Smart Home Security System"
+    ],
+    "device": [
+      "door sensors"
+    ],
+    "duration": [],
+    "conversation_id": "031ba322260f46d7b25e096be03432fa",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "mobile hotspot"
+    ],
+    "device": [],
+    "duration": [
+      "for a few months"
+    ],
+    "conversation_id": "031c570ced0944e18a8c9df8dad6f11a",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "mobile service",
+      "Mint Mobile"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "03257cbdfb33481cbfc82f7fb6d7b93a",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "Samsung Galaxy"
+    ],
+    "duration": [],
+    "conversation_id": "0399e0a1f215483cbbfc1c7e62c048e0",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "iPhone 12 Pro"
+    ],
+    "duration": [
+      "for 24 hours",
+      "for like 6 hours",
+      "last week",
+      "throughout the day",
+      "so much time"
+    ],
+    "conversation_id": "03a30639168844019ec144e39042f81d",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "device insurance"
+    ],
+    "device": [
+      "phone"
+    ],
+    "duration": [],
+    "conversation_id": "03aaa803a87e4f7884890cbd8b7f91e1",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "IoT devices"
+    ],
+    "duration": [],
+    "conversation_id": "03c6456d1f8a4cf1a2d4fc2f33952c13",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "data connection",
+      "internet"
+    ],
+    "device": [
+      "iPhone 12 Pro"
+    ],
+    "duration": [
+      "for the past hour"
+    ],
+    "conversation_id": "03d958baf5b34de887c2da4369666b3b",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "IoT network",
+      "temperature sensor",
+      "motion detector",
+      "cellular module"
+    ],
+    "duration": [],
+    "conversation_id": "03f1dda9ca8d47609d17cd6aa17a5589",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "connectivity plan",
+      "top-tier plan"
+    ],
+    "device": [
+      "router"
+    ],
+    "duration": [],
+    "conversation_id": "04313d44395d4160bd91de5954ed643c",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "GPS navigation"
+    ],
+    "device": [
+      "Samsung Galaxy S21"
+    ],
+    "duration": [],
+    "conversation_id": "0445da84b1af40eaa452974128022970",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [
+      "for weeks"
+    ],
+    "conversation_id": "045fa51b7a37488eb2d8a4132dd28655",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "text-to-pay feature"
+    ],
+    "device": [
+      "phone"
+    ],
+    "duration": [],
+    "conversation_id": "04c39c1efc2340869d17b885bba3cb39",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "AR device",
+      "AR-X1000"
+    ],
+    "duration": [],
+    "conversation_id": "054de8ab2793400cbc1d5f7e728dd5af",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "0577759f6592430c9c9dfbdfac32044b",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "Agricultural IoT"
+    ],
+    "device": [
+      "sensors",
+      "actuators",
+      "antennas"
+    ],
+    "duration": [],
+    "conversation_id": "05f4ce91a48740d99869b47f5a8609f6",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "0638c4a5d1fa46a4b38f2a18d5ab4a6f",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "international calls",
+      "Plan B"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "063aab3686d441048fbfb81c1e380a72",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "063db110c9264139b5bd5c66d873b41c",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "data usage",
+      "streaming",
+      "eSports content",
+      "mobile device",
+      "plan"
+    ],
+    "device": [
+      "mobile device"
+    ],
+    "duration": [],
+    "conversation_id": "06523007ec7f47f791fd06e5722213c9",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "smartaxy S21 Ultra"
+    ],
+    "duration": [
+      "yesterday"
+    ],
+    "conversation_id": "066c496fc53e49a182794cc0bb60c4ad",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "data throttling plan"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "0678ea6f489b427da3b8abe981f1c0fb",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "06a91aa8b3074376a9cc2bc38ebd74ac",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "Cloud Backup for IoT Devices"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "06be8af61318437a9ec1ba51b38f7052",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "Standard Plan"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "06c71b9011d24e938314e89e75535015",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "gaming controllers",
+      "phone"
+    ],
+    "duration": [],
+    "conversation_id": "06d130e3f14448b3b75e0150fe795733",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "voice",
+      "messaging plan",
+      "5GB plan",
+      "10GB plan",
+      "7GB plan"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "070d731b63df4367bb3108a47553b6ae",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "data plan",
+      "international data roaming",
+      "mid-tier plan"
+    ],
+    "device": [],
+    "duration": [
+      "for two weeks"
+    ],
+    "conversation_id": "0714c919da6f4b57bc9310df580950df",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "calling circle plan",
+      "package",
+      "500 minute plan",
+      "1000 minute plan"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "0734d000d5694f468261c20632e4fab6",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "health tracking device"
+    ],
+    "duration": [],
+    "conversation_id": "075f9492c4f4457bb15ed77881b9d804",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "Sonos One",
+      "iPhone"
+    ],
+    "duration": [],
+    "conversation_id": "07bb62de8e81473fb2a811ba16801766",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "Samsung Galaxy S21"
+    ],
+    "duration": [],
+    "conversation_id": "07c8492be5cf456e92fb8faa50d54aaa",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "07d97c5e8380462aa1a7b7def847af10",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "augmented reality service"
+    ],
+    "device": [
+      "Samsung Galaxy S21"
+    ],
+    "duration": [],
+    "conversation_id": "07f826e310744d9b97abd2a8f75b9bfa",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "08368013af5a41199d5d70bca380817a",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "X12 Pro"
+    ],
+    "duration": [],
+    "conversation_id": "08396df65dad41a196b91efca0e7658a",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "5G solution"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "083f55f112964d59a979597aca61dac9",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "service",
+      "poor reception",
+      "outages"
+    ],
+    "device": [
+      "iPhone 12"
+    ],
+    "duration": [],
+    "conversation_id": "085d11e883d444c7b053600663f05152",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "speaker",
+      "phone"
+    ],
+    "duration": [],
+    "conversation_id": "085e11e71cee405ea75d8c5a3660d586",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "international travel assistance",
+      "custom plan"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "08aeb90c4ffa4eaeab31095f1c7d8577",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "prepaid plan",
+      "basic prepaid plan"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "08c5cc4e763548e89aebf2bc27703d1c",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "messaging app"
+    ],
+    "device": [
+      "iPhone"
+    ],
+    "duration": [],
+    "conversation_id": "08c71434a1a74ea2a9c5d6e6257b78eb",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "phone"
+    ],
+    "duration": [],
+    "conversation_id": "08ed0c3c99ba45f687625dff17b99926",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "iPhone 12 Pro",
+      "Samsung Galaxy S22 Ultra"
+    ],
+    "duration": [],
+    "conversation_id": "09203017022e4372a630f36a7529f34c",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "mobile device procurement"
+    ],
+    "device": [
+      "phone"
+    ],
+    "duration": [
+      "for weeks now",
+      "two weeks now"
+    ],
+    "conversation_id": "0922b0c14dbb4810b2f1c3ad58a3d361",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "smartart Speakers"
+    ],
+    "duration": [],
+    "conversation_id": "0948c13eb04f42eea072c510518dba2d",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "account management",
+      "plan",
+      "data usage",
+      "data usage settings",
+      "10GB shared plan"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "097e724fe1dc46e8a5c2ef2b36edd8de",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "virtual health services",
+      "telemedicine",
+      "remote monitoring"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "0990a2404a5b4d1baf4c7e645741531d",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "family plan",
+      "data usage"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "09a0f6ea561a43af9643f20a992a92a4",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "0a36a7847b054d8d99562ecedcb334f5",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "headphones",
+      "Samsung headphones",
+      "Samsung Galaxy S21"
+    ],
+    "duration": [],
+    "conversation_id": "0a6acadd78ae49999527ad86766f5b88",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "auto-renewal feature",
+      "international calling app"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "0a78d4d2927a4b6e8b9844067422c28f",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "IoT integration services",
+      "smart home devices",
+      "mobile plan"
+    ],
+    "device": [
+      "smart home devices"
+    ],
+    "duration": [
+      "last week"
+    ],
+    "conversation_id": "0ab11f85324e4265b7cb886e5930d0f0",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "email",
+      "Facebook"
+    ],
+    "device": [
+      "iPhone 12"
+    ],
+    "duration": [],
+    "conversation_id": "0b1546cb945941adbe6b258a12378d22",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "IoT device's VPN"
+    ],
+    "device": [
+      "IoT device",
+      "router"
+    ],
+    "duration": [],
+    "conversation_id": "0b1a4b42b0124b059d26533eab9f759b",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "0b6287d7c6114286bb881749508b24af",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "data connection",
+      "20GB individual plan"
+    ],
+    "device": [
+      "Samsung Galaxy S21"
+    ],
+    "duration": [
+      "for the past few days"
+    ],
+    "conversation_id": "0b9aa413110b4da4b65982b728c29fd0",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "0bc3a9fc9eba47d2ae64a37658df9839",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "data services"
+    ],
+    "device": [
+      "Samsung Galaxy S21"
+    ],
+    "duration": [],
+    "conversation_id": "0be233d38bca4c29aa9bf548ad8f1640",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "automated phone system"
+    ],
+    "device": [],
+    "duration": [
+      "yesterday"
+    ],
+    "conversation_id": "0c1c38c41ca84eb29cc221a66a3cc968",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "camera lenses"
+    ],
+    "duration": [],
+    "conversation_id": "0c7f49a19e8a4878ab5288135db99539",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "call recording"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "0ca538cba3e44d2b963ec07d95884e30",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "international calling",
+      "roaming"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "0ccac074aa3542aba8de972aa6014ceb",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "laptop",
+      "smartphone",
+      "mobile hotspot"
+    ],
+    "duration": [],
+    "conversation_id": "0cd0ee3b526047e19b7f97fb929b9736",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "smartphone"
+    ],
+    "duration": [],
+    "conversation_id": "0cf4ecb1a3024c73a6ea7b839aacd2a8",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "security software"
+    ],
+    "device": [
+      "Android phone"
+    ],
+    "duration": [],
+    "conversation_id": "0d0600d5befc4669ba18ecae769e0a5a",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "refurbished device",
+      "insurance option"
+    ],
+    "device": [
+      "mobile device",
+      "refurbished device"
+    ],
+    "duration": [],
+    "conversation_id": "0d3085b3ab424a06b2b54cfd6d04a838",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "international data roaming"
+    ],
+    "device": [
+      "device"
+    ],
+    "duration": [],
+    "conversation_id": "0d4042f0f77d4c52b59590132d8f1795",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [
+      "for a few days"
+    ],
+    "conversation_id": "0dd0b1ef79be4ce38ce4102f6915e697",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "0dfe2307c36043ae97c192b95eddda94",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "IoT plans",
+      "Business IoT Plan"
+    ],
+    "device": [
+      "sensor devices"
+    ],
+    "duration": [],
+    "conversation_id": "0e2c236c622946379ef2398efbb95ce0",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "IoT Cloud Services"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "0e7e4020ca0e4b40a324de9de7bd0569",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "0e81e5b60b2242329a6c482033c4b11c",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "data usage",
+      "data restrictions"
+    ],
+    "device": [
+      "phone"
+    ],
+    "duration": [],
+    "conversation_id": "0ed5b2a8d2d74856bb7059359c8fb4ef",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "mobile game streaming"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "0ee791c1897a449492632835c7383f8d",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "call conferencing feature"
+    ],
+    "device": [
+      "phone"
+    ],
+    "duration": [
+      "in a few days"
+    ],
+    "conversation_id": "0f148d73554446f2a013b2fbaff6d3c9",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "Samsung Galaxy S21"
+    ],
+    "duration": [],
+    "conversation_id": "0f26f6305aa24dff92bcb8592a1e3e10",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "email",
+      "calendar service",
+      "Gmail",
+      "Google Calendar"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "0f4d8fb00e924f7ea95c64c362c79528",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "current plan",
+      "data speeds",
+      "calls"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "0f8397fd502943ffaae6aa0bf54ac2cd",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "mobile service",
+      "5GB plan"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "0fa596b554ae40b8ba929b2409982c87",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "roaming add-ons",
+      "calling",
+      "texting",
+      "data usage",
+      "roaming",
+      "hotspot",
+      "international calls"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "0fa5bf77641e4439a1a1dda663521266",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "4G LTE connection",
+      "data",
+      "VPN",
+      "apps"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "100492cecfb14c51a45508ba290a55ca",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [
+      "for a few days"
+    ],
+    "conversation_id": "1076d8313359415f9f260b2aae878a2f",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "smart thermostat",
+      "Nest thermostat",
+      "Netgear router"
+    ],
+    "duration": [],
+    "conversation_id": "10ff73aee5c64e97a6689e7c5b071c7b",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "game streaming",
+      "wireless internet"
+    ],
+    "device": [],
+    "duration": [
+      "lately"
+    ],
+    "conversation_id": "117f5cce18554387978fd1a3b5648914",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "VPN for Business"
+    ],
+    "device": [
+      "router"
+    ],
+    "duration": [],
+    "conversation_id": "11dd0b40f8ed4f93a533826364070975",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "VPN for Business"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "121ed419f98241719c543abd06da9b9e",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "data backup",
+      "restore"
+    ],
+    "device": [],
+    "duration": [
+      "for weeks"
+    ],
+    "conversation_id": "123797fd87c9477786909c503664db80",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "124d7dfc38554ce394ac00b545222cf1",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "1262a9c22a234343a0b86ed95a849f90",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "augmented reality glasses"
+    ],
+    "duration": [],
+    "conversation_id": "1296e04b1fd849b5af31974771eaebf9",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "bandwidth optimization",
+      "plan"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "130a23170b344dcabaac5d2524471ff4",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "1356891370ec4af7bb517bd21b28d973",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "mobile service"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "138443fe686c491cbae137340e508974",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "device upgrade program",
+      "current phone",
+      "XYZ Phone",
+      "JHI Phone"
+    ],
+    "duration": [],
+    "conversation_id": "13c6882d88df4ea4b514a8d4008aa84f",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "cloud security",
+      "Dropbox",
+      "pCloud",
+      "Google Drive",
+      "End-Factor Authentication",
+      "two2FA"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "13d49c9780b048ec80ff650564ebedc4",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "mobile plan management",
+      "data usage"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "13fc622d06c847f5ae964c3db5e5e546",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "IoT Support Services"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "141f76e6ee374208985d354f83834459",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "data backup"
+    ],
+    "device": [
+      "Samsung Galaxy S21"
+    ],
+    "duration": [],
+    "conversation_id": "1493a9e4234f41c1bbc4858b5f67e766",
+    "not_in_text": [
+      {
+        "type": "service",
+        "text": "data restore"
+      }
+    ]
+  },
+  {
+    "service": [],
+    "device": [
+      "device",
+      "phone",
+      "Samsung Galaxy S10"
+    ],
+    "duration": [
+      "for a few years"
+    ],
+    "conversation_id": "14d673e45df34915b158b71c77bdbe73",
+    "not_in_text": [
+      {
+        "type": "device",
+        "text": "iPhone Samsung Galaxy S22 Ultra"
+      }
+    ]
+  },
+  {
+    "service": [],
+    "device": [
+      "IoT device",
+      "SmartThings Hub"
+    ],
+    "duration": [],
+    "conversation_id": "1503cdd2cc6e45c89238dd3030b6396d",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "mobile marketing"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "1521909b09bb43cab08bc96b903ee015",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "phone"
+    ],
+    "duration": [],
+    "conversation_id": "15389d0808bf4d02b08484cb07245d3e",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "154b158aabb94acfa291e9d4558c2392",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "streaming-optimized plan"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "155ffaf844494346827b3f0154b08494",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "Secure File Sharing"
+    ],
+    "device": [
+      "iPhone",
+      "tablet"
+    ],
+    "duration": [],
+    "conversation_id": "15be034a583346adadf2292cb68083e1",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "data rollover",
+      "data plan"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "15cbfb7128fd4840b61fd6d0bb00030d",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "16119667578b4149814f828ab1d39c57",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "Self-Service Portal"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "16173d43efa9471f91462b87b4087071",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "data usage"
+    ],
+    "device": [
+      "smartwatch"
+    ],
+    "duration": [],
+    "conversation_id": "167d949d978c4d768c20018eaff3bd80",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "international roaming",
+      "online account management portal"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "168ba606e6b04433b71239cefbed1907",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "mobile service",
+      "calls",
+      "web pages"
+    ],
+    "device": [
+      "iPhone 12 Pro"
+    ],
+    "duration": [],
+    "conversation_id": "16b2a8a6c18842ce82e399c38eef25ad",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "XYZ Phone"
+    ],
+    "duration": [],
+    "conversation_id": "170534a57a664101b9f2a712ad410750",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "172c57344e0f4844aa4ddf4ed7d94fe6",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "1732c0ec34da48d19f732e91374a9d57",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "international data package",
+      "data",
+      "roaming"
+    ],
+    "device": [
+      "phone"
+    ],
+    "duration": [
+      "quite a while"
+    ],
+    "conversation_id": "17a79f07d39a4ce2b753d1c527f2070e",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "international data roaming",
+      "International Roaming",
+      "local SIM card"
+    ],
+    "device": [
+      "Samsung Galaxy S21"
+    ],
+    "duration": [
+      "for hours"
+    ],
+    "conversation_id": "17b3a555118646bdbead4607afb3811d",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "iPhone 12 Pro"
+    ],
+    "duration": [],
+    "conversation_id": "17c51691f7584051a86c2c28a95ef101",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "1803e31415a844a797cc0df9d89dd0ef",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "186cfe06d76340a7a90eff49b0a5430c",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "mobile service"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "18744b323ce5458da2eb5a6f001596d7",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [
+      "for hours"
+    ],
+    "conversation_id": "188193130108426da1285dc3f0905dd6",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "device insurance"
+    ],
+    "device": [
+      "phone"
+    ],
+    "duration": [],
+    "conversation_id": "1884c8bae7f7423783f1cb8466c66c10",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "device upgrade program"
+    ],
+    "device": [
+      "Google Pixel"
+    ],
+    "duration": [],
+    "conversation_id": "188680a437e9417daaf35555ad6a707a",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [
+      "for hours"
+    ],
+    "conversation_id": "18ca6adad19f4d6e85655f48e2eb3b3e",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "mobile plan",
+      "data limit"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "18e2cd42acc4489da5f55ec309e42ffa",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "mobile security plan",
+      "Pro Plan"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "1911ba7499754e2c8cd2fbc6d72dbed3",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "content filtering"
+    ],
+    "device": [
+      "iPhone 12 Pro"
+    ],
+    "duration": [],
+    "conversation_id": "1923c9729fcc4f69b7b47005e690d5f8",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "4G LTE connectivity",
+      "international roaming"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "19f6f43380d64f83a77b45b3b0289afd",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "call blocking service"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "1a0c3e1d29a544ac82672114bbf38869",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "business plan"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "1a212480616d4537876fe53a2693a6c4",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "mobile hotspot device",
+      "surprise hotspot device",
+      "Netgear Nighthawk"
+    ],
+    "duration": [],
+    "conversation_id": "1a30aada291f4e628f041b6bd94a54f6",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "IoT connectivity",
+      "IoT network"
+    ],
+    "device": [
+      "smart thermostat",
+      "security cameras",
+      "cameras",
+      "thermostat"
+    ],
+    "duration": [],
+    "conversation_id": "1a6821b6d4f841bba3ff7b6750514110",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "mobile service",
+      "basic plan"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "1b38bafddda44f5d87a2169a91967680",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "smartphone projector"
+    ],
+    "duration": [],
+    "conversation_id": "1b61ca2fd6db4404b9f5f1678f6f3563",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "1b78759a3ac8456092f62469afb14804",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "Proactive Support"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "1ba066375444444cbd44e9a4a7fe26b5",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "international data-only plan"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "1bff588239d248258a60d4d723394222",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "Smart Home Security System"
+    ],
+    "device": [
+      "phone"
+    ],
+    "duration": [],
+    "conversation_id": "1c07c233073b44408bff01da81b37559",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "Samsung Galaxy S21"
+    ],
+    "duration": [],
+    "conversation_id": "1c70a87e582e44b9b27d4c1b110a0098",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "power bank",
+      "phone"
+    ],
+    "duration": [],
+    "conversation_id": "1c9a62c36bd24e22889b954d89526deb",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "text-to-pay"
+    ],
+    "device": [
+      "iPhone 12 Pro"
+    ],
+    "duration": [],
+    "conversation_id": "1d830faf1f5349f69556964407eb3963",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "Pay-Per-Use Data Plan"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "1d86d46a91e6474cb796b645439f38d4",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "iPhone 12 Pro"
+    ],
+    "duration": [],
+    "conversation_id": "1db03ae592ea4e87b76d463939cefde4",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "mobile device insurance"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "1dd8179f97bf46ef873446d894463d27",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "device"
+    ],
+    "duration": [],
+    "conversation_id": "1ddf8b3e65eb43569227c4d748896b10",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "data management plan",
+      "5GB plan"
+    ],
+    "device": [
+      "phone"
+    ],
+    "duration": [
+      "for weeks now"
+    ],
+    "conversation_id": "1e5843e2a2724045a7db327587e2a615",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "QR code payments"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "1e83da1fd4af432282e695a134563e04",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "international calling plan"
+    ],
+    "device": [
+      "IMEI number"
+    ],
+    "duration": [],
+    "conversation_id": "1ef48a4028f441248b0582a11db0af7d",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "augmented reality service"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "1eff937be38a48919a54a61482aefc6a",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "1f5ea5b745c847cfbc8cfd45d41b2ad1",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "laptop",
+      "phone",
+      "tablet"
+    ],
+    "duration": [],
+    "conversation_id": "1f6f5b98b124411d9aa1099335f6f949",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "international calling add-on",
+      "international calling"
+    ],
+    "device": [],
+    "duration": [
+      "last week"
+    ],
+    "conversation_id": "1fce306011924682b42f648610719e4c",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "warranty"
+    ],
+    "device": [
+      "screen protector"
+    ],
+    "duration": [
+      "for a few months"
+    ],
+    "conversation_id": "1ff3c3529f3f47a8b0c55b518a83134e",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "iPhone 12 Pro",
+      "Samsung Galaxy S22 Ultra"
+    ],
+    "duration": [],
+    "conversation_id": "202940c973f447ebaf79b7fa47b2b91a",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "IoT edge computing services"
+    ],
+    "device": [
+      "Windows",
+      "Linux",
+      "Android"
+    ],
+    "duration": [],
+    "conversation_id": "20f2e54426e44ed98f6ce58b88f2b6ac",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "Smart Speakers",
+      "Voice Assistants",
+      "Sonos One",
+      "iPhone"
+    ],
+    "duration": [],
+    "conversation_id": "212ea83f62e148b99ecd13901ffcea36",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "phone"
+    ],
+    "duration": [
+      "a few days"
+    ],
+    "conversation_id": "216784928efd4af0b0803dc7110df46b",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "network coverage",
+      "calls",
+      "texts"
+    ],
+    "device": [
+      "device",
+      "phone"
+    ],
+    "duration": [],
+    "conversation_id": "22193c13e5d34fe4bcd0e09c948e0753",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "voicemail"
+    ],
+    "device": [
+      "iPhone 12 Pro"
+    ],
+    "duration": [],
+    "conversation_id": "222acf5de8b840bebdc0d406e53370c7",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "mobile device security"
+    ],
+    "device": [
+      "phone"
+    ],
+    "duration": [],
+    "conversation_id": "22642b97509e4e7bb10dea539e32c827",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "roaming add-ons"
+    ],
+    "device": [],
+    "duration": [
+      "for a week"
+    ],
+    "conversation_id": "22a393455c53461782d0d88c79beb21c",
+    "not_in_text": [
+      {
+        "type": "service",
+        "text": "Premium Global Travel add-on"
+      }
+    ]
+  },
+  {
+    "service": [
+      "TV channels",
+      "TV shows",
+      "movies On Demand"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "22ccc28b979c4f318a548a4c783031ce",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "home entertainment devices",
+      "TV",
+      "smart TV",
+      "gaming console"
+    ],
+    "duration": [],
+    "conversation_id": "2339f338b5b048a584e8031fd343e66e",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "iPhone 12 Pro"
+    ],
+    "duration": [],
+    "conversation_id": "23930fe154c344f6bc7af67c2db0484b",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "connectivity plan",
+      "data usage",
+      "data limit",
+      "plan"
+    ],
+    "device": [],
+    "duration": [
+      "a few months ago"
+    ],
+    "conversation_id": "239613a972924315a3e22661e5579099",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "data throttling plan",
+      "Unlimited Plan"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "23cc9d81963d4097a8f12ebd070d9c86",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "low-latency connections"
+    ],
+    "device": [
+      "Android phone"
+    ],
+    "duration": [],
+    "conversation_id": "24f2ac089f1d45b299122deffb86585d",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "mobile device accessories",
+      "phone case"
+    ],
+    "device": [
+      "iPhone 12 Pro"
+    ],
+    "duration": [
+      "a few weeks ago",
+      "two weeks ago"
+    ],
+    "conversation_id": "2523b0daa03644f298f0ac2205c85e08",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "IoT data processing"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "25cf082e30954d5db6eb6bb10b191eeb",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "mobile device",
+      "calendar",
+      "scheduling system"
+    ],
+    "device": [
+      "Samsung Galaxy S21 Ultra"
+    ],
+    "duration": [],
+    "conversation_id": "25fa69051fdc45598414ff0f9f70202a",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "business-grade data plan",
+      "service",
+      "topTier plan",
+      "current plan"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "260a501155054d6d9fbc32532665006e",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "headphones",
+      "phone case",
+      "phone"
+    ],
+    "duration": [],
+    "conversation_id": "263949202e9a4b92b782824b52354736",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "mobile service"
+    ],
+    "device": [
+      "phone"
+    ],
+    "duration": [],
+    "conversation_id": "267cbe4c6f84494e8eb4d8412803c03a",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "Smart thermostat",
+      "Nest thermostat"
+    ],
+    "duration": [],
+    "conversation_id": "26bf8b3fefaf42588463c877571f1f34",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "Tiered Data Plan"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "276ef9847b6b4cec8e932046d925dcdc",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "277144d249a84fedb5cebc70a797c7ae",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "mobile device's connectivity",
+      "signal strength"
+    ],
+    "device": [
+      "Galaxy S21 Ultra"
+    ],
+    "duration": [
+      "for the past few days"
+    ],
+    "conversation_id": "279ff725c5d74ea28e96de68082ba074",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "mobile device security",
+      "public Wi-Fi"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "27a1f07e2e574d6bb605692aa1a280b7",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "security services",
+      "Unlimited Plan"
+    ],
+    "device": [
+      "iPhone 12"
+    ],
+    "duration": [],
+    "conversation_id": "27cc61b08b3d42e597198638883c857d",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "eSports streaming",
+      "data throttling"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "27e98981efc14d66ade36fcd8293b0c0",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "Smart Home devices",
+      "mobile device",
+      "smart thermostat",
+      "security cameras",
+      "door locks",
+      "Nest thermostat",
+      "Arlo",
+      "August",
+      "Wi-Fi",
+      "phone"
+    ],
+    "duration": [],
+    "conversation_id": "27f145064eb9426b9689d290dcba84bc",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "messaging app"
+    ],
+    "device": [
+      "Android device"
+    ],
+    "duration": [],
+    "conversation_id": "286b1407fec74fcfafce41274b153837",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "AR glasses",
+      "Zenith",
+      "Samsung Galaxy S21"
+    ],
+    "duration": [],
+    "conversation_id": "288a6213af6548a8953d2155d6b2d8ee",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "cybersecurity services"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "2923b0486ca9477bb6d57f35bc5b26b0",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "streaming plan"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "2a28e83aaaca4ec9bdcf32df152685b9",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "iPhone 12 Pro"
+    ],
+    "duration": [
+      "for a few days"
+    ],
+    "conversation_id": "2a87ef9a26e7449d84edd5272071d5ab",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "2afb5f004487488b9e45f6a175fd9b57",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "data service",
+      "data throttling"
+    ],
+    "device": [
+      "phone"
+    ],
+    "duration": [
+      "for the past few days"
+    ],
+    "conversation_id": "2b4195d2cdae411da6d871de7769dfa7",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "phone"
+    ],
+    "duration": [
+      "about an hour ago"
+    ],
+    "conversation_id": "2c70628ba95941ffa2a5eb2b56ca78db",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "iPhone 13 Pro"
+    ],
+    "duration": [],
+    "conversation_id": "2dac695419134aa795cad4d83bfe1754",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "international SMS plan"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "2f8d0fb007c5433791d9078bf52cef90",
+    "not_in_text": [
+      {
+        "type": "service",
+        "text": "World Traveler plan"
+      }
+    ]
+  },
+  {
+    "service": [
+      "mobile wallet"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "31bf7435679e459bb409ed260f58e6af",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "Bluetooth devices",
+      "headphones",
+      "speakers"
+    ],
+    "duration": [],
+    "conversation_id": "323c3034951049a8a928607d72f053c6",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "headphones"
+    ],
+    "duration": [],
+    "conversation_id": "33398e28a47c4cb28dcaea8661c91aa0",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "protection plan",
+      "Premium Plan"
+    ],
+    "device": [
+      "device"
+    ],
+    "duration": [],
+    "conversation_id": "340b34d192a94cef95b9a0002b7a66c3",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "roaming plan",
+      "data",
+      "premium plan"
+    ],
+    "device": [
+      "phone"
+    ],
+    "duration": [
+      "for a month"
+    ],
+    "conversation_id": "34671ca1077747d89ef4ca81da51b46b",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "phone"
+    ],
+    "duration": [],
+    "conversation_id": "35e15dd2d1594ec595f63ec05e9e6cce",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "IoT integration services",
+      "mobile plan"
+    ],
+    "device": [
+      "smart home devices",
+      "smart thermostat",
+      "smart light bulbs",
+      "Nest thermostat",
+      "Philips Hue bulbs"
+    ],
+    "duration": [],
+    "conversation_id": "3763308cb5784e72a702fd973549042f",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "cybersecurity services",
+      "antivirus software",
+      "VPN service"
+    ],
+    "device": [
+      "smart devices",
+      "laptop",
+      "phone"
+    ],
+    "duration": [],
+    "conversation_id": "37b9f850ad1246758aa65dfa7d7e3f58",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "Galaxy S21 Ultra"
+    ],
+    "duration": [],
+    "conversation_id": "37db76c6b68d499ba7b607da81cab89d",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "38f48136ec454624879d0f50283b6385",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "smart thermostat"
+    ],
+    "duration": [],
+    "conversation_id": "39448a71feb845c08a66e8cb4a6fe263",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "call waiting"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "3984122474024cef8508a62c8ecedad4",
+    "not_in_text": [
+      {
+        "type": "device",
+        "text": "iPhone 12"
+      }
+    ]
+  },
+  {
+    "service": [
+      "international calling card",
+      "discount plan",
+      "package"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "39bbcd2ee25149ecb77f15bddf425492",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "paperless billing"
+    ],
+    "device": [],
+    "duration": [
+      "for a week",
+      "last week"
+    ],
+    "conversation_id": "39f5e50805414108a84c4f0ad4836359",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "tablet"
+    ],
+    "duration": [],
+    "conversation_id": "3cb5ba0fb1d24945b11c8865a7b51056",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "Galaxy S21"
+    ],
+    "duration": [],
+    "conversation_id": "3cd8067a996b420fb0836f426d445259",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "IoT connectivity services"
+    ],
+    "device": [
+      "device"
+    ],
+    "duration": [],
+    "conversation_id": "3d89614ac4cc4523bd332a08351cbe9b",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "mobile data connectivity"
+    ],
+    "device": [
+      "iPhone 12 Pro"
+    ],
+    "duration": [],
+    "conversation_id": "3d937b5043e84fc49aa4739bdd3a3fd4",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "service",
+      "data connection"
+    ],
+    "device": [
+      "Samsung Galaxy S21"
+    ],
+    "duration": [
+      "for hours"
+    ],
+    "conversation_id": "3f78cf405131419896af50863cd6064e",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "4006c49e6f8a4c60814e058782c80e5e",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "data connection",
+      "internet"
+    ],
+    "device": [
+      "iPhone 12 Pro"
+    ],
+    "duration": [
+      "for the past hour"
+    ],
+    "conversation_id": "409a46b2999749a08525a4ae52d5b4a9",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "smartwatch",
+      "Android"
+    ],
+    "duration": [],
+    "conversation_id": "410327a77db547f280cfb133c37aa378",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "Unlimited Data plan",
+      "stream videos"
+    ],
+    "device": [
+      "iPhone 12 Pro"
+    ],
+    "duration": [],
+    "conversation_id": "421071fbe1a04bcaba7a71cbb94299a0",
+    "not_in_text": [
+      {
+        "type": "service",
+        "text": "streaming"
+      }
+    ]
+  },
+  {
+    "service": [],
+    "device": [
+      "Universal Mobile Stand"
+    ],
+    "duration": [],
+    "conversation_id": "42584fb270b04057bb98490e2ff50c50",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "42df553822aa4136a6d22f7b436b40cd",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "4599eaf11b34481e893bb982396f1943",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "device upgrade program"
+    ],
+    "device": [
+      "Samsung Galaxy S22 Ultra"
+    ],
+    "duration": [],
+    "conversation_id": "45edf3cce0144c7f9598594cbe3a00b0",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "business plan",
+      "5000 minute plan"
+    ],
+    "device": [
+      "Samsung Galaxy S22 Ultra"
+    ],
+    "duration": [],
+    "conversation_id": "464f3dcabb224f0cb5a83de0df80a77a",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "Galiaomi Redmi 9"
+    ],
+    "duration": [],
+    "conversation_id": "469345b83bcb4688935b77c15c8a8723",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "mobile hotspot"
+    ],
+    "device": [
+      "iPhone 12",
+      "Dell laptop",
+      "phone",
+      "laptop"
+    ],
+    "duration": [],
+    "conversation_id": "475c1c4e40384fb896870b425f430a0a",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "IoT security",
+      "smart thermostat",
+      "security lights",
+      "security camera"
+    ],
+    "device": [
+      "Wyze Cam",
+      "Philips Hue"
+    ],
+    "duration": [],
+    "conversation_id": "4854582425fe43c79dcab03f5ff557e5",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "Galaxy S21 Ultra"
+    ],
+    "duration": [],
+    "conversation_id": "486318c18a754ff7b78ef0b96d38540b",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "international data plan"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "491000941a3c4825beed9ad79d217884",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "data speeds"
+    ],
+    "device": [
+      "phone"
+    ],
+    "duration": [
+      "lately"
+    ],
+    "conversation_id": "4a9dff9e2c854a25bec0ae17f4e8f249",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "location-based deals and offers"
+    ],
+    "device": [
+      "phone"
+    ],
+    "duration": [],
+    "conversation_id": "4bac8f112f3e4fbbb63e1a75c5d2b03e",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "mobile plan",
+      "data limit",
+      "speed"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "4bdedb9e1b294fc39b47e169d017a3d9",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "email",
+      "calendar integration"
+    ],
+    "device": [
+      "Samsung Galaxy S21"
+    ],
+    "duration": [],
+    "conversation_id": "4bf223bd657643aa8cc47f2d4156ffd1",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "health and fitness apps",
+      "mobile",
+      "app store"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "4c23d2b0df494721a9a7ac815974ea14",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "cloud Storage service"
+    ],
+    "device": [
+      "devices"
+    ],
+    "duration": [],
+    "conversation_id": "503776f475a846988ac5e9add90e23c9",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "Cloud Photo Storage"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "5170d3b1714b49998e247b2378d2bafe",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "subscription services",
+      "plan"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "528be72205234b81b70984c368ce38c3",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "Mobile VPN"
+    ],
+    "device": [
+      "iPhone 12 Pro"
+    ],
+    "duration": [],
+    "conversation_id": "52aea877f1334004a15d2d79a2c0fa91",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "virtual assistant"
+    ],
+    "duration": [],
+    "conversation_id": "52e8f1fb187447429324970decfc28dd",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "mobile phone battery"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "531741c4e0fb41a9ac78893d01ee883d",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "smartarthome thermostat"
+    ],
+    "duration": [],
+    "conversation_id": "53fad991ef5742bc89abd0f46e91249b",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "video calls"
+    ],
+    "device": [
+      "Samsung Galaxy"
+    ],
+    "duration": [],
+    "conversation_id": "541b58dcba3c48d196b488ba6a0f8991",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "Galaxy S21"
+    ],
+    "duration": [],
+    "conversation_id": "5650b8a8dc254242b1988cb4038745f0",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "iPhone 12 Pro"
+    ],
+    "duration": [],
+    "conversation_id": "578141095110436ea30423700b72ede5",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "gaming-optimized phone"
+    ],
+    "duration": [],
+    "conversation_id": "57b1c4866c1944edb858c3098b0ccc61",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "data usage",
+      "home entertainment devices",
+      "data plan"
+    ],
+    "device": [
+      "home entertainment devices",
+      "smart TVs",
+      "gaming consoles",
+      "smartphones"
+    ],
+    "duration": [],
+    "conversation_id": "5a7a914d994d41389d25bf7da447c45c",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "5d77caaed53d4f5d8b39799c764cef8c",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "IoT devices",
+      "smart thermostat",
+      "smart light bulbs",
+      "camera"
+    ],
+    "duration": [],
+    "conversation_id": "5ef9a8cc45244a60b5726584e0d25e33",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "mobile plan",
+      "mobile data"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "5fe8b80d943c4dc78fc8c11680b53c7e",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "phone service",
+      "texts",
+      "calls data",
+      "text",
+      "data services"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "614f0b3c308a4907ac8fb7b24ceffb06",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "IoT Device Management"
+    ],
+    "device": [
+      "IoT Device Management"
+    ],
+    "duration": [],
+    "conversation_id": "631da720e1be48029ddf9d8cc8c3d224",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "wireless earbuds",
+      "iPhone",
+      "laptop",
+      "tablet",
+      "Dell Latspiron"
+    ],
+    "duration": [],
+    "conversation_id": "63559561f2f34d31bae05988c212c669",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "cloud gaming platform",
+      "internet speed"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "641ccf6fb7234a7699c2e2c927377c8b",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "home automation system",
+      "smart thermostat",
+      "smart app",
+      "Nest thermostat"
+    ],
+    "duration": [],
+    "conversation_id": "667b6b19f0db44449b773bc340c782e4",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "streaming subscription plan",
+      "basic plan",
+      "premium plan"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "680c0227727443c4a0fb0c6b0a036a80",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "mobile device"
+    ],
+    "duration": [
+      "yesterday"
+    ],
+    "conversation_id": "692399b9d98c400e8f29a59d96016e6b",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "mobile service"
+    ],
+    "device": [
+      "Samsung Galaxy S21 Ultra"
+    ],
+    "duration": [],
+    "conversation_id": "6a01793fe48a47f9a91eb7f78b3600ff",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "6b079f1b7f054d7aa47a46c371776e68",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "device"
+    ],
+    "duration": [],
+    "conversation_id": "6d3f9dbbb54f49de9fef0d1095ec2c5d",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "SIM card"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "6d8f77557ff34f9f8bcfd262d43ff201",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "IoT connectivity"
+    ],
+    "device": [
+      "smart home devices",
+      "thermostat",
+      "security cameras",
+      "smartphone",
+      "phonephone"
+    ],
+    "duration": [],
+    "conversation_id": "6db676a97e784af69822f8f4437c1f17",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "mobile wallet"
+    ],
+    "device": [
+      "Samsung Galaxy S21"
+    ],
+    "duration": [],
+    "conversation_id": "6dcaa77a36324071b2772df05be96ffa",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "736d4d765916458c88721124f339c556",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "VPN for Business"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "7473caa6be1948d684b214b9a78d6219",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "international data-only plan",
+      "Google Maps",
+      "Facebook"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "7482159fc6da4625a5e1279b6bc4f71d",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "Cloud Music Streaming",
+      "high-quality streaming"
+    ],
+    "device": [
+      "Samsung Galaxy S21"
+    ],
+    "duration": [],
+    "conversation_id": "764566463dd94b1ea0ef50a9b5d913eb",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "77eb554a02514e68a224b0955bd4cf74",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "IoT network management",
+      "connection"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "783756d4cf1d41faa69c7752edc912d5",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "router",
+      "smart TV",
+      "gaming console",
+      "laptop"
+    ],
+    "duration": [
+      "last night"
+    ],
+    "conversation_id": "7b1329fb78c2414b9f471cdcb9bc0706",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "Wi-Fi calling",
+      "call forwarding",
+      "call waiting"
+    ],
+    "device": [
+      "Samsung Galaxy S21"
+    ],
+    "duration": [],
+    "conversation_id": "7e6990652952476f84e36859846f9de6",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "content filtering"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "7e6adaf5023f4a37bc5206708e891834",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "service",
+      "internet"
+    ],
+    "device": [],
+    "duration": [
+      "for a past few days"
+    ],
+    "conversation_id": "7e91c4b92a3e44c69db397b3e7c6f444",
+    "not_in_text": [
+      {
+        "type": "service",
+        "text": "mobile data"
+      }
+    ]
+  },
+  {
+    "service": [
+      "augmented reality streaming",
+      "data plans",
+      "data usage",
+      "5GB plan",
+      "10GB plan"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "7ed6aecf94b540b796e29964fbecba6d",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "IoT devices"
+    ],
+    "duration": [],
+    "conversation_id": "7f45c9435b514ffd8b1935fcd55dd5a7",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "call management services",
+      "voicemail"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "7f50d72162cc47a4930d0f604605e6a8",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "Mobile VPN"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "80b88229b40842268f1534856803fd4f",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "Galaxy S21"
+    ],
+    "duration": [],
+    "conversation_id": "870f656f8cf6475b8f0850517ff956f3",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "voice",
+      "text messaging plans"
+    ],
+    "device": [],
+    "duration": [
+      "for a while now"
+    ],
+    "conversation_id": "8c834a1275e74e40ac33f697e5a9148e",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "IoT connectivity solutions",
+      "4G",
+      "Wi-Fi"
+    ],
+    "device": [
+      "devices",
+      "router"
+    ],
+    "duration": [
+      "a few days ago"
+    ],
+    "conversation_id": "8fe9206d47d344fa850855f533e8227b",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "international messaging app",
+      "MessageMe",
+      "WhatsApp",
+      "end-to-end encryption",
+      "international messages"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "918583235896492b82263c21f6178f24",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "IoT device's VPN connection",
+      "Smart Home app",
+      "built-in VPN"
+    ],
+    "device": [
+      "LG SmartThinQ device"
+    ],
+    "duration": [],
+    "conversation_id": "91db94dde45047ff9d4b5c7d5d804672",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "device"
+    ],
+    "duration": [],
+    "conversation_id": "928bee6f14da4d5b8fc3e15ecf062a8f",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "phone service"
+    ],
+    "device": [
+      "phone"
+    ],
+    "duration": [],
+    "conversation_id": "93060d626a514e9c8339152defd01ebf",
+    "not_in_text": [
+      {
+        "type": "service",
+        "text": "mobile data"
+      }
+    ]
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "9539fe59b91b47d69a75c6a80d18612d",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "security software"
+    ],
+    "device": [
+      "phone"
+    ],
+    "duration": [],
+    "conversation_id": "95a27718fc9a4e1990c89ce11b541a40",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "mobile device",
+      "app",
+      "phone",
+      "Samsung Galaxy S21"
+    ],
+    "duration": [],
+    "conversation_id": "9872057a30564820916e702257e00fcc",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "phone insurance"
+    ],
+    "device": [
+      "damaged device"
+    ],
+    "duration": [],
+    "conversation_id": "98d898084c8842df9d5f3da0e2bb336d",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "secure messaging"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "9eae02bbedcf4ae4901cd82b52d9ee15",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "IoT devices",
+      "smart thermostat",
+      "security camera",
+      "router"
+    ],
+    "duration": [],
+    "conversation_id": "a0a48d419f074ac68ece65d372d1e33d",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "location sharing settings",
+      "VPN",
+      "browser extensions"
+    ],
+    "device": [
+      "device",
+      "Android phone"
+    ],
+    "duration": [],
+    "conversation_id": "a13495420737457792a47a929e2eb56b",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "text messages"
+    ],
+    "device": [
+      "Samsung Galaxy S21"
+    ],
+    "duration": [
+      "yesterday"
+    ],
+    "conversation_id": "a143495297a344c4939bd1826c7bdcd2",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "a15bffe346634e68b40cef53d912d036",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "Samsung Galaxy S21"
+    ],
+    "duration": [],
+    "conversation_id": "a1fa87fed74c439db516d7767d05b094",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "mobile service"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "a2a447a9cb9e4d928c8bafc2eaec6577",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "game streaming",
+      "mobile data",
+      "5G plan"
+    ],
+    "device": [
+      "Samsung Galaxy S21"
+    ],
+    "duration": [],
+    "conversation_id": "a3fd7cb0758a4fe8a14a3c6f07dd073f",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "contactless payments"
+    ],
+    "device": [
+      "phone"
+    ],
+    "duration": [],
+    "conversation_id": "a4329c62758d4310b874aa9c5182e13b",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "mobile hotspot"
+    ],
+    "device": [
+      "device"
+    ],
+    "duration": [],
+    "conversation_id": "a9403baaa37d4ce7b89eb2e41a8fb48e",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "VPN for Privacy"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "ab7ee86c5e6341e79c9915a93517ac4b",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "mobile device management policies"
+    ],
+    "device": [
+      "iPhones",
+      "Android devices"
+    ],
+    "duration": [],
+    "conversation_id": "ad669dde86194190bde61c7b5fa3186c",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "internet connection"
+    ],
+    "device": [
+      "router",
+      "modem",
+      "Linksys EA7500",
+      "Arris TM822G"
+    ],
+    "duration": [],
+    "conversation_id": "b0a0981bfce74111b7c1e78b2b94dd80",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "TV",
+      "mobile device"
+    ],
+    "duration": [],
+    "conversation_id": "b4de3bc9fbd14fdf94ef007a44c7ef8a",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "data roaming"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "b9580e97ff264ddc97b97c79d07b6f2a",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "biometric payments",
+      "fingerprint payment"
+    ],
+    "device": [
+      "Samsung Galaxy S22 Ultra"
+    ],
+    "duration": [],
+    "conversation_id": "bc214812f5b5434997661035cd1b27bd",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "bc30a99e7c944546875a93fd21f148e6",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "Samsung Galaxy S22 Ultra"
+    ],
+    "duration": [],
+    "conversation_id": "c042b6a36f2d4f4ab1eafead6e269242",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "spam",
+      "unwanted international messages"
+    ],
+    "device": [
+      "phone"
+    ],
+    "duration": [],
+    "conversation_id": "c0f15ffeb9f648d5bc7960eb9e8cf051",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "IoT connectivity services"
+    ],
+    "device": [
+      "temperature sensor",
+      "humidity sensor"
+    ],
+    "duration": [],
+    "conversation_id": "c0fbb716ce5d4381a6ae250f0a96169f",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "tablet"
+    ],
+    "duration": [],
+    "conversation_id": "c33a02d049e94d5e9c0c6872d13aca38",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "c3b2a2d5c7b74f089e5cab10f270958a",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "international data plan",
+      "Pay-Per-Use plan"
+    ],
+    "device": [],
+    "duration": [
+      "for two weeks",
+      "for another week"
+    ],
+    "conversation_id": "c3d02caea036481a9fe34b78470448ce",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "student data plan"
+    ],
+    "device": [
+      "Samsung Galaxy S21"
+    ],
+    "duration": [],
+    "conversation_id": "c42faa407d0c4f299b2c65d3c22fd6ff",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "mobile bill pay"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "c91c5e0cfba847049bab4b819b8bb3f4",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "content partnerships",
+      "referral program",
+      "20% off promotion",
+      "bundling options services",
+      "bundling my services"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "ca2c3a34b89c4b19977b17d068ac4c8c",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "iPhone",
+      "iPhone 12 Pro"
+    ],
+    "duration": [],
+    "conversation_id": "cb8fd675f4b24c1585cf5dca6e17e1d3",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "student plan"
+    ],
+    "device": [
+      "phone"
+    ],
+    "duration": [],
+    "conversation_id": "cb9238923ab84814a3e2da0988e58241",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "cd9f91aeb6d946f4a6b5e3d224f8f0c4",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "smartphone"
+    ],
+    "duration": [
+      "a week"
+    ],
+    "conversation_id": "cf4dec35ad1043a49df2dd1324e83b10",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "d0a7d37b00aa43928ad99f82db79c25f",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "mobile device"
+    ],
+    "duration": [],
+    "conversation_id": "d141c40b18f44bca85eee1259d709bc7",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "Cloud Backup for IoT Devices"
+    ],
+    "device": [
+      "smart thermostat",
+      "smart light bulb"
+    ],
+    "duration": [
+      "for the past hour",
+      "for hours"
+    ],
+    "conversation_id": "d1978de7c913430d995709b80c268ea0",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "Samsung Galaxy S21"
+    ],
+    "duration": [],
+    "conversation_id": "d4d546af90b74edda997da0f8a1f6105",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "On-Site Support"
+    ],
+    "device": [
+      "phone"
+    ],
+    "duration": [
+      "for the past few days"
+    ],
+    "conversation_id": "d6185f6544eb4b47858a06901529f9eb",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "sports and entertainment packages",
+      "subscription",
+      "ESPN"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "d7e6c1bc298e48ed8563b3df8d2e95ef",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "d817fe7179194c71b964b9b8c41b4870",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "monthly plan"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "dabfc3bcbfb144c0b68e306442655f68",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "db0547d1a7e242cfb5c31ec02e35d535",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "dcef8969147544bb9cecc7c581e69986",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "Samsung Galaxy S21"
+    ],
+    "duration": [],
+    "conversation_id": "de2afdc9e2ed431cabc08d7ad6c3f2bd",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "e149b78f0d2c402f9d80d0ee33a74993",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "Xiaomi Black Shark 2"
+    ],
+    "duration": [],
+    "conversation_id": "e162418efd0a422f8319f90e8511ec5f",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "e18088f8f6c64913aa634e192504b2b6",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "device upgrade program"
+    ],
+    "device": [
+      "Samsung phone"
+    ],
+    "duration": [],
+    "conversation_id": "e4e439135ddc4ae3b8a0a2a51a4ee9c9",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "e557a6a7e7904ae68fd2c222a13fc6e8",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "smartwatch",
+      "phone",
+      "tablet",
+      "Samsung Galaxy Watch",
+      "Samsung Galaxy S21",
+      "iPad Air"
+    ],
+    "duration": [
+      "for a few months"
+    ],
+    "conversation_id": "e60e84b91c764865b7be1d424a1a3efc",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "iPhone 12 Pro"
+    ],
+    "duration": [],
+    "conversation_id": "e62b30600550496ca455a22f33308e0f",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "international plan",
+      "data",
+      "minutes",
+      "Global Explorer plan"
+    ],
+    "device": [],
+    "duration": [
+      "for a while now"
+    ],
+    "conversation_id": "e73aadc93d054865a52f56df0a36ace4",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "IoT solutions",
+      "4G network"
+    ],
+    "device": [
+      "smart thermostat",
+      "security cameras"
+    ],
+    "duration": [],
+    "conversation_id": "ec014a02ff9f4a358de45665ddb5a65f",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "SmartThings"
+    ],
+    "duration": [],
+    "conversation_id": "ed9b8f34349743f3a89273a93324fdf6",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "content filtering"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "eef04116d2bb4732ad7b65ba673af1cb",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "blockchain services"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "f0277672334647a58603dfaadd674733",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "Galaxy S21"
+    ],
+    "duration": [],
+    "conversation_id": "f170b38ce0204f87890d09376079c92f",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [],
+    "duration": [],
+    "conversation_id": "f2c5348ab9e44a0b89ef9026f0ccb88c",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "IoT connectivity"
+    ],
+    "device": [
+      "smart devices",
+      "smart home devices",
+      "router"
+    ],
+    "duration": [],
+    "conversation_id": "f4b3a8d8f12d46dcbd6f8320f342d69f",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "IoT integration",
+      "mobile plan"
+    ],
+    "device": [
+      "smart home devices",
+      "smart thermostat",
+      "smart light bulbs"
+    ],
+    "duration": [
+      "for hours"
+    ],
+    "conversation_id": "f4f0755ee5fa47f4a9867110bc9a3ba9",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "call forwarding"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "f76a3dea87604d5ba6a2f00ff2ca8814",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "IoT devices",
+      "smart home devices",
+      "thermostat",
+      "security cameras"
+    ],
+    "duration": [],
+    "conversation_id": "f778b16d6b1b4e1f8d14b8d68cf02c5c",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "text-to-pay"
+    ],
+    "device": [
+      "iPhone 12 Pro"
+    ],
+    "duration": [],
+    "conversation_id": "f78ed8ead4df4af59c1555e93e92e9d6",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "device"
+    ],
+    "duration": [],
+    "conversation_id": "f8f501292d5543a4b73c98296b4972b8",
+    "not_in_text": []
+  },
+  {
+    "service": [
+      "Caller ID"
+    ],
+    "device": [],
+    "duration": [],
+    "conversation_id": "fa822f491c2347268f8434dcf697c4de",
+    "not_in_text": []
+  },
+  {
+    "service": [],
+    "device": [
+      "VR headset"
+    ],
+    "duration": [],
+    "conversation_id": "ffc31b55a8204142b24bd1a99a3c7790",
+    "not_in_text": []
+  }
+]

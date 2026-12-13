@@ -1,0 +1,5 @@
+где,device,bs,sec,ms на реплику,ms на диалог
+MacBook,mps,64,1.79,2.1,17.9
+MacBook,mps,1,7.44,8.9,74.4
+MacBook,cpu,64,7.04,8.5,70.4
+MacBook,cpu,1,25.33,30.4,253.3
