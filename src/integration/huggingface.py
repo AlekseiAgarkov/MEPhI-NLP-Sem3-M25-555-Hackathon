@@ -23,6 +23,18 @@ def create_repo_and_upload(dataset_dict, api: HfApi, dataset_path: str, repo_nam
     print(f"Dataset uploaded to: https://huggingface.co/datasets/{repo_name}")
 
 
+def create_repo_and_upload_model(api: HfApi, repo_name: str, model_folder: str, private=True):
+    create_repo(repo_name, repo_type="dataset", exist_ok=True, private=private)
+    api.upload_folder(
+        folder_path=model_folder,
+        repo_id=repo_name,
+        repo_type="model",
+        commit_message="Upload trained model"
+    )
+
+    print(f"Upload complete: https://huggingface.co/{repo_name}")
+
+
 def create_hf_dataset(df: pd.DataFrame,
                       labels: list,
                       label2id: dict,
