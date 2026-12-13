@@ -1,0 +1,363 @@
+{
+  "n_turns": 3,
+  "class_order": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "manual": {
+    "reference_file": "manual_audit_labels.csv",
+    "source": "Исходная разметка человеком",
+    "metrics": {
+      "selected": {
+        "n": 100,
+        "macro_f1": 0.5249979408615435,
+        "accuracy": 0.82,
+        "per_class": {
+          "negative": {
+            "precision": 0.9538461538461539,
+            "recall": 0.8051948051948052,
+            "f1": 0.8732394366197183,
+            "support": 77
+          },
+          "neutral": {
+            "precision": 0.5714285714285714,
+            "recall": 0.9090909090909091,
+            "f1": 0.7017543859649122,
+            "support": 22
+          },
+          "positive": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 1
+          }
+        },
+        "confusion_matrix": [
+          [
+            62,
+            15,
+            0
+          ],
+          [
+            2,
+            20,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ]
+      },
+      "errors": [
+        {
+          "conversation_id": "1521909b09bb43cab08bc96b903ee015",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "25fa69051fdc45598414ff0f9f70202a",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "3a9a2b9098dd4eb88e9fae87c3565360",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "61b02a6efcdf425a869eb698271dd633",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "70e49a3000ed475c81f9b3116f8ef84d",
+          "reference": "neutral",
+          "prediction": "negative"
+        },
+        {
+          "conversation_id": "70eb45996c9b4ac9a2dd07d1bf54aa86",
+          "reference": "positive",
+          "prediction": "negative"
+        },
+        {
+          "conversation_id": "7e5981e2867d46cf9b966096cb0c4f06",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "7e69251582634cb3911cabb36b6457b7",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "7ed6aecf94b540b796e29964fbecba6d",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "85db9dbd9a3448a29ee38422e9a6a93c",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "86cd533bb5ee4571ab42cddf950ea861",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "94781cf7e2e943638842799e9aa9e205",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "94a6ae6679ac4bd8b912bc4120df57f6",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "9880e89edf5d4f409d00b5004dec008d",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "d76b8f5d7be64ad584dad8099c358912",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "fc8f32d48b6e4b348bde6a3190fd4b55",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "fe16e60f6de64eaba277b13d64d782a6",
+          "reference": "neutral",
+          "prediction": "negative"
+        },
+        {
+          "conversation_id": "ffa61d5b27eb4684bf2f2fb354ddbf02",
+          "reference": "negative",
+          "prediction": "neutral"
+        }
+      ],
+      "qwen": {
+        "n": 100,
+        "macro_f1": 0.5302922309337135,
+        "accuracy": 0.82,
+        "per_class": {
+          "negative": {
+            "precision": 0.9836065573770492,
+            "recall": 0.7792207792207793,
+            "f1": 0.8695652173913043,
+            "support": 77
+          },
+          "neutral": {
+            "precision": 0.5641025641025641,
+            "recall": 1.0,
+            "f1": 0.7213114754098361,
+            "support": 22
+          },
+          "positive": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 1
+          }
+        },
+        "confusion_matrix": [
+          [
+            60,
+            17,
+            0
+          ],
+          [
+            0,
+            22,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ]
+      }
+    }
+  },
+  "reviewed": {
+    "reference_file": "reviewed_audit_labels.csv",
+    "source": "Ручные метки с правками после дополнительной сверки языковой моделью",
+    "metrics": {
+      "selected": {
+        "n": 100,
+        "macro_f1": 0.5413886829750433,
+        "accuracy": 0.84,
+        "per_class": {
+          "negative": {
+            "precision": 0.9692307692307692,
+            "recall": 0.8181818181818182,
+            "f1": 0.8873239436619719,
+            "support": 77
+          },
+          "neutral": {
+            "precision": 0.6,
+            "recall": 0.9545454545454546,
+            "f1": 0.7368421052631579,
+            "support": 22
+          },
+          "positive": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 1
+          }
+        },
+        "confusion_matrix": [
+          [
+            63,
+            14,
+            0
+          ],
+          [
+            1,
+            21,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ]
+      },
+      "errors": [
+        {
+          "conversation_id": "1521909b09bb43cab08bc96b903ee015",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "25fa69051fdc45598414ff0f9f70202a",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "3455d99641484e09b9b6a20125bb2978",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "61b02a6efcdf425a869eb698271dd633",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "70e49a3000ed475c81f9b3116f8ef84d",
+          "reference": "neutral",
+          "prediction": "negative"
+        },
+        {
+          "conversation_id": "70eb45996c9b4ac9a2dd07d1bf54aa86",
+          "reference": "positive",
+          "prediction": "negative"
+        },
+        {
+          "conversation_id": "7e5981e2867d46cf9b966096cb0c4f06",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "7ed6aecf94b540b796e29964fbecba6d",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "85db9dbd9a3448a29ee38422e9a6a93c",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "86cd533bb5ee4571ab42cddf950ea861",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "94781cf7e2e943638842799e9aa9e205",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "94a6ae6679ac4bd8b912bc4120df57f6",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "9880e89edf5d4f409d00b5004dec008d",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "d76b8f5d7be64ad584dad8099c358912",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "fc8f32d48b6e4b348bde6a3190fd4b55",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "ffa61d5b27eb4684bf2f2fb354ddbf02",
+          "reference": "negative",
+          "prediction": "neutral"
+        }
+      ],
+      "qwen": {
+        "n": 100,
+        "macro_f1": 0.5302922309337135,
+        "accuracy": 0.82,
+        "per_class": {
+          "negative": {
+            "precision": 0.9836065573770492,
+            "recall": 0.7792207792207793,
+            "f1": 0.8695652173913043,
+            "support": 77
+          },
+          "neutral": {
+            "precision": 0.5641025641025641,
+            "recall": 1.0,
+            "f1": 0.7213114754098361,
+            "support": 22
+          },
+          "positive": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 1
+          }
+        },
+        "confusion_matrix": [
+          [
+            60,
+            17,
+            0
+          ],
+          [
+            0,
+            22,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "changed_labels": 4
+  }
+}

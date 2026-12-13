@@ -301,7 +301,7 @@ def train(args, dialogues, splits):
             "qwen": counts(qwen_train.values()),
             "mixed": counts(mixed.values()),
         },
-        "reference_source": "Language-model annotations blind to teacher and classifier outputs. Human verification is pending.",
+        "reference_source": "Language-model annotations blind to teacher and classifier outputs. Manual audit metrics are recorded separately.",
         "validation": scores,
         "audit": evaluate(dialogues, audit, predict, teacher, majority),
         "challenge": evaluate(dialogues, challenge, predict, teacher, majority),

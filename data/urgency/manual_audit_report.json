@@ -1,0 +1,420 @@
+{
+  "n_turns": 3,
+  "class_order": [
+    "low",
+    "medium",
+    "high"
+  ],
+  "manual": {
+    "reference_file": "manual_audit_labels.csv",
+    "source": "Исходная разметка человеком",
+    "metrics": {
+      "selected": {
+        "n": 100,
+        "macro_f1": 0.9328996918863403,
+        "accuracy": 0.91,
+        "per_class": {
+          "low": {
+            "precision": 0.8571428571428571,
+            "recall": 0.8823529411764706,
+            "f1": 0.8695652173913043,
+            "support": 34
+          },
+          "medium": {
+            "precision": 0.9365079365079365,
+            "recall": 0.921875,
+            "f1": 0.9291338582677166,
+            "support": 64
+          },
+          "high": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2
+          }
+        },
+        "confusion_matrix": [
+          [
+            30,
+            4,
+            0
+          ],
+          [
+            5,
+            59,
+            0
+          ],
+          [
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      "rules": {
+        "n": 100,
+        "macro_f1": 0.9328996918863403,
+        "accuracy": 0.91,
+        "per_class": {
+          "low": {
+            "precision": 0.8571428571428571,
+            "recall": 0.8823529411764706,
+            "f1": 0.8695652173913043,
+            "support": 34
+          },
+          "medium": {
+            "precision": 0.9365079365079365,
+            "recall": 0.921875,
+            "f1": 0.9291338582677166,
+            "support": 64
+          },
+          "high": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2
+          }
+        },
+        "confusion_matrix": [
+          [
+            30,
+            4,
+            0
+          ],
+          [
+            5,
+            59,
+            0
+          ],
+          [
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      "errors": [
+        {
+          "conversation_id": "5da06639b116400896ac2116688e0a4d",
+          "n_turns": 3,
+          "reference": "medium",
+          "prediction": "low",
+          "evidence": [
+            "confirmed_resolution"
+          ]
+        },
+        {
+          "conversation_id": "61b02a6efcdf425a869eb698271dd633",
+          "n_turns": 3,
+          "reference": "low",
+          "prediction": "medium",
+          "evidence": [
+            "service_impact",
+            "routine_request"
+          ]
+        },
+        {
+          "conversation_id": "8b2aea0b31a54ac49e05b7f18a0d869b",
+          "n_turns": 3,
+          "reference": "low",
+          "prediction": "medium",
+          "evidence": [
+            "service_impact"
+          ]
+        },
+        {
+          "conversation_id": "d76b8f5d7be64ad584dad8099c358912",
+          "n_turns": 3,
+          "reference": "medium",
+          "prediction": "low",
+          "evidence": [
+            "routine_request"
+          ]
+        },
+        {
+          "conversation_id": "e6d1af0e1211449b9ebb8e2dd51206ac",
+          "n_turns": 3,
+          "reference": "low",
+          "prediction": "medium",
+          "evidence": [
+            "service_impact"
+          ]
+        },
+        {
+          "conversation_id": "e6f70475a01e4027b15ba6b7d0092c94",
+          "n_turns": 3,
+          "reference": "medium",
+          "prediction": "low",
+          "evidence": []
+        },
+        {
+          "conversation_id": "f6e81b9285d74f54b762a2044c2ebeed",
+          "n_turns": 3,
+          "reference": "medium",
+          "prediction": "low",
+          "evidence": []
+        },
+        {
+          "conversation_id": "f9fa48e06f2445fa9b6947e73929149b",
+          "n_turns": 3,
+          "reference": "medium",
+          "prediction": "low",
+          "evidence": []
+        },
+        {
+          "conversation_id": "ffa61d5b27eb4684bf2f2fb354ddbf02",
+          "n_turns": 3,
+          "reference": "low",
+          "prediction": "medium",
+          "evidence": [
+            "service_impact"
+          ]
+        }
+      ],
+      "qwen": {
+        "n": 100,
+        "macro_f1": 0.4623766623766623,
+        "accuracy": 0.5,
+        "per_class": {
+          "low": {
+            "precision": 0.4025974025974026,
+            "recall": 0.9117647058823529,
+            "f1": 0.5585585585585585,
+            "support": 34
+          },
+          "medium": {
+            "precision": 0.9,
+            "recall": 0.28125,
+            "f1": 0.42857142857142855,
+            "support": 64
+          },
+          "high": {
+            "precision": 0.3333333333333333,
+            "recall": 0.5,
+            "f1": 0.4,
+            "support": 2
+          }
+        },
+        "confusion_matrix": [
+          [
+            31,
+            1,
+            2
+          ],
+          [
+            46,
+            18,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  "reviewed": {
+    "reference_file": "reviewed_audit_labels.csv",
+    "source": "Ручные метки с правками после дополнительной сверки языковой моделью",
+    "metrics": {
+      "selected": {
+        "n": 100,
+        "macro_f1": 0.9407407407407407,
+        "accuracy": 0.92,
+        "per_class": {
+          "low": {
+            "precision": 0.8857142857142857,
+            "recall": 0.8857142857142857,
+            "f1": 0.8857142857142857,
+            "support": 35
+          },
+          "medium": {
+            "precision": 0.9365079365079365,
+            "recall": 0.9365079365079365,
+            "f1": 0.9365079365079365,
+            "support": 63
+          },
+          "high": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2
+          }
+        },
+        "confusion_matrix": [
+          [
+            31,
+            4,
+            0
+          ],
+          [
+            4,
+            59,
+            0
+          ],
+          [
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      "rules": {
+        "n": 100,
+        "macro_f1": 0.9407407407407407,
+        "accuracy": 0.92,
+        "per_class": {
+          "low": {
+            "precision": 0.8857142857142857,
+            "recall": 0.8857142857142857,
+            "f1": 0.8857142857142857,
+            "support": 35
+          },
+          "medium": {
+            "precision": 0.9365079365079365,
+            "recall": 0.9365079365079365,
+            "f1": 0.9365079365079365,
+            "support": 63
+          },
+          "high": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2
+          }
+        },
+        "confusion_matrix": [
+          [
+            31,
+            4,
+            0
+          ],
+          [
+            4,
+            59,
+            0
+          ],
+          [
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      "errors": [
+        {
+          "conversation_id": "5da06639b116400896ac2116688e0a4d",
+          "n_turns": 3,
+          "reference": "medium",
+          "prediction": "low",
+          "evidence": [
+            "confirmed_resolution"
+          ]
+        },
+        {
+          "conversation_id": "61b02a6efcdf425a869eb698271dd633",
+          "n_turns": 3,
+          "reference": "low",
+          "prediction": "medium",
+          "evidence": [
+            "service_impact",
+            "routine_request"
+          ]
+        },
+        {
+          "conversation_id": "8b2aea0b31a54ac49e05b7f18a0d869b",
+          "n_turns": 3,
+          "reference": "low",
+          "prediction": "medium",
+          "evidence": [
+            "service_impact"
+          ]
+        },
+        {
+          "conversation_id": "e6d1af0e1211449b9ebb8e2dd51206ac",
+          "n_turns": 3,
+          "reference": "low",
+          "prediction": "medium",
+          "evidence": [
+            "service_impact"
+          ]
+        },
+        {
+          "conversation_id": "e6f70475a01e4027b15ba6b7d0092c94",
+          "n_turns": 3,
+          "reference": "medium",
+          "prediction": "low",
+          "evidence": []
+        },
+        {
+          "conversation_id": "f6e81b9285d74f54b762a2044c2ebeed",
+          "n_turns": 3,
+          "reference": "medium",
+          "prediction": "low",
+          "evidence": []
+        },
+        {
+          "conversation_id": "f9fa48e06f2445fa9b6947e73929149b",
+          "n_turns": 3,
+          "reference": "medium",
+          "prediction": "low",
+          "evidence": []
+        },
+        {
+          "conversation_id": "ffa61d5b27eb4684bf2f2fb354ddbf02",
+          "n_turns": 3,
+          "reference": "low",
+          "prediction": "medium",
+          "evidence": [
+            "service_impact"
+          ]
+        }
+      ],
+      "qwen": {
+        "n": 100,
+        "macro_f1": 0.45440332759609864,
+        "accuracy": 0.49,
+        "per_class": {
+          "low": {
+            "precision": 0.4025974025974026,
+            "recall": 0.8857142857142857,
+            "f1": 0.5535714285714286,
+            "support": 35
+          },
+          "medium": {
+            "precision": 0.85,
+            "recall": 0.2698412698412698,
+            "f1": 0.40963855421686746,
+            "support": 63
+          },
+          "high": {
+            "precision": 0.3333333333333333,
+            "recall": 0.5,
+            "f1": 0.4,
+            "support": 2
+          }
+        },
+        "confusion_matrix": [
+          [
+            31,
+            2,
+            2
+          ],
+          [
+            46,
+            17,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    "changed_labels": 1
+  }
+}

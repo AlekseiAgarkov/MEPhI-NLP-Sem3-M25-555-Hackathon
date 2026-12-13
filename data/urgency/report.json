@@ -29,7 +29,7 @@
       "high": 73
     }
   },
-  "reference_source": "Language-model annotations blind to teacher and classifier outputs. Human verification is pending.",
+  "reference_source": "Language-model annotations blind to teacher and classifier outputs. Manual audit metrics are recorded separately.",
   "validation": {
     "majority": {
       "n": 41,
