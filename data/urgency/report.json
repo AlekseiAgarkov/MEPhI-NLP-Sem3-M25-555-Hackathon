@@ -1,0 +1,928 @@
+{
+  "seed": 42,
+  "class_order": [
+    "low",
+    "medium",
+    "high"
+  ],
+  "selected_model": "tfidf_evidence_policy",
+  "dialogues_by_split": {
+    "audit": 100,
+    "validation": 190,
+    "challenge": 30,
+    "train": 1509
+  },
+  "training_labels": {
+    "rules": {
+      "low": 1740,
+      "medium": 2713,
+      "high": 74
+    },
+    "qwen": {
+      "low": 162,
+      "medium": 30,
+      "high": 34
+    },
+    "mixed": {
+      "low": 1826,
+      "medium": 2628,
+      "high": 73
+    }
+  },
+  "reference_source": "Language-model annotations blind to teacher and classifier outputs. Manual audit metrics are recorded separately.",
+  "validation": {
+    "majority": {
+      "n": 41,
+      "macro_f1": 0.2705314009661836,
+      "accuracy": 0.6829268292682927,
+      "per_class": {
+        "low": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 11
+        },
+        "medium": {
+          "precision": 0.6829268292682927,
+          "recall": 1.0,
+          "f1": 0.8115942028985508,
+          "support": 28
+        },
+        "high": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          11,
+          0
+        ],
+        [
+          0,
+          28,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ]
+      ]
+    },
+    "rules": {
+      "n": 41,
+      "macro_f1": 0.9551724137931035,
+      "accuracy": 0.9512195121951219,
+      "per_class": {
+        "low": {
+          "precision": 1.0,
+          "recall": 0.8181818181818182,
+          "f1": 0.9,
+          "support": 11
+        },
+        "medium": {
+          "precision": 0.9333333333333333,
+          "recall": 1.0,
+          "f1": 0.9655172413793104,
+          "support": 28
+        },
+        "high": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 2
+        }
+      },
+      "confusion_matrix": [
+        [
+          9,
+          2,
+          0
+        ],
+        [
+          0,
+          28,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ]
+    },
+    "tfidf_qwen": {
+      "n": 41,
+      "macro_f1": 0.16677935542032907,
+      "accuracy": 0.2926829268292683,
+      "per_class": {
+        "low": {
+          "precision": 0.275,
+          "recall": 1.0,
+          "f1": 0.43137254901960786,
+          "support": 11
+        },
+        "medium": {
+          "precision": 1.0,
+          "recall": 0.03571428571428571,
+          "f1": 0.06896551724137931,
+          "support": 28
+        },
+        "high": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2
+        }
+      },
+      "confusion_matrix": [
+        [
+          11,
+          0,
+          0
+        ],
+        [
+          27,
+          1,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ]
+    },
+    "tfidf_mixed_policy": {
+      "n": 41,
+      "macro_f1": 0.8972332015810277,
+      "accuracy": 0.8780487804878049,
+      "per_class": {
+        "low": {
+          "precision": 0.75,
+          "recall": 0.8181818181818182,
+          "f1": 0.782608695652174,
+          "support": 11
+        },
+        "medium": {
+          "precision": 0.9259259259259259,
+          "recall": 0.8928571428571429,
+          "f1": 0.9090909090909091,
+          "support": 28
+        },
+        "high": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 2
+        }
+      },
+      "confusion_matrix": [
+        [
+          9,
+          2,
+          0
+        ],
+        [
+          3,
+          25,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ]
+    },
+    "tfidf_evidence_policy": {
+      "n": 41,
+      "macro_f1": 0.9551724137931035,
+      "accuracy": 0.9512195121951219,
+      "per_class": {
+        "low": {
+          "precision": 1.0,
+          "recall": 0.8181818181818182,
+          "f1": 0.9,
+          "support": 11
+        },
+        "medium": {
+          "precision": 0.9333333333333333,
+          "recall": 1.0,
+          "f1": 0.9655172413793104,
+          "support": 28
+        },
+        "high": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 2
+        }
+      },
+      "confusion_matrix": [
+        [
+          9,
+          2,
+          0
+        ],
+        [
+          0,
+          28,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ]
+    },
+    "tfidf_mixed_impact_floor": {
+      "n": 41,
+      "macro_f1": 0.9551724137931035,
+      "accuracy": 0.9512195121951219,
+      "per_class": {
+        "low": {
+          "precision": 1.0,
+          "recall": 0.8181818181818182,
+          "f1": 0.9,
+          "support": 11
+        },
+        "medium": {
+          "precision": 0.9333333333333333,
+          "recall": 1.0,
+          "f1": 0.9655172413793104,
+          "support": 28
+        },
+        "high": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 2
+        }
+      },
+      "confusion_matrix": [
+        [
+          9,
+          2,
+          0
+        ],
+        [
+          0,
+          28,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ]
+    }
+  },
+  "audit": {
+    "selected": {
+      "n": 100,
+      "macro_f1": 0.8544045102184636,
+      "accuracy": 0.89,
+      "per_class": {
+        "low": {
+          "precision": 0.8,
+          "recall": 0.9032258064516129,
+          "f1": 0.8484848484848485,
+          "support": 31
+        },
+        "medium": {
+          "precision": 0.9365079365079365,
+          "recall": 0.8939393939393939,
+          "f1": 0.9147286821705426,
+          "support": 66
+        },
+        "high": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8,
+          "support": 3
+        }
+      },
+      "confusion_matrix": [
+        [
+          28,
+          3,
+          0
+        ],
+        [
+          7,
+          59,
+          0
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    "rules": {
+      "n": 100,
+      "macro_f1": 0.8544045102184636,
+      "accuracy": 0.89,
+      "per_class": {
+        "low": {
+          "precision": 0.8,
+          "recall": 0.9032258064516129,
+          "f1": 0.8484848484848485,
+          "support": 31
+        },
+        "medium": {
+          "precision": 0.9365079365079365,
+          "recall": 0.8939393939393939,
+          "f1": 0.9147286821705426,
+          "support": 66
+        },
+        "high": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8,
+          "support": 3
+        }
+      },
+      "confusion_matrix": [
+        [
+          28,
+          3,
+          0
+        ],
+        [
+          7,
+          59,
+          0
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    "errors": [
+      {
+        "conversation_id": "1521909b09bb43cab08bc96b903ee015",
+        "n_turns": 3,
+        "reference": "medium",
+        "prediction": "low",
+        "evidence": []
+      },
+      {
+        "conversation_id": "1c07c233073b44408bff01da81b37559",
+        "n_turns": 3,
+        "reference": "high",
+        "prediction": "medium",
+        "evidence": [
+          "service_impact"
+        ]
+      },
+      {
+        "conversation_id": "4fdf3ab61a7e471f99077700ac1a8634",
+        "n_turns": 3,
+        "reference": "medium",
+        "prediction": "low",
+        "evidence": []
+      },
+      {
+        "conversation_id": "5da06639b116400896ac2116688e0a4d",
+        "n_turns": 3,
+        "reference": "medium",
+        "prediction": "low",
+        "evidence": [
+          "confirmed_resolution"
+        ]
+      },
+      {
+        "conversation_id": "61b02a6efcdf425a869eb698271dd633",
+        "n_turns": 3,
+        "reference": "low",
+        "prediction": "medium",
+        "evidence": [
+          "service_impact",
+          "routine_request"
+        ]
+      },
+      {
+        "conversation_id": "8b2aea0b31a54ac49e05b7f18a0d869b",
+        "n_turns": 3,
+        "reference": "low",
+        "prediction": "medium",
+        "evidence": [
+          "service_impact"
+        ]
+      },
+      {
+        "conversation_id": "97086a6e26e24ae1a749d2d852c463e2",
+        "n_turns": 3,
+        "reference": "medium",
+        "prediction": "low",
+        "evidence": []
+      },
+      {
+        "conversation_id": "e6f70475a01e4027b15ba6b7d0092c94",
+        "n_turns": 3,
+        "reference": "medium",
+        "prediction": "low",
+        "evidence": []
+      },
+      {
+        "conversation_id": "f6e81b9285d74f54b762a2044c2ebeed",
+        "n_turns": 3,
+        "reference": "medium",
+        "prediction": "low",
+        "evidence": []
+      },
+      {
+        "conversation_id": "f9fa48e06f2445fa9b6947e73929149b",
+        "n_turns": 3,
+        "reference": "medium",
+        "prediction": "low",
+        "evidence": []
+      },
+      {
+        "conversation_id": "ffa61d5b27eb4684bf2f2fb354ddbf02",
+        "n_turns": 3,
+        "reference": "low",
+        "prediction": "medium",
+        "evidence": [
+          "service_impact"
+        ]
+      }
+    ],
+    "qwen": {
+      "n": 100,
+      "macro_f1": 0.41573356302038467,
+      "accuracy": 0.46,
+      "per_class": {
+        "low": {
+          "precision": 0.36363636363636365,
+          "recall": 0.9032258064516129,
+          "f1": 0.5185185185185185,
+          "support": 31
+        },
+        "medium": {
+          "precision": 0.85,
+          "recall": 0.25757575757575757,
+          "f1": 0.3953488372093023,
+          "support": 66
+        },
+        "high": {
+          "precision": 0.3333333333333333,
+          "recall": 0.3333333333333333,
+          "f1": 0.3333333333333333,
+          "support": 3
+        }
+      },
+      "confusion_matrix": [
+        [
+          28,
+          1,
+          2
+        ],
+        [
+          49,
+          17,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ]
+    },
+    "majority": {
+      "n": 100,
+      "macro_f1": 0.26506024096385544,
+      "accuracy": 0.66,
+      "per_class": {
+        "low": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 31
+        },
+        "medium": {
+          "precision": 0.66,
+          "recall": 1.0,
+          "f1": 0.7951807228915663,
+          "support": 66
+        },
+        "high": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 3
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          31,
+          0
+        ],
+        [
+          0,
+          66,
+          0
+        ],
+        [
+          0,
+          3,
+          0
+        ]
+      ]
+    }
+  },
+  "challenge": {
+    "selected": {
+      "n": 30,
+      "macro_f1": 0.84991452991453,
+      "accuracy": 0.9,
+      "per_class": {
+        "low": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "support": 3
+        },
+        "medium": {
+          "precision": 1.0,
+          "recall": 0.8571428571428571,
+          "f1": 0.9230769230769231,
+          "support": 14
+        },
+        "high": {
+          "precision": 1.0,
+          "recall": 0.9230769230769231,
+          "f1": 0.96,
+          "support": 13
+        }
+      },
+      "confusion_matrix": [
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          2,
+          12,
+          0
+        ],
+        [
+          1,
+          0,
+          12
+        ]
+      ]
+    },
+    "rules": {
+      "n": 30,
+      "macro_f1": 0.782962962962963,
+      "accuracy": 0.8666666666666667,
+      "per_class": {
+        "low": {
+          "precision": 0.4,
+          "recall": 0.6666666666666666,
+          "f1": 0.5,
+          "support": 3
+        },
+        "medium": {
+          "precision": 0.9230769230769231,
+          "recall": 0.8571428571428571,
+          "f1": 0.8888888888888888,
+          "support": 14
+        },
+        "high": {
+          "precision": 1.0,
+          "recall": 0.9230769230769231,
+          "f1": 0.96,
+          "support": 13
+        }
+      },
+      "confusion_matrix": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          12,
+          0
+        ],
+        [
+          1,
+          0,
+          12
+        ]
+      ]
+    },
+    "errors": [
+      {
+        "conversation_id": "c91a1088590b4174839b72a5d4ddb5fb",
+        "n_turns": 3,
+        "reference": "high",
+        "prediction": "low",
+        "evidence": []
+      },
+      {
+        "conversation_id": "eaa02d932f3547e5922013ab0b731d4f",
+        "n_turns": 3,
+        "reference": "medium",
+        "prediction": "low",
+        "evidence": []
+      },
+      {
+        "conversation_id": "edda9977aef147fcafa8a93aa3e0a240",
+        "n_turns": 3,
+        "reference": "medium",
+        "prediction": "low",
+        "evidence": []
+      }
+    ],
+    "qwen": {
+      "n": 30,
+      "macro_f1": 0.7210727969348659,
+      "accuracy": 0.7666666666666667,
+      "per_class": {
+        "low": {
+          "precision": 0.42857142857142855,
+          "recall": 1.0,
+          "f1": 0.6,
+          "support": 3
+        },
+        "medium": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "support": 14
+        },
+        "high": {
+          "precision": 0.8125,
+          "recall": 1.0,
+          "f1": 0.896551724137931,
+          "support": 13
+        }
+      },
+      "confusion_matrix": [
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          4,
+          7,
+          3
+        ],
+        [
+          0,
+          0,
+          13
+        ]
+      ]
+    },
+    "majority": {
+      "n": 30,
+      "macro_f1": 0.21212121212121213,
+      "accuracy": 0.4666666666666667,
+      "per_class": {
+        "low": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 3
+        },
+        "medium": {
+          "precision": 0.4666666666666667,
+          "recall": 1.0,
+          "f1": 0.6363636363636364,
+          "support": 14
+        },
+        "high": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 13
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          14,
+          0
+        ],
+        [
+          0,
+          13,
+          0
+        ]
+      ]
+    }
+  },
+  "prefix_analysis": {
+    "windows": {
+      "1": {
+        "eligible_dialogues": 1829,
+        "coverage": 1.0,
+        "distribution": {
+          "low": 797,
+          "medium": 1003,
+          "high": 29
+        },
+        "agreement_with_3_among_eligible": 0.9070530344450519,
+        "same_dialogues_transition_from_3": [
+          [
+            108,
+            11,
+            0
+          ],
+          [
+            23,
+            226,
+            0
+          ],
+          [
+            2,
+            1,
+            8
+          ]
+        ]
+      },
+      "2": {
+        "eligible_dialogues": 1829,
+        "coverage": 1.0,
+        "distribution": {
+          "low": 740,
+          "medium": 1048,
+          "high": 41
+        },
+        "agreement_with_3_among_eligible": 0.9546200109349371,
+        "same_dialogues_transition_from_3": [
+          [
+            111,
+            8,
+            0
+          ],
+          [
+            10,
+            239,
+            0
+          ],
+          [
+            1,
+            0,
+            10
+          ]
+        ]
+      },
+      "3": {
+        "eligible_dialogues": 1829,
+        "coverage": 1.0,
+        "distribution": {
+          "low": 723,
+          "medium": 1061,
+          "high": 45
+        },
+        "agreement_with_3_among_eligible": 1.0,
+        "same_dialogues_transition_from_3": [
+          [
+            119,
+            0,
+            0
+          ],
+          [
+            0,
+            249,
+            0
+          ],
+          [
+            0,
+            0,
+            11
+          ]
+        ]
+      },
+      "5": {
+        "eligible_dialogues": 1829,
+        "coverage": 1.0,
+        "distribution": {
+          "low": 661,
+          "medium": 1123,
+          "high": 45
+        },
+        "agreement_with_3_among_eligible": 0.949699289229087,
+        "same_dialogues_transition_from_3": [
+          [
+            101,
+            18,
+            0
+          ],
+          [
+            0,
+            249,
+            0
+          ],
+          [
+            0,
+            0,
+            11
+          ]
+        ]
+      },
+      "8": {
+        "eligible_dialogues": 1031,
+        "coverage": 0.5636960087479497,
+        "distribution": {
+          "low": 315,
+          "medium": 687,
+          "high": 29
+        },
+        "agreement_with_3_among_eligible": 0.915615906886518,
+        "same_dialogues_transition_from_3": [
+          [
+            92,
+            27,
+            0
+          ],
+          [
+            6,
+            243,
+            0
+          ],
+          [
+            1,
+            0,
+            10
+          ]
+        ]
+      },
+      "10": {
+        "eligible_dialogues": 379,
+        "coverage": 0.2072170585019136,
+        "distribution": {
+          "low": 102,
+          "medium": 267,
+          "high": 10
+        },
+        "agreement_with_3_among_eligible": 0.8891820580474934,
+        "same_dialogues_transition_from_3": [
+          [
+            90,
+            29,
+            0
+          ],
+          [
+            12,
+            237,
+            0
+          ],
+          [
+            0,
+            1,
+            10
+          ]
+        ]
+      }
+    },
+    "paired_10_turn_dialogues": 379,
+    "first_3_vs_complete": {
+      "n": 1829,
+      "agreement": 0.9272826681246583,
+      "transition_matrix": [
+        [
+          617,
+          105,
+          1
+        ],
+        [
+          23,
+          1036,
+          2
+        ],
+        [
+          1,
+          1,
+          43
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,1345 @@
+{
+  "seed": 42,
+  "class_order": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "conversations_by_split": {
+    "audit": 100,
+    "validation": 200,
+    "train": 1529
+  },
+  "training_labels_by_window": {
+    "1": {
+      "negative": 61,
+      "neutral": 89,
+      "positive": 0
+    },
+    "2": {
+      "negative": 93,
+      "neutral": 57,
+      "positive": 0
+    },
+    "3": {
+      "negative": 953,
+      "neutral": 575,
+      "positive": 1
+    },
+    "4": {
+      "negative": 0,
+      "neutral": 0,
+      "positive": 0
+    },
+    "5": {
+      "negative": 0,
+      "neutral": 1,
+      "positive": 0
+    },
+    "6": {
+      "negative": 22,
+      "neutral": 7,
+      "positive": 0
+    },
+    "7": {
+      "negative": 20,
+      "neutral": 9,
+      "positive": 2
+    },
+    "8": {
+      "negative": 28,
+      "neutral": 12,
+      "positive": 36
+    },
+    "9": {
+      "negative": 19,
+      "neutral": 4,
+      "positive": 3
+    },
+    "10": {
+      "negative": 17,
+      "neutral": 9,
+      "positive": 0
+    }
+  },
+  "development_review": {
+    "source": "Separate language-model annotations without human verification",
+    "training_n8": {
+      "negative": 5,
+      "neutral": 0,
+      "positive": 35
+    },
+    "validation_n8": {
+      "negative": 24,
+      "neutral": 3,
+      "positive": 11
+    },
+    "validation_n8_metrics": {
+      "selected": {
+        "n": 38,
+        "macro_f1": 0.7595959595959596,
+        "accuracy": 0.8421052631578947,
+        "per_class": {
+          "negative": {
+            "precision": 1.0,
+            "recall": 0.875,
+            "f1": 0.9333333333333333,
+            "support": 24
+          },
+          "neutral": {
+            "precision": 0.375,
+            "recall": 1.0,
+            "f1": 0.5454545454545454,
+            "support": 3
+          },
+          "positive": {
+            "precision": 0.8888888888888888,
+            "recall": 0.7272727272727273,
+            "f1": 0.8,
+            "support": 11
+          }
+        },
+        "confusion_matrix": [
+          [
+            21,
+            2,
+            1
+          ],
+          [
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            3,
+            8
+          ]
+        ]
+      },
+      "errors": [
+        {
+          "conversation_id": "578141095110436ea30423700b72ede5",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "6a55ddd07e0b49f193ec5bbb187e581f",
+          "reference": "positive",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "764566463dd94b1ea0ef50a9b5d913eb",
+          "reference": "negative",
+          "prediction": "positive"
+        },
+        {
+          "conversation_id": "ec121b3150bd46dd849610fbe17315e3",
+          "reference": "positive",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "f6229544b8a4479ebf039d72f4b7ad06",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "f8c07649fbf649d981b59664e97e9a40",
+          "reference": "positive",
+          "prediction": "neutral"
+        }
+      ],
+      "qwen": {
+        "n": 38,
+        "macro_f1": 0.5792936623125302,
+        "accuracy": 0.7105263157894737,
+        "per_class": {
+          "negative": {
+            "precision": 0.7586206896551724,
+            "recall": 0.9166666666666666,
+            "f1": 0.8301886792452831,
+            "support": 24
+          },
+          "neutral": {
+            "precision": 0.42857142857142855,
+            "recall": 1.0,
+            "f1": 0.6,
+            "support": 3
+          },
+          "positive": {
+            "precision": 1.0,
+            "recall": 0.18181818181818182,
+            "f1": 0.3076923076923077,
+            "support": 11
+          }
+        },
+        "confusion_matrix": [
+          [
+            22,
+            2,
+            0
+          ],
+          [
+            0,
+            3,
+            0
+          ],
+          [
+            7,
+            2,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  "validation_label_source": "Pinned Qwen3 with separate language-model annotations at n=8",
+  "audit_label_source": "Independent language-model annotations without human verification",
+  "selected_model": "word_last_tfidf",
+  "validation_candidates": {
+    "majority": {
+      "n": 498,
+      "macro_f1": 0.27001194743130225,
+      "accuracy": 0.6807228915662651,
+      "per_class": {
+        "negative": {
+          "precision": 0.6807228915662651,
+          "recall": 1.0,
+          "f1": 0.8100358422939068,
+          "support": 339
+        },
+        "neutral": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 146
+        },
+        "positive": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 13
+        }
+      },
+      "confusion_matrix": [
+        [
+          339,
+          0,
+          0
+        ],
+        [
+          146,
+          0,
+          0
+        ],
+        [
+          13,
+          0,
+          0
+        ]
+      ]
+    },
+    "word_tfidf": {
+      "n": 498,
+      "macro_f1": 0.6744286714211526,
+      "accuracy": 0.8473895582329317,
+      "per_class": {
+        "negative": {
+          "precision": 0.9141104294478528,
+          "recall": 0.8790560471976401,
+          "f1": 0.8962406015037594,
+          "support": 339
+        },
+        "neutral": {
+          "precision": 0.7972972972972973,
+          "recall": 0.8082191780821918,
+          "f1": 0.8027210884353742,
+          "support": 146
+        },
+        "positive": {
+          "precision": 0.25,
+          "recall": 0.46153846153846156,
+          "f1": 0.32432432432432434,
+          "support": 13
+        }
+      },
+      "confusion_matrix": [
+        [
+          298,
+          25,
+          16
+        ],
+        [
+          26,
+          118,
+          2
+        ],
+        [
+          2,
+          5,
+          6
+        ]
+      ]
+    },
+    "word_char_tfidf": {
+      "n": 498,
+      "macro_f1": 0.6944619132077744,
+      "accuracy": 0.8614457831325302,
+      "per_class": {
+        "negative": {
+          "precision": 0.918429003021148,
+          "recall": 0.8967551622418879,
+          "f1": 0.9074626865671642,
+          "support": 339
+        },
+        "neutral": {
+          "precision": 0.8095238095238095,
+          "recall": 0.815068493150685,
+          "f1": 0.8122866894197952,
+          "support": 146
+        },
+        "positive": {
+          "precision": 0.3,
+          "recall": 0.46153846153846156,
+          "f1": 0.36363636363636365,
+          "support": 13
+        }
+      },
+      "confusion_matrix": [
+        [
+          304,
+          23,
+          12
+        ],
+        [
+          25,
+          119,
+          2
+        ],
+        [
+          2,
+          5,
+          6
+        ]
+      ]
+    },
+    "word_last_tfidf": {
+      "n": 498,
+      "macro_f1": 0.7340596627083661,
+      "accuracy": 0.8493975903614458,
+      "per_class": {
+        "negative": {
+          "precision": 0.9272151898734177,
+          "recall": 0.8643067846607669,
+          "f1": 0.8946564885496183,
+          "support": 339
+        },
+        "neutral": {
+          "precision": 0.7692307692307693,
+          "recall": 0.821917808219178,
+          "f1": 0.7947019867549668,
+          "support": 146
+        },
+        "positive": {
+          "precision": 0.38461538461538464,
+          "recall": 0.7692307692307693,
+          "f1": 0.5128205128205128,
+          "support": 13
+        }
+      },
+      "confusion_matrix": [
+        [
+          293,
+          33,
+          13
+        ],
+        [
+          23,
+          120,
+          3
+        ],
+        [
+          0,
+          3,
+          10
+        ]
+      ]
+    }
+  },
+  "independent_ai_audit_by_window": {
+    "3": {
+      "selected": {
+        "n": 100,
+        "macro_f1": 0.5688249400479616,
+        "accuracy": 0.87,
+        "per_class": {
+          "negative": {
+            "precision": 0.9692307692307692,
+            "recall": 0.8513513513513513,
+            "f1": 0.9064748201438849,
+            "support": 74
+          },
+          "neutral": {
+            "precision": 0.6857142857142857,
+            "recall": 0.96,
+            "f1": 0.8,
+            "support": 25
+          },
+          "positive": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 1
+          }
+        },
+        "confusion_matrix": [
+          [
+            63,
+            11,
+            0
+          ],
+          [
+            1,
+            24,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ]
+      },
+      "errors": [
+        {
+          "conversation_id": "1521909b09bb43cab08bc96b903ee015",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "25fa69051fdc45598414ff0f9f70202a",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "2a28e83aaaca4ec9bdcf32df152685b9",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "3455d99641484e09b9b6a20125bb2978",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "61b02a6efcdf425a869eb698271dd633",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "70e49a3000ed475c81f9b3116f8ef84d",
+          "reference": "neutral",
+          "prediction": "negative"
+        },
+        {
+          "conversation_id": "70eb45996c9b4ac9a2dd07d1bf54aa86",
+          "reference": "positive",
+          "prediction": "negative"
+        },
+        {
+          "conversation_id": "7e5981e2867d46cf9b966096cb0c4f06",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "85db9dbd9a3448a29ee38422e9a6a93c",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "86cd533bb5ee4571ab42cddf950ea861",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "9880e89edf5d4f409d00b5004dec008d",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "d76b8f5d7be64ad584dad8099c358912",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "fc8f32d48b6e4b348bde6a3190fd4b55",
+          "reference": "negative",
+          "prediction": "neutral"
+        }
+      ],
+      "qwen": {
+        "n": 100,
+        "macro_f1": 0.5567129629629629,
+        "accuracy": 0.85,
+        "per_class": {
+          "negative": {
+            "precision": 0.9836065573770492,
+            "recall": 0.8108108108108109,
+            "f1": 0.8888888888888888,
+            "support": 74
+          },
+          "neutral": {
+            "precision": 0.6410256410256411,
+            "recall": 1.0,
+            "f1": 0.78125,
+            "support": 25
+          },
+          "positive": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 1
+          }
+        },
+        "confusion_matrix": [
+          [
+            60,
+            14,
+            0
+          ],
+          [
+            0,
+            25,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ]
+      },
+      "majority": {
+        "n": 100,
+        "macro_f1": 0.2835249042145594,
+        "accuracy": 0.74,
+        "per_class": {
+          "negative": {
+            "precision": 0.74,
+            "recall": 1.0,
+            "f1": 0.8505747126436781,
+            "support": 74
+          },
+          "neutral": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 25
+          },
+          "positive": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 1
+          }
+        },
+        "confusion_matrix": [
+          [
+            74,
+            0,
+            0
+          ],
+          [
+            25,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "8": {
+      "selected": {
+        "n": 32,
+        "macro_f1": 0.8470904490828589,
+        "accuracy": 0.875,
+        "per_class": {
+          "negative": {
+            "precision": 1.0,
+            "recall": 0.9375,
+            "f1": 0.967741935483871,
+            "support": 16
+          },
+          "neutral": {
+            "precision": 0.6,
+            "recall": 1.0,
+            "f1": 0.75,
+            "support": 6
+          },
+          "positive": {
+            "precision": 1.0,
+            "recall": 0.7,
+            "f1": 0.8235294117647058,
+            "support": 10
+          }
+        },
+        "confusion_matrix": [
+          [
+            15,
+            1,
+            0
+          ],
+          [
+            0,
+            6,
+            0
+          ],
+          [
+            0,
+            3,
+            7
+          ]
+        ]
+      },
+      "errors": [
+        {
+          "conversation_id": "19b3e0f0461549a1897d6ce4d9a8a787",
+          "reference": "positive",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "25fa69051fdc45598414ff0f9f70202a",
+          "reference": "negative",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "2d37ec684a38402f97b201a537a05656",
+          "reference": "positive",
+          "prediction": "neutral"
+        },
+        {
+          "conversation_id": "7e69251582634cb3911cabb36b6457b7",
+          "reference": "positive",
+          "prediction": "neutral"
+        }
+      ],
+      "qwen": {
+        "n": 32,
+        "macro_f1": 0.6802296802296803,
+        "accuracy": 0.75,
+        "per_class": {
+          "negative": {
+            "precision": 0.7619047619047619,
+            "recall": 1.0,
+            "f1": 0.8648648648648649,
+            "support": 16
+          },
+          "neutral": {
+            "precision": 0.625,
+            "recall": 0.8333333333333334,
+            "f1": 0.7142857142857143,
+            "support": 6
+          },
+          "positive": {
+            "precision": 1.0,
+            "recall": 0.3,
+            "f1": 0.46153846153846156,
+            "support": 10
+          }
+        },
+        "confusion_matrix": [
+          [
+            16,
+            0,
+            0
+          ],
+          [
+            1,
+            5,
+            0
+          ],
+          [
+            4,
+            3,
+            3
+          ]
+        ]
+      },
+      "majority": {
+        "n": 32,
+        "macro_f1": 0.2222222222222222,
+        "accuracy": 0.5,
+        "per_class": {
+          "negative": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666,
+            "support": 16
+          },
+          "neutral": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 6
+          },
+          "positive": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 10
+          }
+        },
+        "confusion_matrix": [
+          [
+            16,
+            0,
+            0
+          ],
+          [
+            6,
+            0,
+            0
+          ],
+          [
+            10,
+            0,
+            0
+          ]
+        ]
+      }
+    }
+  },
+  "prefix_analysis": {
+    "matched_validation_dialogues": 20,
+    "n10_cohort_dialogues": 379,
+    "windows": {
+      "1": {
+        "eligible_dialogues": 1829,
+        "coverage": 1.0,
+        "model_distribution_all_eligible": {
+          "negative": 727,
+          "neutral": 1102,
+          "positive": 0
+        },
+        "model_distribution_n10_cohort": {
+          "negative": 153,
+          "neutral": 226,
+          "positive": 0
+        },
+        "model_transitions_from_n3_on_n10_cohort": [
+          [
+            146,
+            105,
+            0
+          ],
+          [
+            7,
+            121,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "agreement_with_n3_all_eligible": 0.7424822307271733,
+        "validation_qwen_distribution": {
+          "negative": 30,
+          "neutral": 30,
+          "positive": 0
+        },
+        "validation_vs_qwen": {
+          "n": 60,
+          "macro_f1": 0.5666388811706956,
+          "accuracy": 0.85,
+          "per_class": {
+            "negative": {
+              "precision": 0.8387096774193549,
+              "recall": 0.8666666666666667,
+              "f1": 0.8524590163934426,
+              "support": 30
+            },
+            "neutral": {
+              "precision": 0.8620689655172413,
+              "recall": 0.8333333333333334,
+              "f1": 0.847457627118644,
+              "support": 30
+            },
+            "positive": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            }
+          },
+          "confusion_matrix": [
+            [
+              26,
+              4,
+              0
+            ],
+            [
+              5,
+              25,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "matched_validation_qwen_distribution": {
+          "negative": 12,
+          "neutral": 8,
+          "positive": 0
+        },
+        "matched_validation_model_distribution": {
+          "negative": 13,
+          "neutral": 7,
+          "positive": 0
+        }
+      },
+      "2": {
+        "eligible_dialogues": 1829,
+        "coverage": 1.0,
+        "model_distribution_all_eligible": {
+          "negative": 1153,
+          "neutral": 675,
+          "positive": 1
+        },
+        "model_distribution_n10_cohort": {
+          "negative": 250,
+          "neutral": 129,
+          "positive": 0
+        },
+        "model_transitions_from_n3_on_n10_cohort": [
+          [
+            232,
+            19,
+            0
+          ],
+          [
+            18,
+            110,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "agreement_with_n3_all_eligible": 0.9158009841443412,
+        "validation_qwen_distribution": {
+          "negative": 42,
+          "neutral": 18,
+          "positive": 0
+        },
+        "validation_vs_qwen": {
+          "n": 60,
+          "macro_f1": 0.5605658709106985,
+          "accuracy": 0.8833333333333333,
+          "per_class": {
+            "negative": {
+              "precision": 0.8571428571428571,
+              "recall": 1.0,
+              "f1": 0.9230769230769231,
+              "support": 42
+            },
+            "neutral": {
+              "precision": 1.0,
+              "recall": 0.6111111111111112,
+              "f1": 0.7586206896551724,
+              "support": 18
+            },
+            "positive": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            }
+          },
+          "confusion_matrix": [
+            [
+              42,
+              0,
+              0
+            ],
+            [
+              7,
+              11,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "matched_validation_qwen_distribution": {
+          "negative": 15,
+          "neutral": 5,
+          "positive": 0
+        },
+        "matched_validation_model_distribution": {
+          "negative": 19,
+          "neutral": 1,
+          "positive": 0
+        }
+      },
+      "3": {
+        "eligible_dialogues": 1829,
+        "coverage": 1.0,
+        "model_distribution_all_eligible": {
+          "negative": 1137,
+          "neutral": 691,
+          "positive": 1
+        },
+        "model_distribution_n10_cohort": {
+          "negative": 251,
+          "neutral": 128,
+          "positive": 0
+        },
+        "model_transitions_from_n3_on_n10_cohort": [
+          [
+            251,
+            0,
+            0
+          ],
+          [
+            0,
+            128,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "agreement_with_n3_all_eligible": 1.0,
+        "validation_qwen_distribution": {
+          "negative": 136,
+          "neutral": 64,
+          "positive": 0
+        },
+        "validation_vs_qwen": {
+          "n": 200,
+          "macro_f1": 0.5878178592548787,
+          "accuracy": 0.895,
+          "per_class": {
+            "negative": {
+              "precision": 0.9389312977099237,
+              "recall": 0.9044117647058824,
+              "f1": 0.9213483146067416,
+              "support": 136
+            },
+            "neutral": {
+              "precision": 0.8115942028985508,
+              "recall": 0.875,
+              "f1": 0.8421052631578947,
+              "support": 64
+            },
+            "positive": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            }
+          },
+          "confusion_matrix": [
+            [
+              123,
+              13,
+              0
+            ],
+            [
+              8,
+              56,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "matched_validation_qwen_distribution": {
+          "negative": 18,
+          "neutral": 2,
+          "positive": 0
+        },
+        "matched_validation_model_distribution": {
+          "negative": 18,
+          "neutral": 2,
+          "positive": 0
+        }
+      },
+      "4": {
+        "eligible_dialogues": 1829,
+        "coverage": 1.0,
+        "model_distribution_all_eligible": {
+          "negative": 1110,
+          "neutral": 710,
+          "positive": 9
+        },
+        "model_distribution_n10_cohort": {
+          "negative": 244,
+          "neutral": 135,
+          "positive": 0
+        },
+        "model_transitions_from_n3_on_n10_cohort": [
+          [
+            231,
+            20,
+            0
+          ],
+          [
+            13,
+            115,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "agreement_with_n3_all_eligible": 0.9141607435757244,
+        "validation_qwen_distribution": {
+          "negative": 46,
+          "neutral": 14,
+          "positive": 0
+        },
+        "validation_vs_qwen": {
+          "n": 60,
+          "macro_f1": 0.5530303030303031,
+          "accuracy": 0.8666666666666667,
+          "per_class": {
+            "negative": {
+              "precision": 0.9523809523809523,
+              "recall": 0.8695652173913043,
+              "f1": 0.9090909090909091,
+              "support": 46
+            },
+            "neutral": {
+              "precision": 0.6666666666666666,
+              "recall": 0.8571428571428571,
+              "f1": 0.75,
+              "support": 14
+            },
+            "positive": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            }
+          },
+          "confusion_matrix": [
+            [
+              40,
+              6,
+              0
+            ],
+            [
+              2,
+              12,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "matched_validation_qwen_distribution": {
+          "negative": 18,
+          "neutral": 2,
+          "positive": 0
+        },
+        "matched_validation_model_distribution": {
+          "negative": 16,
+          "neutral": 4,
+          "positive": 0
+        }
+      },
+      "6": {
+        "eligible_dialogues": 1822,
+        "coverage": 0.996172772006561,
+        "model_distribution_all_eligible": {
+          "negative": 947,
+          "neutral": 623,
+          "positive": 252
+        },
+        "model_distribution_n10_cohort": {
+          "negative": 239,
+          "neutral": 131,
+          "positive": 9
+        },
+        "model_transitions_from_n3_on_n10_cohort": [
+          [
+            222,
+            24,
+            5
+          ],
+          [
+            17,
+            107,
+            4
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "agreement_with_n3_all_eligible": 0.7848518111964874,
+        "validation_qwen_distribution": {
+          "negative": 45,
+          "neutral": 14,
+          "positive": 1
+        },
+        "validation_vs_qwen": {
+          "n": 60,
+          "macro_f1": 0.5382264957264957,
+          "accuracy": 0.6833333333333333,
+          "per_class": {
+            "negative": {
+              "precision": 0.9666666666666667,
+              "recall": 0.6444444444444445,
+              "f1": 0.7733333333333333,
+              "support": 45
+            },
+            "neutral": {
+              "precision": 0.6111111111111112,
+              "recall": 0.7857142857142857,
+              "f1": 0.6875,
+              "support": 14
+            },
+            "positive": {
+              "precision": 0.08333333333333333,
+              "recall": 1.0,
+              "f1": 0.15384615384615385,
+              "support": 1
+            }
+          },
+          "confusion_matrix": [
+            [
+              29,
+              7,
+              9
+            ],
+            [
+              1,
+              11,
+              2
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "matched_validation_qwen_distribution": {
+          "negative": 18,
+          "neutral": 2,
+          "positive": 0
+        },
+        "matched_validation_model_distribution": {
+          "negative": 15,
+          "neutral": 5,
+          "positive": 0
+        }
+      },
+      "8": {
+        "eligible_dialogues": 1031,
+        "coverage": 0.5636960087479497,
+        "model_distribution_all_eligible": {
+          "negative": 449,
+          "neutral": 299,
+          "positive": 283
+        },
+        "model_distribution_n10_cohort": {
+          "negative": 204,
+          "neutral": 139,
+          "positive": 36
+        },
+        "model_transitions_from_n3_on_n10_cohort": [
+          [
+            187,
+            32,
+            32
+          ],
+          [
+            17,
+            107,
+            4
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "agreement_with_n3_all_eligible": 0.6508244422890398,
+        "validation_qwen_distribution": {
+          "negative": 29,
+          "neutral": 7,
+          "positive": 2
+        },
+        "validation_vs_qwen": {
+          "n": 38,
+          "macro_f1": 0.6545454545454547,
+          "accuracy": 0.7368421052631579,
+          "per_class": {
+            "negative": {
+              "precision": 0.9523809523809523,
+              "recall": 0.6896551724137931,
+              "f1": 0.8,
+              "support": 29
+            },
+            "neutral": {
+              "precision": 0.75,
+              "recall": 0.8571428571428571,
+              "f1": 0.8,
+              "support": 7
+            },
+            "positive": {
+              "precision": 0.2222222222222222,
+              "recall": 1.0,
+              "f1": 0.36363636363636365,
+              "support": 2
+            }
+          },
+          "confusion_matrix": [
+            [
+              20,
+              2,
+              7
+            ],
+            [
+              1,
+              6,
+              0
+            ],
+            [
+              0,
+              0,
+              2
+            ]
+          ]
+        },
+        "matched_validation_qwen_distribution": {
+          "negative": 17,
+          "neutral": 3,
+          "positive": 0
+        },
+        "matched_validation_model_distribution": {
+          "negative": 14,
+          "neutral": 4,
+          "positive": 2
+        }
+      },
+      "10": {
+        "eligible_dialogues": 379,
+        "coverage": 0.2072170585019136,
+        "model_distribution_all_eligible": {
+          "negative": 151,
+          "neutral": 93,
+          "positive": 135
+        },
+        "model_distribution_n10_cohort": {
+          "negative": 151,
+          "neutral": 93,
+          "positive": 135
+        },
+        "model_transitions_from_n3_on_n10_cohort": [
+          [
+            138,
+            14,
+            99
+          ],
+          [
+            13,
+            79,
+            36
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "agreement_with_n3_all_eligible": 0.5725593667546174,
+        "validation_qwen_distribution": {
+          "negative": 16,
+          "neutral": 3,
+          "positive": 1
+        },
+        "validation_vs_qwen": {
+          "n": 20,
+          "macro_f1": 0.619047619047619,
+          "accuracy": 0.75,
+          "per_class": {
+            "negative": {
+              "precision": 1.0,
+              "recall": 0.75,
+              "f1": 0.8571428571428571,
+              "support": 16
+            },
+            "neutral": {
+              "precision": 0.6666666666666666,
+              "recall": 0.6666666666666666,
+              "f1": 0.6666666666666666,
+              "support": 3
+            },
+            "positive": {
+              "precision": 0.2,
+              "recall": 1.0,
+              "f1": 0.3333333333333333,
+              "support": 1
+            }
+          },
+          "confusion_matrix": [
+            [
+              12,
+              1,
+              3
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "matched_validation_qwen_distribution": {
+          "negative": 16,
+          "neutral": 3,
+          "positive": 1
+        },
+        "matched_validation_model_distribution": {
+          "negative": 12,
+          "neutral": 3,
+          "positive": 5
+        }
+      }
+    }
+  }
+}
