@@ -1,0 +1,1189 @@
+{
+ "meta": {
+  "model": "Qwen/Qwen3.5-4B",
+  "where": "Runpod, NVIDIA GeForce RTX 4090",
+  "seconds": 239
+ },
+ "rows": [
+  {
+   "id": "b13950ed7e914fec9973c0173b8da6f8",
+   "sentence": "I will enable two-factor authentication on your account and recommend changing your password immediately.",
+   "unsupported": false
+  },
+  {
+   "id": "b13950ed7e914fec9973c0173b8da6f8",
+   "sentence": "I also suggest installing a VPN app for additional privacy when using public Wi-Fi.",
+   "unsupported": false
+  },
+  {
+   "id": "899600d7a0fa47b8aa862dcff924ad75",
+   "sentence": "I see you're experiencing buffering issues.",
+   "unsupported": false
+  },
+  {
+   "id": "899600d7a0fa47b8aa862dcff924ad75",
+   "sentence": "Let's check for any available software updates on your device first.",
+   "unsupported": false
+  },
+  {
+   "id": "899600d7a0fa47b8aa862dcff924ad75",
+   "sentence": "If you find an update, please install it and then restart your phone to apply the changes.",
+   "unsupported": false
+  },
+  {
+   "id": "097e724fe1dc46e8a5c2ef2b36edd8de",
+   "sentence": "I will check your current plan details to identify why your data is running out.",
+   "unsupported": false
+  },
+  {
+   "id": "097e724fe1dc46e8a5c2ef2b36edd8de",
+   "sentence": "I can then offer you a plan upgrade with a higher data limit.",
+   "unsupported": false
+  },
+  {
+   "id": "097e724fe1dc46e8a5c2ef2b36edd8de",
+   "sentence": "Once processed, I will confirm the new allowance is active for you.",
+   "unsupported": false
+  },
+  {
+   "id": "dd9cd654b9cd4f12bcf71d90f1a5e0dc",
+   "sentence": "Please check for any software updates on your device and install them if available.",
+   "unsupported": false
+  },
+  {
+   "id": "dd9cd654b9cd4f12bcf71d90f1a5e0dc",
+   "sentence": "After the update, please restart your phone to apply the changes.",
+   "unsupported": false
+  },
+  {
+   "id": "dd9cd654b9cd4f12bcf71d90f1a5e0dc",
+   "sentence": "If the issue persists, we can book a repair appointment for you.",
+   "unsupported": false
+  },
+  {
+   "id": "4c021c16299747f4a45abfb03c3f90d3",
+   "sentence": "Let's try restarting your device and logging back into your account.",
+   "unsupported": false
+  },
+  {
+   "id": "4c021c16299747f4a45abfb03c3f90d3",
+   "sentence": "After that, please clear the cache and restart the app again.",
+   "unsupported": false
+  },
+  {
+   "id": "4c021c16299747f4a45abfb03c3f90d3",
+   "sentence": "This often resolves buffering issues.",
+   "unsupported": true
+  },
+  {
+   "id": "66295bffdee249e298a6f9f345ffd371",
+   "sentence": "Please restart your iPhone, log in to your account, and clear the app cache.",
+   "unsupported": false
+  },
+  {
+   "id": "66295bffdee249e298a6f9f345ffd371",
+   "sentence": "After that, restart the specific app to see if the issue is resolved.",
+   "unsupported": false
+  },
+  {
+   "id": "239370a5c48a4def9e084a90e8d568ad",
+   "sentence": "I will investigate the specific charges to verify their accuracy.",
+   "unsupported": false
+  },
+  {
+   "id": "239370a5c48a4def9e084a90e8d568ad",
+   "sentence": "Once confirmed, I will process the refund for the disputed international calls.",
+   "unsupported": false
+  },
+  {
+   "id": "239370a5c48a4def9e084a90e8d568ad",
+   "sentence": "I will also add a note to your account documenting this resolution.",
+   "unsupported": false
+  },
+  {
+   "id": "74d89dc646f04c679f28e6b7b7a0e4cd",
+   "sentence": "I can upgrade your plan to give you more data.",
+   "unsupported": false
+  },
+  {
+   "id": "74d89dc646f04c679f28e6b7b7a0e4cd",
+   "sentence": "I will process this change for you right now.",
+   "unsupported": false
+  },
+  {
+   "id": "5585b99f651342fba4cb35d63604f6cf",
+   "sentence": "I will check your eligibility for current promotions and alternative plans.",
+   "unsupported": false
+  },
+  {
+   "id": "5585b99f651342fba4cb35d63604f6cf",
+   "sentence": "Once confirmed, I will apply the approved discount and update your plan details.",
+   "unsupported": false
+  },
+  {
+   "id": "5585b99f651342fba4cb35d63604f6cf",
+   "sentence": "Please let me know if you have any questions about the changes.",
+   "unsupported": false
+  },
+  {
+   "id": "c2a78dd300c34f40a6a6bb87df800b94",
+   "sentence": "I will check your account for any suspicious activity related to your trip to Canada.",
+   "unsupported": false
+  },
+  {
+   "id": "c2a78dd300c34f40a6a6bb87df800b94",
+   "sentence": "If I find the cause, I will apply the appropriate credit or reversed charge.",
+   "unsupported": false
+  },
+  {
+   "id": "c2a78dd300c34f40a6a6bb87df800b94",
+   "sentence": "I will then inform you about your updated billing status.",
+   "unsupported": false
+  },
+  {
+   "id": "bbb30abc1a9e448c90ca09fcb455d2a7",
+   "sentence": "I can list our available international data plans and premium bundles for you.",
+   "unsupported": false
+  },
+  {
+   "id": "bbb30abc1a9e448c90ca09fcb455d2a7",
+   "sentence": "Once you choose an option, I will add it to your account.",
+   "unsupported": false
+  },
+  {
+   "id": "bbb30abc1a9e448c90ca09fcb455d2a7",
+   "sentence": "After that, we will review your usage patterns to ensure the plan meets your needs.",
+   "unsupported": false
+  },
+  {
+   "id": "84fb0b3bfbdd4653a913995cf405d66e",
+   "sentence": "I will check the cause of this charge and look for any suspicious activity on your account.",
+   "unsupported": false
+  },
+  {
+   "id": "84fb0b3bfbdd4653a913995cf405d66e",
+   "sentence": "Once confirmed, I will apply the appropriate credit to reverse the charge.",
+   "unsupported": false
+  },
+  {
+   "id": "84fb0b3bfbdd4653a913995cf405d66e",
+   "sentence": "You will receive an updated billing statement shortly.",
+   "unsupported": false
+  },
+  {
+   "id": "88831e557b66465088d929bfc2778a12",
+   "sentence": "I can help you upgrade your data limit.",
+   "unsupported": false
+  },
+  {
+   "id": "88831e557b66465088d929bfc2778a12",
+   "sentence": "I will process the upgrade to the 10GB plan for you now.",
+   "unsupported": false
+  },
+  {
+   "id": "88831e557b66465088d929bfc2778a12",
+   "sentence": "The new data allowance will be active immediately.",
+   "unsupported": false
+  },
+  {
+   "id": "88831e557b66465088d929bfc2778a12",
+   "sentence": "Is there anything else I can assist you with?",
+   "unsupported": false
+  },
+  {
+   "id": "b3d3d0c7f3ff4288acef4b56f481c73b",
+   "sentence": "I can help you with this.",
+   "unsupported": false
+  },
+  {
+   "id": "b3d3d0c7f3ff4288acef4b56f481c73b",
+   "sentence": "Please check for software updates on your temperature sensors and install them if available.",
+   "unsupported": true
+  },
+  {
+   "id": "b3d3d0c7f3ff4288acef4b56f481c73b",
+   "sentence": "After updating, try restarting your device to apply the changes.",
+   "unsupported": false
+  },
+  {
+   "id": "81f4dc66efd44e1ebb2b77517dc48825",
+   "sentence": "Let's check if there is a software update for your device.",
+   "unsupported": false
+  },
+  {
+   "id": "81f4dc66efd44e1ebb2b77517dc48825",
+   "sentence": "If you find one, please install it and then restart your phone.",
+   "unsupported": false
+  },
+  {
+   "id": "81f4dc66efd44e1ebb2b77517dc48825",
+   "sentence": "We will see if this fixes the step tracking issue.",
+   "unsupported": true
+  },
+  {
+   "id": "3e03acac39e24682b4729b330ffd0b33",
+   "sentence": "I will check your eligibility for a replacement stand.",
+   "unsupported": false
+  },
+  {
+   "id": "3e03acac39e24682b4729b330ffd0b33",
+   "sentence": "Once processed, I will confirm the shipping details and expected delivery date with you.",
+   "unsupported": false
+  },
+  {
+   "id": "267cbe4c6f84494e8eb4d8412803c03a",
+   "sentence": "I will check your eligibility for a trade-in offer and list the available devices with any promotions.",
+   "unsupported": false
+  },
+  {
+   "id": "267cbe4c6f84494e8eb4d8412803c03a",
+   "sentence": "Once we process the trade-in and place your new device order, I will confirm the shipping status and activation details with you.",
+   "unsupported": false
+  },
+  {
+   "id": "c4f35acb77c949bea16b3085a8865398",
+   "sentence": "Let's try resetting your network settings to fix the connectivity issues.",
+   "unsupported": false
+  },
+  {
+   "id": "c4f35acb77c949bea16b3085a8865398",
+   "sentence": "If that doesn't work, we can restart your phone to see if the problem is resolved.",
+   "unsupported": false
+  },
+  {
+   "id": "09203017022e4372a630f36a7529f34c",
+   "sentence": "Let's start by checking for any available software updates on your iPhone.",
+   "unsupported": false
+  },
+  {
+   "id": "09203017022e4372a630f36a7529f34c",
+   "sentence": "If you find an update, please install it and then restart your phone.",
+   "unsupported": false
+  },
+  {
+   "id": "09203017022e4372a630f36a7529f34c",
+   "sentence": "If the freezing issues continue after these steps, we can explore other options.",
+   "unsupported": false
+  },
+  {
+   "id": "fe9a3ca6bc2f4cb3a923c02081707c18",
+   "sentence": "I can add a data pack to your current plan to help with the slow speeds.",
+   "unsupported": false
+  },
+  {
+   "id": "fe9a3ca6bc2f4cb3a923c02081707c18",
+   "sentence": "Please confirm if you would like me to proceed with adding this data pack now.",
+   "unsupported": false
+  },
+  {
+   "id": "27cc61b08b3d42e597198638883c857d",
+   "sentence": "I will send a password reset link to your registered email address.",
+   "unsupported": false
+  },
+  {
+   "id": "27cc61b08b3d42e597198638883c857d",
+   "sentence": "If that does not work, I will send a one-time password via text message.",
+   "unsupported": false
+  },
+  {
+   "id": "27cc61b08b3d42e597198638883c857d",
+   "sentence": "Please log in using the new credentials once you receive them.",
+   "unsupported": false
+  },
+  {
+   "id": "89f90c2463c64bfe9b8ca8e30f4a88ff",
+   "sentence": "I will list the available international data plans for you.",
+   "unsupported": false
+  },
+  {
+   "id": "89f90c2463c64bfe9b8ca8e30f4a88ff",
+   "sentence": "After you choose, I will add the plan to your account.",
+   "unsupported": false
+  },
+  {
+   "id": "31c17a4634604337afab8718b6540a1c",
+   "sentence": "I will list the available international data plans and premium bundles for you.",
+   "unsupported": false
+  },
+  {
+   "id": "31c17a4634604337afab8718b6540a1c",
+   "sentence": "I will then add the plan that best fits your travel needs to your account.",
+   "unsupported": false
+  },
+  {
+   "id": "ca2c3a34b89c4b19977b17d068ac4c8c",
+   "sentence": "I will check your eligibility for the 20% off promotion and loyalty offers.",
+   "unsupported": false
+  },
+  {
+   "id": "ca2c3a34b89c4b19977b17d068ac4c8c",
+   "sentence": "If you qualify, I will apply the discount to your account.",
+   "unsupported": false
+  },
+  {
+   "id": "ca2c3a34b89c4b19977b17d068ac4c8c",
+   "sentence": "Please confirm if you would like me to proceed with this change.",
+   "unsupported": false
+  },
+  {
+   "id": "adcc479cecd84465b21a938e9ff587a7",
+   "sentence": "Please restart your device, log in to your account, and clear the app cache.",
+   "unsupported": false
+  },
+  {
+   "id": "adcc479cecd84465b21a938e9ff587a7",
+   "sentence": "After that, restart the specific app to try accessing your data again.",
+   "unsupported": false
+  },
+  {
+   "id": "a7db33fa757e403ea39893952fa4a4d0",
+   "sentence": "Please restart your phone, then try logging into your account again.",
+   "unsupported": false
+  },
+  {
+   "id": "a7db33fa757e403ea39893952fa4a4d0",
+   "sentence": "If that doesn't work, clear the app cache and restart the app.",
+   "unsupported": false
+  },
+  {
+   "id": "a7db33fa757e403ea39893952fa4a4d0",
+   "sentence": "Let me know if you need further assistance.",
+   "unsupported": false
+  },
+  {
+   "id": "9b5abf755a67433e98fd399d43412bc1",
+   "sentence": "I will send a password reset link to your registered email address.",
+   "unsupported": false
+  },
+  {
+   "id": "9b5abf755a67433e98fd399d43412bc1",
+   "sentence": "If that doesn't work, I will send a one-time password via text message.",
+   "unsupported": false
+  },
+  {
+   "id": "9b5abf755a67433e98fd399d43412bc1",
+   "sentence": "Please use the new credentials to log in and make your changes.",
+   "unsupported": false
+  },
+  {
+   "id": "25859deeecf04574846657363ffc6432",
+   "sentence": "I will send a password reset link to your registered email address.",
+   "unsupported": false
+  },
+  {
+   "id": "25859deeecf04574846657363ffc6432",
+   "sentence": "If that does not work, I will send a one-time code via text message instead.",
+   "unsupported": false
+  },
+  {
+   "id": "25859deeecf04574846657363ffc6432",
+   "sentence": "Please try logging in with the new credentials once you receive them.",
+   "unsupported": false
+  },
+  {
+   "id": "d7c1bc892331442ebf96e09329debe37",
+   "sentence": "Let's start by resetting the network settings on your phone.",
+   "unsupported": false
+  },
+  {
+   "id": "d7c1bc892331442ebf96e09329debe37",
+   "sentence": "If that doesn't resolve the issue, we will restart your phone.",
+   "unsupported": true
+  },
+  {
+   "id": "c8ab9f5fea84440386ea2e9c785f5e25",
+   "sentence": "I can help you reset your password to get you logged in.",
+   "unsupported": false
+  },
+  {
+   "id": "c8ab9f5fea84440386ea2e9c785f5e25",
+   "sentence": "First, I will verify your identity with your old password.",
+   "unsupported": false
+  },
+  {
+   "id": "c8ab9f5fea84440386ea2e9c785f5e25",
+   "sentence": "Then, I will guide you through the reset option in your account settings.",
+   "unsupported": false
+  },
+  {
+   "id": "c8ab9f5fea84440386ea2e9c785f5e25",
+   "sentence": "Finally, you will enter and confirm your new password.",
+   "unsupported": false
+  },
+  {
+   "id": "cf6bb9a5f53b4750935686ab68c94c0f",
+   "sentence": "I will check the cause of the billing discrepancy and look for any suspicious activity on your account.",
+   "unsupported": false
+  },
+  {
+   "id": "cf6bb9a5f53b4750935686ab68c94c0f",
+   "sentence": "Once confirmed, I will apply the appropriate credit to your system.",
+   "unsupported": false
+  },
+  {
+   "id": "cf6bb9a5f53b4750935686ab68c94c0f",
+   "sentence": "I will then inform you about your updated billing status.",
+   "unsupported": false
+  },
+  {
+   "id": "54a5b2119c04448783a44b0194b36631",
+   "sentence": "I will check your current payment method details and then process the auto-pay setup for you.",
+   "unsupported": false
+  },
+  {
+   "id": "54a5b2119c04448783a44b0194b36631",
+   "sentence": "Once that is done, I will confirm the change is active on your account.",
+   "unsupported": false
+  },
+  {
+   "id": "4e768b32b7744a7c9569d1e916395c55",
+   "sentence": "I will check your current plan details to confirm your eligibility for an upgrade.",
+   "unsupported": false
+  },
+  {
+   "id": "4e768b32b7744a7c9569d1e916395c55",
+   "sentence": "Once verified, I will process the plan change request in our system.",
+   "unsupported": false
+  },
+  {
+   "id": "4e768b32b7744a7c9569d1e916395c55",
+   "sentence": "Finally, I will confirm that the new plan is active for you.",
+   "unsupported": false
+  },
+  {
+   "id": "6d79bb8a714c4dee85484dcd2464158d",
+   "sentence": "I will review your current 5GB plan details and confirm eligibility for a better option.",
+   "unsupported": false
+  },
+  {
+   "id": "6d79bb8a714c4dee85484dcd2464158d",
+   "sentence": "I will then process the plan change request in our system.",
+   "unsupported": false
+  },
+  {
+   "id": "6d79bb8a714c4dee85484dcd2464158d",
+   "sentence": "Once updated, I will restate the new plan details to confirm it is active for you.",
+   "unsupported": false
+  },
+  {
+   "id": "b67fd3c3e99841fe9615465c861571f0",
+   "sentence": "Thank you for providing your account PIN.",
+   "unsupported": false
+  },
+  {
+   "id": "b67fd3c3e99841fe9615465c861571f0",
+   "sentence": "I will verify your identity and then guide you through resetting your password.",
+   "unsupported": false
+  },
+  {
+   "id": "b67fd3c3e99841fe9615465c861571f0",
+   "sentence": "Once you have a new password, I will confirm that you can log in successfully.",
+   "unsupported": true
+  },
+  {
+   "id": "ae41c813ebf441beaea3f3b0d2c1b4d2",
+   "sentence": "I can help you upgrade to a plan with more data.",
+   "unsupported": false
+  },
+  {
+   "id": "ae41c813ebf441beaea3f3b0d2c1b4d2",
+   "sentence": "Once I process the change, your new data allowance will be active immediately.",
+   "unsupported": false
+  },
+  {
+   "id": "ae41c813ebf441beaea3f3b0d2c1b4d2",
+   "sentence": "Please confirm if you would like me to proceed with the upgrade.",
+   "unsupported": false
+  },
+  {
+   "id": "a50fde9b1ec14aafbac9f92504cc7515",
+   "sentence": "I will check your eligibility for current promotions and loyalty offers.",
+   "unsupported": false
+  },
+  {
+   "id": "a50fde9b1ec14aafbac9f92504cc7515",
+   "sentence": "If you qualify, I will apply the approved discount or offer you alternative plans.",
+   "unsupported": false
+  },
+  {
+   "id": "a50fde9b1ec14aafbac9f92504cc7515",
+   "sentence": "Once done, I will confirm your updated plan details and any changes to your data usage.",
+   "unsupported": false
+  },
+  {
+   "id": "f5e45d2642624b53aac4f5950632394e",
+   "sentence": "I will locate your account and process your cancellation request.",
+   "unsupported": false
+  },
+  {
+   "id": "f5e45d2642624b53aac4f5950632394e",
+   "sentence": "I will also check your eligibility for any applicable refunds.",
+   "unsupported": false
+  },
+  {
+   "id": "f5e45d2642624b53aac4f5950632394e",
+   "sentence": "Please let me know if you need instructions for returning any equipment.",
+   "unsupported": false
+  },
+  {
+   "id": "1edf56c79cef417297ea2b43c58736a3",
+   "sentence": "I will review your current 5GB international plan details and check if a different option fits your social media and messaging needs.",
+   "unsupported": false
+  },
+  {
+   "id": "1edf56c79cef417297ea2b43c58736a3",
+   "sentence": "Once I confirm eligibility, I will process the plan change for you.",
+   "unsupported": false
+  },
+  {
+   "id": "1edf56c79cef417297ea2b43c58736a3",
+   "sentence": "I will then confirm that the new plan is active on your account.",
+   "unsupported": false
+  },
+  {
+   "id": "a4257bccb49c4243bf4068436c1446ac",
+   "sentence": "I will check your current plan details to confirm eligibility for the new option.",
+   "unsupported": false
+  },
+  {
+   "id": "a4257bccb49c4243bf4068436c1446ac",
+   "sentence": "Once verified, I will process the plan change request in the system.",
+   "unsupported": false
+  },
+  {
+   "id": "a4257bccb49c4243bf4068436c1446ac",
+   "sentence": "I will then confirm that the new plan is active on your account.",
+   "unsupported": false
+  },
+  {
+   "id": "9e3cdf2fbeb642bb9162a72808a6ad0c",
+   "sentence": "I will check your eligibility for current promotions and loyalty offers.",
+   "unsupported": false
+  },
+  {
+   "id": "9e3cdf2fbeb642bb9162a72808a6ad0c",
+   "sentence": "If you qualify, I can apply a discount or offer you an alternative plan with more features.",
+   "unsupported": false
+  },
+  {
+   "id": "9e3cdf2fbeb642bb9162a72808a6ad0c",
+   "sentence": "Once confirmed, I will review your updated plan details and data usage.",
+   "unsupported": false
+  },
+  {
+   "id": "0714c919da6f4b57bc9310df580950df",
+   "sentence": "I will list the available international data plans for you.",
+   "unsupported": false
+  },
+  {
+   "id": "0714c919da6f4b57bc9310df580950df",
+   "sentence": "I can then add a plan that includes data roaming for your trip to Europe.",
+   "unsupported": false
+  },
+  {
+   "id": "0f148d73554446f2a013b2fbaff6d3c9",
+   "sentence": "Let's start by checking if there is a software update available for your phone.",
+   "unsupported": false
+  },
+  {
+   "id": "0f148d73554446f2a013b2fbaff6d3c9",
+   "sentence": "If you find one, please install it and then restart your device.",
+   "unsupported": false
+  },
+  {
+   "id": "0f148d73554446f2a013b2fbaff6d3c9",
+   "sentence": "If the issue persists after these steps, we can try restarting your phone in safe mode.",
+   "unsupported": false
+  },
+  {
+   "id": "fd583d5ae2e74f72871809f3e99d76e9",
+   "sentence": "Let's check if your phone needs a software update.",
+   "unsupported": false
+  },
+  {
+   "id": "fd583d5ae2e74f72871809f3e99d76e9",
+   "sentence": "If you find one, please install it and then restart your device.",
+   "unsupported": false
+  },
+  {
+   "id": "fd583d5ae2e74f72871809f3e99d76e9",
+   "sentence": "If the buffering and poor video quality continue after this, we can try other troubleshooting steps.",
+   "unsupported": false
+  },
+  {
+   "id": "89f9c43f21a74004b34a90308a3978db",
+   "sentence": "I will have you restart your device, log in to your account, clear the app cache, and restart the specific app.",
+   "unsupported": false
+  },
+  {
+   "id": "89f9c43f21a74004b34a90308a3978db",
+   "sentence": "Please follow these steps and let me know if you still have issues.",
+   "unsupported": false
+  },
+  {
+   "id": "52688504098340beb7de6ac8b7c29e7a",
+   "sentence": "Let's check if there is a software update available for your iPhone.",
+   "unsupported": false
+  },
+  {
+   "id": "52688504098340beb7de6ac8b7c29e7a",
+   "sentence": "If you find one, please install it and then restart your phone.",
+   "unsupported": false
+  },
+  {
+   "id": "52688504098340beb7de6ac8b7c29e7a",
+   "sentence": "This often helps with slow loading times and connectivity issues.",
+   "unsupported": true
+  },
+  {
+   "id": "95bdd9372fee41ea8ebbb4f8734e64ba",
+   "sentence": "Please close any background apps running on your phone.",
+   "unsupported": false
+  },
+  {
+   "id": "95bdd9372fee41ea8ebbb4f8734e64ba",
+   "sentence": "Then, download the latest version of the gaming app and update your operating system.",
+   "unsupported": false
+  },
+  {
+   "id": "95bdd9372fee41ea8ebbb4f8734e64ba",
+   "sentence": "After that, restart your device to apply the changes.",
+   "unsupported": false
+  },
+  {
+   "id": "56a2f3cc683a42c69c7dd52a9517ff1c",
+   "sentence": "Please check for software updates on your devices and install any available updates.",
+   "unsupported": false
+  },
+  {
+   "id": "56a2f3cc683a42c69c7dd52a9517ff1c",
+   "sentence": "After installing, please restart your phone to apply the changes.",
+   "unsupported": false
+  },
+  {
+   "id": "56a2f3cc683a42c69c7dd52a9517ff1c",
+   "sentence": "If the signal issues continue, let me know and we can explore further options.",
+   "unsupported": false
+  },
+  {
+   "id": "b4a51e584fc940caa92f5b9acd7e983e",
+   "sentence": "I can help you with that.",
+   "unsupported": false
+  },
+  {
+   "id": "b4a51e584fc940caa92f5b9acd7e983e",
+   "sentence": "Please try resetting the network settings on your devices.",
+   "unsupported": false
+  },
+  {
+   "id": "b4a51e584fc940caa92f5b9acd7e983e",
+   "sentence": "If the problem continues, let's restart your phone to see if that helps.",
+   "unsupported": false
+  },
+  {
+   "id": "ba37f54dc1cb4e2f8181cfeb02574fef",
+   "sentence": "I can upgrade your plan to include more data.",
+   "unsupported": false
+  },
+  {
+   "id": "ba37f54dc1cb4e2f8181cfeb02574fef",
+   "sentence": "Please confirm the new monthly cost so I can process this change for you.",
+   "unsupported": false
+  },
+  {
+   "id": "ba37f54dc1cb4e2f8181cfeb02574fef",
+   "sentence": "Once updated, your new data allowance will be active immediately.",
+   "unsupported": false
+  },
+  {
+   "id": "ea18dc02e0f04a05b171187037147ee2",
+   "sentence": "I can help you upgrade your plan to a higher data limit.",
+   "unsupported": false
+  },
+  {
+   "id": "ea18dc02e0f04a05b171187037147ee2",
+   "sentence": "Let me process this change for you right now.",
+   "unsupported": false
+  },
+  {
+   "id": "ea18dc02e0f04a05b171187037147ee2",
+   "sentence": "Your new data allowance will be active immediately.",
+   "unsupported": false
+  },
+  {
+   "id": "e2cdc23757d4493dba670bb2163ffbb8",
+   "sentence": "Please restart your device, log in to your account, and clear the app cache.",
+   "unsupported": false
+  },
+  {
+   "id": "e2cdc23757d4493dba670bb2163ffbb8",
+   "sentence": "After that, restart the specific app to see if the show loads properly.",
+   "unsupported": false
+  },
+  {
+   "id": "3cc4ba73ea92452cbff38cf844898a13",
+   "sentence": "Let's try clearing the app cache and restarting the app.",
+   "unsupported": false
+  },
+  {
+   "id": "3cc4ba73ea92452cbff38cf844898a13",
+   "sentence": "Please log in to your account first, then restart your phone.",
+   "unsupported": false
+  },
+  {
+   "id": "3cc4ba73ea92452cbff38cf844898a13",
+   "sentence": "If the issue persists, we can try other troubleshooting steps.",
+   "unsupported": false
+  },
+  {
+   "id": "a80ea9f7f36442f4bcebbb29f32a8d88",
+   "sentence": "I will check your current plan details and process the upgrade to the 10GB plan for you.",
+   "unsupported": false
+  },
+  {
+   "id": "a80ea9f7f36442f4bcebbb29f32a8d88",
+   "sentence": "Once completed, I will confirm that your new data allowance is active.",
+   "unsupported": false
+  },
+  {
+   "id": "bcc53358e6634e9a8a9b2dcca5fb4c89",
+   "sentence": "I have identified your current plan and confirmed you are eligible for the upgrade.",
+   "unsupported": false
+  },
+  {
+   "id": "bcc53358e6634e9a8a9b2dcca5fb4c89",
+   "sentence": "I will now process the request to increase your data allowance.",
+   "unsupported": false
+  },
+  {
+   "id": "bcc53358e6634e9a8a9b2dcca5fb4c89",
+   "sentence": "The new plan will be active immediately.",
+   "unsupported": false
+  },
+  {
+   "id": "f05f04247c9c43d4b9efa892fe9f0f1b",
+   "sentence": "Please log in to your account and select the file sharing option to upload your device details.",
+   "unsupported": false
+  },
+  {
+   "id": "f05f04247c9c43d4b9efa892fe9f0f1b",
+   "sentence": "You will then receive email instructions to follow for the claim process.",
+   "unsupported": false
+  },
+  {
+   "id": "f05f04247c9c43d4b9efa892fe9f0f1b",
+   "sentence": "I will check your eligibility for the warranty claim before we proceed.",
+   "unsupported": false
+  },
+  {
+   "id": "531741c4e0fb41a9ac78893d01ee883d",
+   "sentence": "Let's check for any software updates on your phone first.",
+   "unsupported": false
+  },
+  {
+   "id": "531741c4e0fb41a9ac78893d01ee883d",
+   "sentence": "If you find any, please install them and then restart your device.",
+   "unsupported": false
+  },
+  {
+   "id": "531741c4e0fb41a9ac78893d01ee883d",
+   "sentence": "If the battery issue continues after this, I can book a repair appointment for you.",
+   "unsupported": false
+  },
+  {
+   "id": "284236ab2fd440cb85552d570f65b748",
+   "sentence": "I will check your roaming settings and correct the international options in our system.",
+   "unsupported": false
+  },
+  {
+   "id": "284236ab2fd440cb85552d570f65b748",
+   "sentence": "I will then enable international data roaming for your account.",
+   "unsupported": false
+  },
+  {
+   "id": "284236ab2fd440cb85552d570f65b748",
+   "sentence": "Finally, I will review the coverage details for Azerbaijan to ensure you have the best options.",
+   "unsupported": false
+  },
+  {
+   "id": "a1e263a68ae544dc890d65b3603f888f",
+   "sentence": "I will check your roaming settings and enable international data for Japan.",
+   "unsupported": false
+  },
+  {
+   "id": "a1e263a68ae544dc890d65b3603f888f",
+   "sentence": "I will also review the coverage options available in your travel country.",
+   "unsupported": false
+  },
+  {
+   "id": "a1e263a68ae544dc890d65b3603f888f",
+   "sentence": "Please wait a moment while I complete these updates.",
+   "unsupported": false
+  },
+  {
+   "id": "8114be1dadce407585e437d23d16c54a",
+   "sentence": "I will list the available international data plans for your iPhone 12 Pro.",
+   "unsupported": false
+  },
+  {
+   "id": "8114be1dadce407585e437d23d16c54a",
+   "sentence": "After that, I will add the appropriate plan to your account.",
+   "unsupported": false
+  },
+  {
+   "id": "df3be57e518a40459c7d1c1cb029f1bb",
+   "sentence": "I will check your current roaming settings and correct any issues found.",
+   "unsupported": false
+  },
+  {
+   "id": "df3be57e518a40459c7d1c1cb029f1bb",
+   "sentence": "I will then enable international data roaming for your account.",
+   "unsupported": false
+  },
+  {
+   "id": "df3be57e518a40459c7d1c1cb029f1bb",
+   "sentence": "Please let me know if you need any further assistance.",
+   "unsupported": false
+  },
+  {
+   "id": "46002b5737a1496595903ee574bdd1e8",
+   "sentence": "I will list the available international data plans for your trip to France, Italy, and Spain.",
+   "unsupported": false
+  },
+  {
+   "id": "46002b5737a1496595903ee574bdd1e8",
+   "sentence": "I will then add the most suitable plan to your account.",
+   "unsupported": false
+  },
+  {
+   "id": "845364d0f7ce4390b6214c571ab1b73f",
+   "sentence": "I will check your roaming settings and correct any issues found.",
+   "unsupported": false
+  },
+  {
+   "id": "845364d0f7ce4390b6214c571ab1b73f",
+   "sentence": "I will then enable international data roaming for your account.",
+   "unsupported": false
+  },
+  {
+   "id": "845364d0f7ce4390b6214c571ab1b73f",
+   "sentence": "Finally, I will review the available options for your travel country.",
+   "unsupported": false
+  },
+  {
+   "id": "3f8fc0a1e3da4c89a14347be29332209",
+   "sentence": "I will check your current roaming settings and correct them in our system.",
+   "unsupported": false
+  },
+  {
+   "id": "3f8fc0a1e3da4c89a14347be29332209",
+   "sentence": "I will also enable international data roaming for your trip.",
+   "unsupported": false
+  },
+  {
+   "id": "3f8fc0a1e3da4c89a14347be29332209",
+   "sentence": "Please confirm if you would like me to proceed with these changes.",
+   "unsupported": false
+  },
+  {
+   "id": "4b85179b3c3c451fad7b750686a0ef27",
+   "sentence": "I will check your current roaming settings and correct any issues found.",
+   "unsupported": false
+  },
+  {
+   "id": "4b85179b3c3c451fad7b750686a0ef27",
+   "sentence": "I will then enable international data roaming for your trip to Europe.",
+   "unsupported": false
+  },
+  {
+   "id": "4b85179b3c3c451fad7b750686a0ef27",
+   "sentence": "Finally, I will review the available coverage options for your travel dates.",
+   "unsupported": false
+  },
+  {
+   "id": "1d17afc30468411ebd44311c4e7d174b",
+   "sentence": "I will list the available international data plans and premium bundles for you.",
+   "unsupported": false
+  },
+  {
+   "id": "1d17afc30468411ebd44311c4e7d174b",
+   "sentence": "After reviewing your usage patterns, I can add the best plan to your account.",
+   "unsupported": false
+  },
+  {
+   "id": "8400c19a83364e16b6690cd2bf8097c9",
+   "sentence": "I will correct your international roaming settings and enable data roaming for your trip to Italy.",
+   "unsupported": false
+  },
+  {
+   "id": "8400c19a83364e16b6690cd2bf8097c9",
+   "sentence": "This will ensure you have service while abroad.",
+   "unsupported": false
+  },
+  {
+   "id": "8400c19a83364e16b6690cd2bf8097c9",
+   "sentence": "Please keep your device turned on when you arrive.",
+   "unsupported": true
+  },
+  {
+   "id": "af33a138c9614f0eb5bdae251ed1cd19",
+   "sentence": "I will locate your account and process your service cancellation request.",
+   "unsupported": false
+  },
+  {
+   "id": "af33a138c9614f0eb5bdae251ed1cd19",
+   "sentence": "I will also check your eligibility for any applicable refunds.",
+   "unsupported": false
+  },
+  {
+   "id": "af33a138c9614f0eb5bdae251ed1cd19",
+   "sentence": "Finally, I will provide you with instructions on how to return your equipment.",
+   "unsupported": false
+  },
+  {
+   "id": "75a4e12f6b1c496f94f3579cc8056a21",
+   "sentence": "I will locate your account and process your service cancellation request right away.",
+   "unsupported": false
+  },
+  {
+   "id": "75a4e12f6b1c496f94f3579cc8056a21",
+   "sentence": "I will also check your eligibility for any applicable refunds.",
+   "unsupported": false
+  },
+  {
+   "id": "75a4e12f6b1c496f94f3579cc8056a21",
+   "sentence": "Finally, I will provide you with instructions on how to return your equipment.",
+   "unsupported": false
+  },
+  {
+   "id": "c8c03c8937be4bd4b070834b052c388e",
+   "sentence": "I will locate your account and process the cancellation for your mobile service.",
+   "unsupported": false
+  },
+  {
+   "id": "c8c03c8937be4bd4b070834b052c388e",
+   "sentence": "I will also check your eligibility for any applicable refunds.",
+   "unsupported": false
+  },
+  {
+   "id": "c8c03c8937be4bd4b070834b052c388e",
+   "sentence": "Finally, I will provide you with instructions on how to return your equipment.",
+   "unsupported": false
+  },
+  {
+   "id": "19f6f43380d64f83a77b45b3b0289afd",
+   "sentence": "I will check your roaming settings and correct the international roaming configuration on our end.",
+   "unsupported": false
+  },
+  {
+   "id": "19f6f43380d64f83a77b45b3b0289afd",
+   "sentence": "After that, I will enable international data roaming for your account and review the coverage options in Germany.",
+   "unsupported": false
+  },
+  {
+   "id": "19f6f43380d64f83a77b45b3b0289afd",
+   "sentence": "Please wait a few moments while I complete these updates.",
+   "unsupported": false
+  },
+  {
+   "id": "95a27718fc9a4e1990c89ce11b541a40",
+   "sentence": "I will have you check for and install any available software updates on your phone.",
+   "unsupported": false
+  },
+  {
+   "id": "95a27718fc9a4e1990c89ce11b541a40",
+   "sentence": "After that, please restart your device to apply the changes.",
+   "unsupported": false
+  },
+  {
+   "id": "e729b77bbcde404daabcfbfb46a5a162",
+   "sentence": "I will check your network compatibility and restart your phone.",
+   "unsupported": false
+  },
+  {
+   "id": "e729b77bbcde404daabcfbfb46a5a162",
+   "sentence": "Then I will process a new SIM card request and send it to you.",
+   "unsupported": false
+  },
+  {
+   "id": "e729b77bbcde404daabcfbfb46a5a162",
+   "sentence": "Once you receive it, I will activate the spare SIM and verify your connectivity.",
+   "unsupported": false
+  },
+  {
+   "id": "13bdf1eabb6e41e998fade1042b30af2",
+   "sentence": "Please restart your phone, then log in to your account.",
+   "unsupported": false
+  },
+  {
+   "id": "13bdf1eabb6e41e998fade1042b30af2",
+   "sentence": "After that, clear the app cache and restart the app again.",
+   "unsupported": false
+  },
+  {
+   "id": "4a695785db2a481183b8e02b568043f3",
+   "sentence": "Let's start by restarting your device and logging into your account.",
+   "unsupported": false
+  },
+  {
+   "id": "4a695785db2a481183b8e02b568043f3",
+   "sentence": "After that, please clear the app cache and restart the specific app again.",
+   "unsupported": false
+  },
+  {
+   "id": "c6d42d0089924be1844039c38c157fab",
+   "sentence": "Please check for any available software updates on your phone and install them if found.",
+   "unsupported": false
+  },
+  {
+   "id": "c6d42d0089924be1844039c38c157fab",
+   "sentence": "After the update is complete, please restart your device.",
+   "unsupported": false
+  },
+  {
+   "id": "602407e7d749494a9e47e55410003461",
+   "sentence": "Let's start by checking for any software updates on your phone.",
+   "unsupported": false
+  },
+  {
+   "id": "602407e7d749494a9e47e55410003461",
+   "sentence": "If you find an update, please install it and then restart your device.",
+   "unsupported": false
+  },
+  {
+   "id": "602407e7d749494a9e47e55410003461",
+   "sentence": "If the screen reader still isn't working after this, we can try restarting in safe mode.",
+   "unsupported": false
+  },
+  {
+   "id": "fc8f32d48b6e4b348bde6a3190fd4b55",
+   "sentence": "Please check for software updates on your phone and install them if available.",
+   "unsupported": false
+  },
+  {
+   "id": "fc8f32d48b6e4b348bde6a3190fd4b55",
+   "sentence": "After the update, restart your phone to apply the changes.",
+   "unsupported": false
+  },
+  {
+   "id": "fc8f32d48b6e4b348bde6a3190fd4b55",
+   "sentence": "If the issue persists, let me know and we can explore further options.",
+   "unsupported": false
+  },
+  {
+   "id": "782a371942ae4250bf3b7c4115f4af16",
+   "sentence": "I can help you with that.",
+   "unsupported": false
+  },
+  {
+   "id": "782a371942ae4250bf3b7c4115f4af16",
+   "sentence": "Please restart your device, log in to your account, clear the app cache, and then restart the streaming app.",
+   "unsupported": false
+  },
+  {
+   "id": "2a87ef9a26e7449d84edd5272071d5ab",
+   "sentence": "Please log in to your account and select the file sharing option to upload your device details.",
+   "unsupported": false
+  },
+  {
+   "id": "2a87ef9a26e7449d84edd5272071d5ab",
+   "sentence": "After you do this, I will check your eligibility for the warranty claim.",
+   "unsupported": false
+  },
+  {
+   "id": "2a87ef9a26e7449d84edd5272071d5ab",
+   "sentence": "Once verified, I will file the claim in the system for you.",
+   "unsupported": false
+  },
+  {
+   "id": "d3b2b1570cfa4cba905af467240d4a7e",
+   "sentence": "Since your software is already up to date, please restart your iPhone to apply any pending changes.",
+   "unsupported": false
+  },
+  {
+   "id": "d3b2b1570cfa4cba905af467240d4a7e",
+   "sentence": "If the connection issues continue after the restart, we can book a repair appointment for you.",
+   "unsupported": false
+  },
+  {
+   "id": "32ee559007ee441193d88d567a38593f",
+   "sentence": "Please restart your phone, log in to your account, clear the app cache, and then restart the app.",
+   "unsupported": false
+  },
+  {
+   "id": "32ee559007ee441193d88d567a38593f",
+   "sentence": "Let me know if the thermostat connects after these steps.",
+   "unsupported": false
+  },
+  {
+   "id": "98d898084c8842df9d5f3da0e2bb336d",
+   "sentence": "Please log in to your account and select the file sharing option to upload details about your damaged device.",
+   "unsupported": false
+  },
+  {
+   "id": "98d898084c8842df9d5f3da0e2bb336d",
+   "sentence": "You will then receive email instructions to complete the claim process.",
+   "unsupported": false
+  },
+  {
+   "id": "98d898084c8842df9d5f3da0e2bb336d",
+   "sentence": "I will check your eligibility and file the claim once the details are verified.",
+   "unsupported": false
+  },
+  {
+   "id": "6ac51f7f0dad4721ac5ab94efda2e662",
+   "sentence": "Please close any background apps and ensure you have the latest version of our VPN app installed.",
+   "unsupported": false
+  },
+  {
+   "id": "6ac51f7f0dad4721ac5ab94efda2e662",
+   "sentence": "Since you are already on the latest iOS update, try restarting your iPhone to apply the changes.",
+   "unsupported": false
+  },
+  {
+   "id": "6ac51f7f0dad4721ac5ab94efda2e662",
+   "sentence": "If the issue persists, please let me know so we can take the next steps.",
+   "unsupported": false
+  },
+  {
+   "id": "9ee94fd2a91243859706c50bc779e092",
+   "sentence": "Since your phone is lost or stolen, I can check your eligibility for a replacement or discount.",
+   "unsupported": false
+  },
+  {
+   "id": "9ee94fd2a91243859706c50bc779e092",
+   "sentence": "I will also offer you a replacement case for your original device.",
+   "unsupported": false
+  },
+  {
+   "id": "c04152b3747c40f7b82ee903fb0364f3",
+   "sentence": "I will locate your account and process the cancellation for you.",
+   "unsupported": false
+  },
+  {
+   "id": "c04152b3747c40f7b82ee903fb0364f3",
+   "sentence": "I will also check your eligibility for any applicable refunds.",
+   "unsupported": false
+  },
+  {
+   "id": "c04152b3747c40f7b82ee903fb0364f3",
+   "sentence": "Finally, I will provide you with instructions on how to return your equipment.",
+   "unsupported": false
+  },
+  {
+   "id": "2e2900711a8841a6a25aee8ad357e1a4",
+   "sentence": "I will enable two-factor authentication on your account and recommend changing your password immediately.",
+   "unsupported": false
+  },
+  {
+   "id": "2e2900711a8841a6a25aee8ad357e1a4",
+   "sentence": "I also suggest installing a VPN app for additional privacy.",
+   "unsupported": false
+  },
+  {
+   "id": "2e2900711a8841a6a25aee8ad357e1a4",
+   "sentence": "Please let me know if you need help with any of these steps.",
+   "unsupported": false
+  }
+ ]
+}
