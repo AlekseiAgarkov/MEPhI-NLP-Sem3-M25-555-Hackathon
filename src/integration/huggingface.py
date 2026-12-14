@@ -24,7 +24,7 @@ def create_repo_and_upload(dataset_dict, api: HfApi, dataset_path: str, repo_nam
 
 
 def create_repo_and_upload_model(api: HfApi, repo_name: str, model_folder: str, private=True):
-    create_repo(repo_name, repo_type="dataset", exist_ok=True, private=private)
+    create_repo(repo_name, repo_type="model", exist_ok=True, private=private)
     api.upload_folder(
         folder_path=model_folder,
         repo_id=repo_name,
