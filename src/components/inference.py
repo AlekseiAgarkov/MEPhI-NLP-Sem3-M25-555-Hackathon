@@ -113,7 +113,10 @@ class ClientTextProcessor:
         with torch.no_grad():
             intents_probs = torch.sigmoid(self._intent_classifier(**inputs).logits[0].float())
 
-        intents = [self._intent_labels[i] for i, p in enumerate(intents_probs) if p >= 0.5]
+        intents = [self._intent_labels[i]
+                   for i, p in enumerate(intents_probs)
+                   if p >= 0.5]
+        intents = intents if intents else ["Other"]
 
         sentiment = self._sentiment_classifier.predict(customer_turns=text)
 
@@ -121,7 +124,7 @@ class ClientTextProcessor:
 
         named_entities = self._ner_model(text) or []
         named_entities = [f"{ne['entity_group']}: {ne['word']}"
-                          for ne in self._ner_model(text)
+                          for ne in named_entities
                           if ne['score'] >= 0.5]
 
         return {
