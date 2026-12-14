@@ -1,0 +1,576 @@
+{
+ "meta": {
+  "model": "Qwen/Qwen3.5-4B",
+  "where": "Runpod, NVIDIA GeForce RTX 4090",
+  "seed": 42,
+  "do_sample": false,
+  "seconds": 197,
+  "note": "account_security and operator_app_setup regenerated in a second run with the same settings"
+ },
+ "articles": [
+  {
+   "id": "password_reset",
+   "topic": "Password reset",
+   "categories": [
+    "Account & Login",
+    "Apps & Software",
+    "Security & Privacy",
+    "Calls & Messaging"
+   ],
+   "n_dialogs": 25,
+   "title": "Reset Password",
+   "when_to_use": "The customer cannot log in or needs to change their password.",
+   "steps": [
+    "Validate the customer's old password to confirm identity.",
+    "Guide the customer through the password reset option in their account settings.",
+    "Ask the customer to enter and confirm their new password.",
+    "Verify that the customer can now log in successfully."
+   ],
+   "escalate_when": "The customer cannot complete the reset steps or continues to experience login issues."
+  },
+  {
+   "id": "login_help",
+   "topic": "Login help and reset links",
+   "categories": [
+    "Apps & Software",
+    "Account & Login",
+    "Support & Service",
+    "Devices & Hardware"
+   ],
+   "n_dialogs": 28,
+   "title": "Login help and reset links",
+   "when_to_use": "The customer cannot log in to their account or app.",
+   "steps": [
+    "Send a password reset link to the customer's registered email address.",
+    "If the email fails, send a one-time password reset link via text message.",
+    "Guide the customer to log in using the new credentials.",
+    "If login still fails, send the troubleshooting guide link for further assistance."
+   ],
+   "escalate_when": "The customer cannot complete the reset process after following all provided steps."
+  },
+  {
+   "id": "plan_change",
+   "topic": "Plan change",
+   "categories": [
+    "Plans & Subscriptions",
+    "Data & Connectivity",
+    "Billing & Payments",
+    "Promotions & Loyalty"
+   ],
+   "n_dialogs": 55,
+   "title": "Guide to Plan Change",
+   "when_to_use": "The customer wants to switch to a different plan or subscription.",
+   "steps": [
+    "Identify the customer's current plan details.",
+    "Review the plan details to confirm eligibility for the new option.",
+    "Process the plan change request in the system.",
+    "Restate the problem to confirm the new plan is active."
+   ],
+   "escalate_when": "The customer requires a refund, credit, or discount that cannot be verified for eligibility."
+  },
+  {
+   "id": "plan_upgrade_data_limit",
+   "topic": "Plan upgrade for data limit",
+   "categories": [
+    "Plans & Subscriptions",
+    "Data & Connectivity",
+    "Entertainment & Streaming",
+    "Account & Login"
+   ],
+   "n_dialogs": 29,
+   "title": "Plan upgrade for data limit",
+   "when_to_use": "Customer reports insufficient data or asks to increase their data allowance.",
+   "steps": [
+    "Identify the data limit issue by checking current plan details.",
+    "Offer a plan upgrade with a higher data limit.",
+    "Process the plan upgrade request in the system.",
+    "Confirm the new data allowance is active with the customer."
+   ],
+   "escalate_when": "The customer requires a refund, credit, or discount for the upgrade."
+  },
+  {
+   "id": "data_addon",
+   "topic": "Data add-ons",
+   "categories": [
+    "Plans & Subscriptions",
+    "Data & Connectivity",
+    "Billing & Payments",
+    "Roaming & International"
+   ],
+   "n_dialogs": 26,
+   "title": "Adding Data Add-ons",
+   "when_to_use": "The customer needs more data or has exceeded their plan limit.",
+   "steps": [
+    "Identify the customer's current plan.",
+    "Offer a data add-on or specific data pack.",
+    "Add the requested data pack to their plan.",
+    "Confirm data availability and activation status."
+   ],
+   "escalate_when": "The customer requires a repair appointment for device issues."
+  },
+  {
+   "id": "international_plans",
+   "topic": "International plans and add-ons",
+   "categories": [
+    "Plans & Subscriptions",
+    "Devices & Hardware",
+    "Data & Connectivity",
+    "Roaming & International"
+   ],
+   "n_dialogs": 28,
+   "title": "International Plan Add-ons",
+   "when_to_use": "Customer asks about adding international data or voice features to their plan.",
+   "steps": [
+    "List available international data plans and premium bundles.",
+    "Add an international data plan or add-on to the account.",
+    "Review usage patterns to confirm the new plan meets needs.",
+    "Check eligibility for discounts on bundling before finalizing."
+   ],
+   "escalate_when": "Customer requires a specific device repair or remote connection."
+  },
+  {
+   "id": "roaming_settings",
+   "topic": "Roaming settings",
+   "categories": [
+    "Roaming & International",
+    "Plans & Subscriptions",
+    "Calls & Messaging",
+    "Support & Service"
+   ],
+   "n_dialogs": 20,
+   "title": "Fix Roaming Settings",
+   "when_to_use": "Customer asks about roaming charges or data while abroad.",
+   "steps": [
+    "Identify the roaming settings issue on the account.",
+    "Correct the international roaming settings in the system.",
+    "Enable international data roaming for the customer.",
+    "Review international roaming options and coverage in travel countries."
+   ],
+   "escalate_when": "The customer cannot resolve the issue after settings are corrected."
+  },
+  {
+   "id": "service_cancellation",
+   "topic": "Service cancellation",
+   "categories": [
+    "Support & Service",
+    "Orders, Shipping & Returns",
+    "Billing & Payments",
+    "Plans & Subscriptions"
+   ],
+   "n_dialogs": 22,
+   "title": "Process Service Cancellation",
+   "when_to_use": "The customer wants to cancel their service or order.",
+   "steps": [
+    "Locate the customer's account in the system.",
+    "Process the service cancellation request.",
+    "Check eligibility for any applicable refunds.",
+    "Provide equipment return instructions if hardware was included."
+   ],
+   "escalate_when": "The customer refuses to return equipment or disputes the cancellation."
+  },
+  {
+   "id": "refund",
+   "topic": "Refund",
+   "categories": [
+    "Billing & Payments",
+    "Account & Login",
+    "Plans & Subscriptions",
+    "Data & Connectivity"
+   ],
+   "n_dialogs": 16,
+   "title": "Process Customer Refund Request",
+   "when_to_use": "The customer asks for a refund or wants to dispute a charge.",
+   "steps": [
+    "Investigate the specific charge to verify its accuracy.",
+    "Check the customer's eligibility for a refund or credit.",
+    "Process the refund if eligibility is confirmed.",
+    "Add an account note documenting the resolution."
+   ],
+   "escalate_when": "The customer refuses to provide necessary details or the charge cannot be verified."
+  },
+  {
+   "id": "credit_reversed_charges",
+   "topic": "Account credit and reversed charges",
+   "categories": [
+    "Billing & Payments",
+    "Data & Connectivity",
+    "Plans & Subscriptions",
+    "Account & Login"
+   ],
+   "n_dialogs": 37,
+   "title": "Account credit and reversed charges",
+   "when_to_use": "Customer asks about billing discrepancies, reversed charges, or account credits.",
+   "steps": [
+    "Identify the cause of the charge or usage issue.",
+    "Check for suspicious activity on the account.",
+    "Apply the appropriate credit or reversed charge in the system.",
+    "Inform the customer about the updated billing status."
+   ],
+   "escalate_when": "The customer requires a refund or credit that exceeds standard policy limits."
+  },
+  {
+   "id": "payment_problem",
+   "topic": "Payment problems",
+   "categories": [
+    "Billing & Payments",
+    "Account & Login",
+    "Devices & Hardware",
+    "Apps & Software"
+   ],
+   "n_dialogs": 16,
+   "title": "Resolving Payment Issues",
+   "when_to_use": "The customer reports problems with their payment or billing.",
+   "steps": [
+    "Identify if this is a known issue.",
+    "Check the current payment method details.",
+    "Process the payment or update the payment method.",
+    "Guide the customer through manual firmware update if needed."
+   ],
+   "escalate_when": "The payment fails repeatedly after multiple attempts."
+  },
+  {
+   "id": "repair_appointment",
+   "topic": "Repair appointment",
+   "categories": [
+    "Devices & Hardware",
+    "Repairs & Warranty",
+    "Support & Service",
+    "Account & Login"
+   ],
+   "n_dialogs": 14,
+   "title": "Schedule Repair Appointment",
+   "when_to_use": "Customer requests a repair appointment for their device.",
+   "steps": [
+    "Identify the hardware fault.",
+    "Offer a repair quote.",
+    "Schedule a repair appointment.",
+    "Submit the repair center."
+   ],
+   "escalate_when": "Customer refuses to schedule an appointment or requires immediate hardware repair."
+  },
+  {
+   "id": "technician_visit",
+   "topic": "Technician visit",
+   "categories": [
+    "Support & Service",
+    "Devices & Hardware",
+    "Data & Connectivity",
+    "Repairs & Warranty"
+   ],
+   "n_dialogs": 14,
+   "title": "Schedule Technician Visit",
+   "when_to_use": "Customer requests a technician to come to their home for device repair.",
+   "steps": [
+    "Offer a technician visit to the customer's location.",
+    "Schedule a technician appointment for a specific date and time.",
+    "Check if the customer is eligible for the service.",
+    "Confirm the appointment details with the customer."
+   ],
+   "escalate_when": "Customer refuses the technician visit or requests immediate remote repair."
+  },
+  {
+   "id": "device_replacement",
+   "topic": "Device replacement",
+   "categories": [
+    "Devices & Hardware",
+    "Repairs & Warranty",
+    "Billing & Payments",
+    "Orders, Shipping & Returns"
+   ],
+   "n_dialogs": 43,
+   "title": "Device Replacement Process",
+   "when_to_use": "Customer requests a new device due to damage or malfunction.",
+   "steps": [
+    "Check the customer's eligibility for a replacement or discount.",
+    "Process the replacement order in the system.",
+    "Confirm the shipping details and expected delivery date with the customer.",
+    "Offer a replacement case if the original device is lost or stolen."
+   ],
+   "escalate_when": "The customer requires a repair appointment or technician visit instead of a replacement."
+  },
+  {
+   "id": "warranty_claim",
+   "topic": "Warranty and insurance claim",
+   "categories": [
+    "Devices & Hardware",
+    "Repairs & Warranty",
+    "Support & Service",
+    "Apps & Software"
+   ],
+   "n_dialogs": 9,
+   "title": "Warranty and Insurance Claims",
+   "when_to_use": "The customer asks about warranty coverage or filing an insurance claim for their device.",
+   "steps": [
+    "Guide the customer to log in to their account.",
+    "Select the file sharing option to upload device details.",
+    "Instruct the customer to follow email instructions for the claim process.",
+    "Check eligibility for the warranty claim before proceeding.",
+    "File the claim in the system if all details are verified."
+   ],
+   "escalate_when": "The customer requires a technician visit for device repair."
+  },
+  {
+   "id": "sim_replacement",
+   "topic": "SIM replacement",
+   "categories": [
+    "Devices & Hardware",
+    "Plans & Subscriptions",
+    "Data & Connectivity",
+    "Roaming & International"
+   ],
+   "n_dialogs": 16,
+   "title": "SIM replacement process",
+   "when_to_use": "Customer requests a new SIM card or reports SIM issues.",
+   "steps": [
+    "Check network compatibility and restart the phone.",
+    "Process the replacement SIM card request in the system.",
+    "Send the new SIM card to the customer.",
+    "Activate the spare SIM card and verify connectivity."
+   ],
+   "escalate_when": "Customer cannot receive the SIM card or connectivity remains unavailable after activation."
+  },
+  {
+   "id": "reset_network_settings",
+   "topic": "Reset network settings",
+   "categories": [
+    "Data & Connectivity",
+    "Devices & Hardware",
+    "Apps & Software",
+    "Account & Login"
+   ],
+   "n_dialogs": 24,
+   "title": "Reset network settings",
+   "when_to_use": "Customer reports data connectivity issues or device not connecting to the network.",
+   "steps": [
+    "Ask the customer to reset network settings on their device.",
+    "If the issue persists, guide the customer to restart their phone.",
+    "Check the system status in the operator portal for known issues.",
+    "Suggest checking for known issues related to their device model."
+   ],
+   "escalate_when": "Connectivity problems remain unresolved after resetting network settings and restarting the device."
+  },
+  {
+   "id": "weak_signal",
+   "topic": "Weak signal and settings correction",
+   "categories": [
+    "Data & Connectivity",
+    "Apps & Software",
+    "Account & Login",
+    "Plans & Subscriptions"
+   ],
+   "n_dialogs": 15,
+   "title": "Weak signal troubleshooting",
+   "when_to_use": "Customer reports poor data connectivity or weak signal strength.",
+   "steps": [
+    "Check network coverage status.",
+    "Instruct turn device off and on.",
+    "Corrected device settings.",
+    "Sent signal boost."
+   ],
+   "escalate_when": "Issue persists after all troubleshooting steps."
+  },
+  {
+   "id": "device_compatibility",
+   "topic": "Device compatibility check",
+   "categories": [
+    "Devices & Hardware",
+    "Apps & Software",
+    "Account & Login",
+    "Data & Connectivity"
+   ],
+   "n_dialogs": 24,
+   "title": "Device Compatibility Check",
+   "when_to_use": "Customer asks if their device works with our network or apps.",
+   "steps": [
+    "Check device compatibility in the system.",
+    "Check device status to verify network registration.",
+    "Identify any compatibility issues found.",
+    "Instruct customer to retry the connection."
+   ],
+   "escalate_when": "Customer reports a confirmed incompatibility that cannot be resolved remotely."
+  },
+  {
+   "id": "app_troubleshooting",
+   "topic": "App troubleshooting",
+   "categories": [
+    "Apps & Software",
+    "Devices & Hardware",
+    "Data & Connectivity",
+    "Account & Login"
+   ],
+   "n_dialogs": 21,
+   "title": "Fixing App Issues",
+   "when_to_use": "The customer reports an app not working or crashing.",
+   "steps": [
+    "Ask the customer to close background apps.",
+    "Instruct the customer to download the latest version of the app.",
+    "Have the customer update their operating system.",
+    "Ask the customer to restart their device."
+   ],
+   "escalate_when": "The issue persists after completing all troubleshooting steps."
+  },
+  {
+   "id": "factory_reset",
+   "topic": "Factory reset and safe mode",
+   "categories": [
+    "Apps & Software",
+    "Devices & Hardware",
+    "Account & Login",
+    "Data & Connectivity"
+   ],
+   "n_dialogs": 19,
+   "title": "Factory reset and safe mode",
+   "when_to_use": "Customer reports app crashes, system errors, or connectivity issues.",
+   "steps": [
+    "Ask the customer to confirm they have backed up their data.",
+    "Instruct the customer to perform a factory data reset on their device.",
+    "If issues persist, guide the customer to restart the phone in safe mode.",
+    "Check for known issues and scan the device for malware.",
+    "Book a repair appointment if the problem continues after these steps."
+   ],
+   "escalate_when": "The issue remains unresolved after a factory reset and safe mode restart."
+  },
+  {
+   "id": "software_update_restart",
+   "topic": "Software update and restart",
+   "categories": [
+    "Apps & Software",
+    "Devices & Hardware",
+    "Data & Connectivity",
+    "Calls & Messaging"
+   ],
+   "n_dialogs": 70,
+   "title": "Software update and restart",
+   "when_to_use": "Customer reports app crashes, slow performance, or connectivity issues.",
+   "steps": [
+    "Ask the customer to check for software updates on their device.",
+    "If updates are found, instruct them to install the software updates.",
+    "Have the customer restart their phone to apply the changes.",
+    "If the issue persists, ask them to restart the device in safe mode.",
+    "If the problem remains unresolved, offer to book a repair appointment."
+   ],
+   "escalate_when": "The issue continues after a restart and software update has been applied."
+  },
+  {
+   "id": "basic_steps",
+   "topic": "Basic steps: restart, clear cache, log in",
+   "categories": [
+    "Apps & Software",
+    "Devices & Hardware",
+    "Data & Connectivity",
+    "Account & Login"
+   ],
+   "n_dialogs": 84,
+   "title": "Restart, Clear Cache, and Login",
+   "when_to_use": "Customer reports app not working or login issues.",
+   "steps": [
+    "Instruct the customer to restart their device.",
+    "Instruct the customer to log in to their account.",
+    "Instruct the customer to clear the app cache.",
+    "Instruct the customer to restart the specific app."
+   ],
+   "escalate_when": "Issue persists after completing all troubleshooting steps."
+  },
+  {
+   "id": "discounts_promotions",
+   "topic": "Discounts and promotions",
+   "categories": [
+    "Plans & Subscriptions",
+    "Data & Connectivity",
+    "Promotions & Loyalty",
+    "Devices & Hardware"
+   ],
+   "n_dialogs": 59,
+   "title": "Applying Discounts and Promotions",
+   "when_to_use": "The customer asks about available discounts, promotions, or plan changes.",
+   "steps": [
+    "Check the customer's eligibility for current promotions and loyalty offers.",
+    "Apply the approved discount or offer the alternative plans if eligible.",
+    "Confirm the updated plan details and any changes to data usage.",
+    "Schedule device delivery or book a repair appointment if hardware is needed.",
+    "Guide the customer to use the data tracking feature to monitor usage."
+   ],
+   "escalate_when": "The customer requires a specific discount code or the system cannot apply the promotion."
+  },
+  {
+   "id": "new_device_order",
+   "topic": "New device order and trade-in",
+   "categories": [
+    "Devices & Hardware",
+    "Billing & Payments",
+    "Plans & Subscriptions",
+    "Orders, Shipping & Returns"
+   ],
+   "n_dialogs": 32,
+   "title": "New device order and trade-in",
+   "when_to_use": "Customer wants to order a new device or trade in their old one.",
+   "steps": [
+    "Check the customer's eligibility for the trade-in offer.",
+    "List the available devices and check for any applicable promotions.",
+    "Process the trade-in and place the new device order.",
+    "Confirm the shipping status and activation details with the customer."
+   ],
+   "escalate_when": "The customer is unable to complete the order or has an incompatible case."
+  },
+  {
+   "id": "network_compensation",
+   "topic": "Compensation for network problems",
+   "categories": [
+    "Plans & Subscriptions",
+    "Data & Connectivity",
+    "Support & Service",
+    "Calls & Messaging"
+   ],
+   "n_dialogs": 28,
+   "title": "Compensation for Network Issues",
+   "when_to_use": "Customer reports service disruption or data loss due to network problems.",
+   "steps": [
+    "Identify the specific technical issue or tower outage affecting the customer.",
+    "Check eligibility for a complimentary plan upgrade or data add-on.",
+    "Apply the selected complimentary upgrade or data package in the system.",
+    "Review the account to confirm the changes have taken effect."
+   ],
+   "escalate_when": "The customer requires a repair appointment for their device or the issue persists after compensation is applied."
+  },
+  {
+   "id": "operator_app_setup",
+   "topic": "Operator app setup",
+   "categories": [
+    "Apps & Software",
+    "Plans & Subscriptions",
+    "Devices & Hardware",
+    "IoT & Smart Home"
+   ],
+   "n_dialogs": 15,
+   "title": "Operator App Setup Guide",
+   "when_to_use": "Customer needs to download and set up the operator app.",
+   "steps": [
+    "Download the operator app from the customer's device store.",
+    "Guide the customer through the app download process.",
+    "Select the more tab and choose the mobile wallet option.",
+    "Click the reset mobile wallet button to complete the setup."
+   ],
+   "escalate_when": "Customer cannot complete the app setup or requires additional services."
+  },
+  {
+   "id": "account_security",
+   "topic": "Account security",
+   "categories": [
+    "Data & Connectivity",
+    "Security & Privacy",
+    "Apps & Software",
+    "Devices & Hardware"
+   ],
+   "n_dialogs": 27,
+   "title": "Secure Account Access",
+   "when_to_use": "Customer reports suspicious activity or asks to improve account security.",
+   "steps": [
+    "Enable two-factor authentication on the account.",
+    "Recommend changing the password immediately.",
+    "Suggest installing a VPN app for additional privacy.",
+    "Check eligibility for a complimentary data add-on if needed."
+   ],
+   "escalate_when": "Customer cannot complete steps or reports ongoing unauthorized access."
+  }
+ ]
+}
