@@ -1,0 +1,2475 @@
+[
+ {
+  "id": "password_reset",
+  "name": "Password reset",
+  "groups": [
+   3
+  ],
+  "n_dialogs": 25,
+  "actions": [
+   [
+    "reset password",
+    11
+   ],
+   [
+    "reset voicemail password",
+    5
+   ],
+   [
+    "validate old password",
+    1
+   ],
+   [
+    "enter new password",
+    1
+   ],
+   [
+    "confirm new password",
+    1
+   ],
+   [
+    "sent email",
+    1
+   ],
+   [
+    "guided password reset",
+    1
+   ],
+   [
+    "guided through reconfiguration steps",
+    1
+   ],
+   [
+    "sent new temporary password",
+    1
+   ],
+   [
+    "create password",
+    1
+   ],
+   [
+    "enable fingerprint recognition",
+    1
+   ],
+   [
+    "add multiple fingers",
+    1
+   ],
+   [
+    "instructed password reset option",
+    1
+   ],
+   [
+    "reset password credentials",
+    1
+   ],
+   [
+    "provided temporary password",
+    1
+   ]
+  ],
+  "categories": [
+   [
+    "Account & Login",
+    0.96
+   ],
+   [
+    "Apps & Software",
+    0.28
+   ],
+   [
+    "Security & Privacy",
+    0.24
+   ],
+   [
+    "Calls & Messaging",
+    0.24
+   ]
+  ]
+ },
+ {
+  "id": "login_help",
+  "name": "Login help and reset links",
+  "groups": [
+   20
+  ],
+  "n_dialogs": 28,
+  "actions": [
+   [
+    "guided log in",
+    4
+   ],
+   [
+    "sent troubleshooting guide link",
+    2
+   ],
+   [
+    "sent text message",
+    2
+   ],
+   [
+    "sent password reset link",
+    2
+   ],
+   [
+    "sent troubleshooting guide",
+    2
+   ],
+   [
+    "send password reset link",
+    2
+   ],
+   [
+    "sent one-time password reset link",
+    2
+   ],
+   [
+    "sent link",
+    2
+   ],
+   [
+    "turn off location services",
+    1
+   ],
+   [
+    "disable location privacy",
+    1
+   ],
+   [
+    "remove unwanted location-based alerts",
+    1
+   ],
+   [
+    "log in website",
+    1
+   ],
+   [
+    "update location preferences",
+    1
+   ],
+   [
+    "initiated manual backup",
+    1
+   ],
+   [
+    "listed available deals",
+    1
+   ]
+  ],
+  "categories": [
+   [
+    "Apps & Software",
+    0.5
+   ],
+   [
+    "Account & Login",
+    0.43
+   ],
+   [
+    "Support & Service",
+    0.18
+   ],
+   [
+    "Devices & Hardware",
+    0.14
+   ]
+  ]
+ },
+ {
+  "id": "plan_change",
+  "name": "Plan change",
+  "groups": [
+   1,
+   13,
+   29
+  ],
+  "n_dialogs": 55,
+  "actions": [
+   [
+    "processed plan change",
+    9
+   ],
+   [
+    "updated plan",
+    9
+   ],
+   [
+    "identified current plan",
+    4
+   ],
+   [
+    "processed plan switch",
+    3
+   ],
+   [
+    "switched plan",
+    3
+   ],
+   [
+    "reviewed plan details",
+    2
+   ],
+   [
+    "recommended premium plan",
+    2
+   ],
+   [
+    "switched basic plan",
+    2
+   ],
+   [
+    "offered premium plan",
+    2
+   ],
+   [
+    "processed order",
+    2
+   ],
+   [
+    "reviewed current plan",
+    2
+   ],
+   [
+    "processed device upgrade",
+    2
+   ],
+   [
+    "provided pricing",
+    2
+   ],
+   [
+    "offered plan switch",
+    1
+   ],
+   [
+    "restated problem",
+    1
+   ]
+  ],
+  "categories": [
+   [
+    "Plans & Subscriptions",
+    1.0
+   ],
+   [
+    "Data & Connectivity",
+    0.33
+   ],
+   [
+    "Billing & Payments",
+    0.16
+   ],
+   [
+    "Promotions & Loyalty",
+    0.13
+   ]
+  ]
+ },
+ {
+  "id": "plan_upgrade_data_limit",
+  "name": "Plan upgrade for data limit",
+  "groups": [
+   27,
+   23
+  ],
+  "n_dialogs": 29,
+  "actions": [
+   [
+    "upgraded plan",
+    6
+   ],
+   [
+    "offered plan upgrade",
+    5
+   ],
+   [
+    "processed plan upgrade",
+    5
+   ],
+   [
+    "identified data limit issue",
+    3
+   ],
+   [
+    "checked network status",
+    2
+   ],
+   [
+    "checked current plan",
+    2
+   ],
+   [
+    "upgraded data plan",
+    2
+   ],
+   [
+    "upgrade plan",
+    2
+   ],
+   [
+    "adjust data limit",
+    1
+   ],
+   [
+    "guided check data usage",
+    1
+   ],
+   [
+    "identified data-throttling plan",
+    1
+   ],
+   [
+    "switched plan with higher data limit",
+    1
+   ],
+   [
+    "guided log into phone settings",
+    1
+   ],
+   [
+    "instructed send test message",
+    1
+   ],
+   [
+    "identified need for plan upgrade",
+    1
+   ]
+  ],
+  "categories": [
+   [
+    "Plans & Subscriptions",
+    0.79
+   ],
+   [
+    "Data & Connectivity",
+    0.69
+   ],
+   [
+    "Entertainment & Streaming",
+    0.14
+   ],
+   [
+    "Account & Login",
+    0.1
+   ]
+  ]
+ },
+ {
+  "id": "data_addon",
+  "name": "Data add-ons",
+  "groups": [
+   4
+  ],
+  "n_dialogs": 26,
+  "actions": [
+   [
+    "offered data add-on",
+    2
+   ],
+   [
+    "identified plan",
+    2
+   ],
+   [
+    "identified system glitch",
+    1
+   ],
+   [
+    "add data",
+    1
+   ],
+   [
+    "activate data rollover",
+    1
+   ],
+   [
+    "confirm data availability",
+    1
+   ],
+   [
+    "identified data overage",
+    1
+   ],
+   [
+    "offered premium global travel add-on",
+    1
+   ],
+   [
+    "enabled international calling rates",
+    1
+   ],
+   [
+    "suggested streaming during non-peak hours",
+    1
+   ],
+   [
+    "suggested upgrading plan",
+    1
+   ],
+   [
+    "offered details on gamer's delight plan",
+    1
+   ],
+   [
+    "offered details on data boost plan",
+    1
+   ],
+   [
+    "offered 10gb data pack",
+    1
+   ],
+   [
+    "added 10gb data pack 's plan",
+    1
+   ]
+  ],
+  "categories": [
+   [
+    "Plans & Subscriptions",
+    0.77
+   ],
+   [
+    "Data & Connectivity",
+    0.5
+   ],
+   [
+    "Billing & Payments",
+    0.31
+   ],
+   [
+    "Roaming & International",
+    0.19
+   ]
+  ]
+ },
+ {
+  "id": "international_plans",
+  "name": "International plans and add-ons",
+  "groups": [
+   5
+  ],
+  "n_dialogs": 28,
+  "actions": [
+   [
+    "added add-on",
+    2
+   ],
+   [
+    "listed plans",
+    1
+   ],
+   [
+    "added international plan",
+    1
+   ],
+   [
+    "disabled proactive support",
+    1
+   ],
+   [
+    "added apps allowed list",
+    1
+   ],
+   [
+    "reviewed usage patterns",
+    1
+   ],
+   [
+    "offered plan with higher data cap",
+    1
+   ],
+   [
+    "added data rollover feature",
+    1
+   ],
+   [
+    "added discount for bundling",
+    1
+   ],
+   [
+    "added international data plan",
+    1
+   ],
+   [
+    "added voice features",
+    1
+   ],
+   [
+    "added text features",
+    1
+   ],
+   [
+    "added local spanish number",
+    1
+   ],
+   [
+    "recommended global premium plan",
+    1
+   ],
+   [
+    "added international premium bundle",
+    1
+   ]
+  ],
+  "categories": [
+   [
+    "Plans & Subscriptions",
+    0.86
+   ],
+   [
+    "Devices & Hardware",
+    0.32
+   ],
+   [
+    "Data & Connectivity",
+    0.29
+   ],
+   [
+    "Roaming & International",
+    0.25
+   ]
+  ]
+ },
+ {
+  "id": "roaming_settings",
+  "name": "Roaming settings",
+  "groups": [
+   33
+  ],
+  "n_dialogs": 20,
+  "actions": [
+   [
+    "identified roaming settings issue",
+    1
+   ],
+   [
+    "corrected international roaming settings",
+    1
+   ],
+   [
+    "offered alternative solution",
+    1
+   ],
+   [
+    "set up international calling card service",
+    1
+   ],
+   [
+    "flagged account for monitoring",
+    1
+   ],
+   [
+    "enabled international data roaming",
+    1
+   ],
+   [
+    "enabled international roaming",
+    1
+   ],
+   [
+    "added temporary international data package",
+    1
+   ],
+   [
+    "instructed enable international roaming",
+    1
+   ],
+   [
+    "instructed enable data roaming",
+    1
+   ],
+   [
+    "added international roaming package",
+    1
+   ],
+   [
+    "identified roaming settings",
+    1
+   ],
+   [
+    "reviewed international roaming options",
+    1
+   ],
+   [
+    "identified coverage in travel countries",
+    1
+   ],
+   [
+    "activated plan",
+    1
+   ]
+  ],
+  "categories": [
+   [
+    "Roaming & International",
+    0.95
+   ],
+   [
+    "Plans & Subscriptions",
+    0.5
+   ],
+   [
+    "Calls & Messaging",
+    0.2
+   ],
+   [
+    "Support & Service",
+    0.2
+   ]
+  ]
+ },
+ {
+  "id": "service_cancellation",
+  "name": "Service cancellation",
+  "groups": [
+   7,
+   17
+  ],
+  "n_dialogs": 22,
+  "actions": [
+   [
+    "processed service cancellation",
+    8
+   ],
+   [
+    "processed cancellation request",
+    6
+   ],
+   [
+    "processed service upgrade",
+    2
+   ],
+   [
+    "processed cancellation",
+    2
+   ],
+   [
+    "activate new phone",
+    1
+   ],
+   [
+    "created consultation request",
+    1
+   ],
+   [
+    "offered new phone",
+    1
+   ],
+   [
+    "offered microsd card",
+    1
+   ],
+   [
+    "offered service upgrade program",
+    1
+   ],
+   [
+    "offer alternative plans",
+    1
+   ],
+   [
+    "process cancellation request",
+    1
+   ],
+   [
+    "offered basic plan",
+    1
+   ],
+   [
+    "provided equipment return instructions",
+    1
+   ],
+   [
+    "locate account",
+    1
+   ],
+   [
+    "process cancellation",
+    1
+   ]
+  ],
+  "categories": [
+   [
+    "Support & Service",
+    0.86
+   ],
+   [
+    "Orders, Shipping & Returns",
+    0.27
+   ],
+   [
+    "Billing & Payments",
+    0.23
+   ],
+   [
+    "Plans & Subscriptions",
+    0.18
+   ]
+  ]
+ },
+ {
+  "id": "refund",
+  "name": "Refund",
+  "groups": [
+   8
+  ],
+  "n_dialogs": 16,
+  "actions": [
+   [
+    "processed refund",
+    8
+   ],
+   [
+    "updated account",
+    2
+   ],
+   [
+    "fixed account issue",
+    1
+   ],
+   [
+    "identified incorrect charge",
+    1
+   ],
+   [
+    "identified eligibility",
+    1
+   ],
+   [
+    "investigated charge",
+    1
+   ],
+   [
+    "checked dispute status",
+    1
+   ],
+   [
+    "offered complimentary data subscription",
+    1
+   ],
+   [
+    "added account note",
+    1
+   ],
+   [
+    "cancelled unauthorized payment",
+    1
+   ],
+   [
+    "changed login credentials",
+    1
+   ],
+   [
+    "guided create new password",
+    1
+   ],
+   [
+    "checked for outages",
+    1
+   ],
+   [
+    "resolved account issue",
+    1
+   ],
+   [
+    "checked gift card balance",
+    1
+   ]
+  ],
+  "categories": [
+   [
+    "Billing & Payments",
+    0.81
+   ],
+   [
+    "Account & Login",
+    0.38
+   ],
+   [
+    "Plans & Subscriptions",
+    0.25
+   ],
+   [
+    "Data & Connectivity",
+    0.19
+   ]
+  ]
+ },
+ {
+  "id": "credit_reversed_charges",
+  "name": "Account credit and reversed charges",
+  "groups": [
+   15,
+   12
+  ],
+  "n_dialogs": 37,
+  "actions": [
+   [
+    "reversed charges",
+    3
+   ],
+   [
+    "issued credit",
+    3
+   ],
+   [
+    "applied credit",
+    3
+   ],
+   [
+    "inform about charges",
+    2
+   ],
+   [
+    "applied courtesy credit",
+    2
+   ],
+   [
+    "identified cause",
+    2
+   ],
+   [
+    "checked data usage",
+    2
+   ],
+   [
+    "checked for suspicious activity",
+    1
+   ],
+   [
+    "reversed charge",
+    1
+   ],
+   [
+    "placed freeze on account",
+    1
+   ],
+   [
+    "identified exceeded monthly limit",
+    1
+   ],
+   [
+    "offered switch pro gamer plan",
+    1
+   ],
+   [
+    "applied switch pro gamer plan",
+    1
+   ],
+   [
+    "applied one-time $10 courtesy credit",
+    1
+   ],
+   [
+    "restart app",
+    1
+   ]
+  ],
+  "categories": [
+   [
+    "Billing & Payments",
+    0.65
+   ],
+   [
+    "Data & Connectivity",
+    0.46
+   ],
+   [
+    "Plans & Subscriptions",
+    0.32
+   ],
+   [
+    "Account & Login",
+    0.24
+   ]
+  ]
+ },
+ {
+  "id": "payment_problem",
+  "name": "Payment problems",
+  "groups": [
+   32
+  ],
+  "n_dialogs": 16,
+  "actions": [
+   [
+    "identified known issue",
+    3
+   ],
+   [
+    "process payment",
+    2
+   ],
+   [
+    "guided log in",
+    2
+   ],
+   [
+    "processed payment",
+    2
+   ],
+   [
+    "checked payment method",
+    1
+   ],
+   [
+    "updated payment method",
+    1
+   ],
+   [
+    "changed payment date",
+    1
+   ],
+   [
+    "send temporary password",
+    1
+   ],
+   [
+    "offered troubleshooting steps",
+    1
+   ],
+   [
+    "guided through manual firmware update",
+    1
+   ],
+   [
+    "guided via usb",
+    1
+   ],
+   [
+    "select billing tab",
+    1
+   ],
+   [
+    "choose recurring payments",
+    1
+   ],
+   [
+    "enter credit card details",
+    1
+   ],
+   [
+    "set payment frequency",
+    1
+   ]
+  ],
+  "categories": [
+   [
+    "Billing & Payments",
+    0.81
+   ],
+   [
+    "Account & Login",
+    0.25
+   ],
+   [
+    "Devices & Hardware",
+    0.25
+   ],
+   [
+    "Apps & Software",
+    0.19
+   ]
+  ]
+ },
+ {
+  "id": "repair_appointment",
+  "name": "Repair appointment",
+  "groups": [
+   9
+  ],
+  "n_dialogs": 14,
+  "actions": [
+   [
+    "scheduled appointment",
+    6
+   ],
+   [
+    "scheduled repair appointment",
+    4
+   ],
+   [
+    "checked speaker grill",
+    1
+   ],
+   [
+    "located repair center",
+    1
+   ],
+   [
+    "identified hardware fault",
+    1
+   ],
+   [
+    "scheduled repair",
+    1
+   ],
+   [
+    "checked for debris",
+    1
+   ],
+   [
+    "cleaned lens",
+    1
+   ],
+   [
+    "determined damage",
+    1
+   ],
+   [
+    "offered repair quote",
+    1
+   ],
+   [
+    "applied discount",
+    1
+   ],
+   [
+    "submitted repair center",
+    1
+   ],
+   [
+    "provided repair quote",
+    1
+   ],
+   [
+    "identified fault",
+    1
+   ],
+   [
+    "calculated repair cost",
+    1
+   ]
+  ],
+  "categories": [
+   [
+    "Devices & Hardware",
+    0.86
+   ],
+   [
+    "Repairs & Warranty",
+    0.79
+   ],
+   [
+    "Support & Service",
+    0.64
+   ],
+   [
+    "Account & Login",
+    0.14
+   ]
+  ]
+ },
+ {
+  "id": "technician_visit",
+  "name": "Technician visit",
+  "groups": [
+   11
+  ],
+  "n_dialogs": 14,
+  "actions": [
+   [
+    "scheduled technician visit",
+    7
+   ],
+   [
+    "scheduled technician appointment",
+    4
+   ],
+   [
+    "checked if suction cup was damaged or detached",
+    1
+   ],
+   [
+    "sent replacement suction cup",
+    1
+   ],
+   [
+    "identified router problem",
+    1
+   ],
+   [
+    "provided temporary solution",
+    1
+   ],
+   [
+    "instructed use call forwarding feature",
+    1
+   ],
+   [
+    "suggested restarting devices",
+    1
+   ],
+   [
+    "check hub connection",
+    1
+   ],
+   [
+    "reset hub",
+    1
+   ],
+   [
+    "suggested power cycling",
+    1
+   ],
+   [
+    "offered replacement device",
+    1
+   ],
+   [
+    "processed order",
+    1
+   ],
+   [
+    "scheduled repair appointment",
+    1
+   ],
+   [
+    "offered technician visit",
+    1
+   ]
+  ],
+  "categories": [
+   [
+    "Support & Service",
+    0.71
+   ],
+   [
+    "Devices & Hardware",
+    0.64
+   ],
+   [
+    "Data & Connectivity",
+    0.64
+   ],
+   [
+    "Repairs & Warranty",
+    0.43
+   ]
+  ]
+ },
+ {
+  "id": "device_replacement",
+  "name": "Device replacement",
+  "groups": [
+   10
+  ],
+  "n_dialogs": 43,
+  "actions": [
+   [
+    "processed replacement order",
+    7
+   ],
+   [
+    "processed replacement request",
+    3
+   ],
+   [
+    "offered replacement",
+    3
+   ],
+   [
+    "applied discount",
+    3
+   ],
+   [
+    "checked order status",
+    2
+   ],
+   [
+    "credited account",
+    2
+   ],
+   [
+    "offered replacement case",
+    2
+   ],
+   [
+    "placed order",
+    2
+   ],
+   [
+    "offered refund",
+    2
+   ],
+   [
+    "identified installation problem",
+    2
+   ],
+   [
+    "located order",
+    2
+   ],
+   [
+    "processed replacement",
+    2
+   ],
+   [
+    "identified manufacturing issue",
+    1
+   ],
+   [
+    "sent replacement case",
+    1
+   ],
+   [
+    "applied discount code",
+    1
+   ]
+  ],
+  "categories": [
+   [
+    "Devices & Hardware",
+    0.84
+   ],
+   [
+    "Repairs & Warranty",
+    0.33
+   ],
+   [
+    "Billing & Payments",
+    0.28
+   ],
+   [
+    "Orders, Shipping & Returns",
+    0.26
+   ]
+  ]
+ },
+ {
+  "id": "warranty_claim",
+  "name": "Warranty and insurance claim",
+  "groups": [
+   35
+  ],
+  "n_dialogs": 9,
+  "actions": [
+   [
+    "processed claim",
+    3
+   ],
+   [
+    "filed claim",
+    2
+   ],
+   [
+    "tried different cable",
+    1
+   ],
+   [
+    "processed warranty claim",
+    1
+   ],
+   [
+    "reported device lost",
+    1
+   ],
+   [
+    "suspended service",
+    1
+   ],
+   [
+    "identified unsupported file format",
+    1
+   ],
+   [
+    "offered compatible version download",
+    1
+   ],
+   [
+    "started process",
+    1
+   ],
+   [
+    "upgrade business pro plan",
+    1
+   ],
+   [
+    "guide login",
+    1
+   ],
+   [
+    "select file sharing",
+    1
+   ],
+   [
+    "upload file",
+    1
+   ],
+   [
+    "instructed follow email instructions",
+    1
+   ],
+   [
+    "suspended device",
+    1
+   ]
+  ],
+  "categories": [
+   [
+    "Devices & Hardware",
+    0.89
+   ],
+   [
+    "Repairs & Warranty",
+    0.67
+   ],
+   [
+    "Support & Service",
+    0.22
+   ],
+   [
+    "Apps & Software",
+    0.11
+   ]
+  ]
+ },
+ {
+  "id": "sim_replacement",
+  "name": "SIM replacement",
+  "groups": [
+   31
+  ],
+  "n_dialogs": 16,
+  "actions": [
+   [
+    "processed replacement sim card request",
+    2
+   ],
+   [
+    "sent new sim card",
+    2
+   ],
+   [
+    "identified services unavailable",
+    1
+   ],
+   [
+    "offered alternative options",
+    1
+   ],
+   [
+    "selected local sim card option",
+    1
+   ],
+   [
+    "sent email instructions",
+    1
+   ],
+   [
+    "processed new sim card",
+    1
+   ],
+   [
+    "activated spare sim card",
+    1
+   ],
+   [
+    "replacement sim card",
+    1
+   ],
+   [
+    "power cycle",
+    1
+   ],
+   [
+    "check network compatibility",
+    1
+   ],
+   [
+    "reset network operators",
+    1
+   ],
+   [
+    "check sim card insertion",
+    1
+   ],
+   [
+    "restart phone",
+    1
+   ],
+   [
+    "reset network settings",
+    1
+   ]
+  ],
+  "categories": [
+   [
+    "Devices & Hardware",
+    0.81
+   ],
+   [
+    "Plans & Subscriptions",
+    0.44
+   ],
+   [
+    "Data & Connectivity",
+    0.38
+   ],
+   [
+    "Roaming & International",
+    0.19
+   ]
+  ]
+ },
+ {
+  "id": "reset_network_settings",
+  "name": "Reset network settings",
+  "groups": [
+   16
+  ],
+  "n_dialogs": 24,
+  "actions": [
+   [
+    "reset network settings",
+    5
+   ],
+   [
+    "checked system",
+    2
+   ],
+   [
+    "guided pairing",
+    2
+   ],
+   [
+    "suggested restarting devices",
+    1
+   ],
+   [
+    "checked iot platform",
+    1
+   ],
+   [
+    "checked protocol settings",
+    1
+   ],
+   [
+    "guided factory reset",
+    1
+   ],
+   [
+    "reset passwords",
+    1
+   ],
+   [
+    "restarts phone",
+    1
+   ],
+   [
+    "delete and re-add email account",
+    1
+   ],
+   [
+    "checked for known issues",
+    1
+   ],
+   [
+    "reset vpn settings",
+    1
+   ],
+   [
+    "guided open vpn app",
+    1
+   ],
+   [
+    "select connect button",
+    1
+   ],
+   [
+    "reset account credentials",
+    1
+   ]
+  ],
+  "categories": [
+   [
+    "Data & Connectivity",
+    0.5
+   ],
+   [
+    "Devices & Hardware",
+    0.5
+   ],
+   [
+    "Apps & Software",
+    0.5
+   ],
+   [
+    "Account & Login",
+    0.29
+   ]
+  ]
+ },
+ {
+  "id": "weak_signal",
+  "name": "Weak signal and settings correction",
+  "groups": [
+   14
+  ],
+  "n_dialogs": 15,
+  "actions": [
+   [
+    "sent signal boost",
+    3
+   ],
+   [
+    "corrected issue",
+    2
+   ],
+   [
+    "instructed turn device off and on",
+    1
+   ],
+   [
+    "corrected data plan issue",
+    1
+   ],
+   [
+    "corrected data allocation",
+    1
+   ],
+   [
+    "corrected device settings",
+    1
+   ],
+   [
+    "identified error",
+    1
+   ],
+   [
+    "corrected setup",
+    1
+   ],
+   [
+    "corrected wayilling process issue",
+    1
+   ],
+   [
+    "corrected misconfiguration",
+    1
+   ],
+   [
+    "instructed conversion",
+    1
+   ],
+   [
+    "corrected password reset process",
+    1
+   ],
+   [
+    "corrected network configuration",
+    1
+   ],
+   [
+    "checked network coverage status",
+    1
+   ],
+   [
+    "corrected billing system error",
+    1
+   ]
+  ],
+  "categories": [
+   [
+    "Data & Connectivity",
+    0.47
+   ],
+   [
+    "Apps & Software",
+    0.33
+   ],
+   [
+    "Account & Login",
+    0.27
+   ],
+   [
+    "Plans & Subscriptions",
+    0.2
+   ]
+  ]
+ },
+ {
+  "id": "device_compatibility",
+  "name": "Device compatibility check",
+  "groups": [
+   19
+  ],
+  "n_dialogs": 24,
+  "actions": [
+   [
+    "checked device status",
+    3
+   ],
+   [
+    "checked device compatibility",
+    3
+   ],
+   [
+    "check device compatibility",
+    2
+   ],
+   [
+    "checked device",
+    1
+   ],
+   [
+    "checked operating system",
+    1
+   ],
+   [
+    "identified compatibility issue",
+    1
+   ],
+   [
+    "checked functionality",
+    1
+   ],
+   [
+    "identified software update",
+    1
+   ],
+   [
+    "pushed software update",
+    1
+   ],
+   [
+    "instructed retry",
+    1
+   ],
+   [
+    "checked policy details",
+    1
+   ],
+   [
+    "checked device condition",
+    1
+   ],
+   [
+    "checked imei",
+    1
+   ],
+   [
+    "processed trade-in",
+    1
+   ],
+   [
+    "placed order",
+    1
+   ]
+  ],
+  "categories": [
+   [
+    "Devices & Hardware",
+    0.58
+   ],
+   [
+    "Apps & Software",
+    0.42
+   ],
+   [
+    "Account & Login",
+    0.25
+   ],
+   [
+    "Data & Connectivity",
+    0.21
+   ]
+  ]
+ },
+ {
+  "id": "app_troubleshooting",
+  "name": "App troubleshooting",
+  "groups": [
+   30
+  ],
+  "n_dialogs": 21,
+  "actions": [
+   [
+    "close background apps",
+    3
+   ],
+   [
+    "download app",
+    3
+   ],
+   [
+    "update operating system",
+    2
+   ],
+   [
+    "update firmware",
+    2
+   ],
+   [
+    "restart",
+    1
+   ],
+   [
+    "software update",
+    1
+   ],
+   [
+    "hardware inspection",
+    1
+   ],
+   [
+    "confirm store location",
+    1
+   ],
+   [
+    "confirm store hours",
+    1
+   ],
+   [
+    "check camera enabled",
+    1
+   ],
+   [
+    "close and reopen wallet app",
+    1
+   ],
+   [
+    "check software updates",
+    1
+   ],
+   [
+    "test phone with pubg",
+    1
+   ],
+   [
+    "checked compatible apps",
+    1
+   ],
+   [
+    "identified third-party app-generated ads",
+    1
+   ]
+  ],
+  "categories": [
+   [
+    "Apps & Software",
+    0.76
+   ],
+   [
+    "Devices & Hardware",
+    0.29
+   ],
+   [
+    "Data & Connectivity",
+    0.24
+   ],
+   [
+    "Account & Login",
+    0.14
+   ]
+  ]
+ },
+ {
+  "id": "factory_reset",
+  "name": "Factory reset and safe mode",
+  "groups": [
+   34
+  ],
+  "n_dialogs": 19,
+  "actions": [
+   [
+    "factory reset",
+    3
+   ],
+   [
+    "reset data settings",
+    3
+   ],
+   [
+    "restart phone in safe mode",
+    2
+   ],
+   [
+    "soft reset",
+    1
+   ],
+   [
+    "system update rollback",
+    1
+   ],
+   [
+    "data backup confirmation",
+    1
+   ],
+   [
+    "check coverage",
+    1
+   ],
+   [
+    "check known issues",
+    1
+   ],
+   [
+    "scan for malware",
+    1
+   ],
+   [
+    "remove detected threats",
+    1
+   ],
+   [
+    "perform factory data reset",
+    1
+   ],
+   [
+    "data backup",
+    1
+   ],
+   [
+    "reinstall apps",
+    1
+   ],
+   [
+    "reset controller settings",
+    1
+   ],
+   [
+    "reconfigure controls",
+    1
+   ]
+  ],
+  "categories": [
+   [
+    "Apps & Software",
+    0.79
+   ],
+   [
+    "Devices & Hardware",
+    0.42
+   ],
+   [
+    "Account & Login",
+    0.37
+   ],
+   [
+    "Data & Connectivity",
+    0.21
+   ]
+  ]
+ },
+ {
+  "id": "software_update_restart",
+  "name": "Software update and restart",
+  "groups": [
+   21,
+   2
+  ],
+  "n_dialogs": 70,
+  "actions": [
+   [
+    "restart device",
+    5
+   ],
+   [
+    "check for software updates",
+    4
+   ],
+   [
+    "identified software issue",
+    4
+   ],
+   [
+    "checked for software updates",
+    4
+   ],
+   [
+    "restart phone",
+    4
+   ],
+   [
+    "pushed software update",
+    2
+   ],
+   [
+    "offered temporary fix",
+    2
+   ],
+   [
+    "check phone settings",
+    2
+   ],
+   [
+    "restart router",
+    2
+   ],
+   [
+    "check software updates",
+    2
+   ],
+   [
+    "check notification settings",
+    2
+   ],
+   [
+    "install software updates",
+    2
+   ],
+   [
+    "identified known software issue",
+    2
+   ],
+   [
+    "restart phone in safe mode",
+    2
+   ],
+   [
+    "run diagnostic test",
+    2
+   ]
+  ],
+  "categories": [
+   [
+    "Apps & Software",
+    0.6
+   ],
+   [
+    "Devices & Hardware",
+    0.5
+   ],
+   [
+    "Data & Connectivity",
+    0.34
+   ],
+   [
+    "Calls & Messaging",
+    0.11
+   ]
+  ]
+ },
+ {
+  "id": "basic_steps",
+  "name": "Basic steps: restart, clear cache, log in",
+  "groups": [
+   18,
+   37
+  ],
+  "n_dialogs": 84,
+  "actions": [
+   [
+    "instructed restart device",
+    5
+   ],
+   [
+    "instructed log in",
+    4
+   ],
+   [
+    "instructed",
+    3
+   ],
+   [
+    "instructed download app",
+    3
+   ],
+   [
+    "suggested restarting app",
+    2
+   ],
+   [
+    "instructed clear cache",
+    2
+   ],
+   [
+    "instructed navigation",
+    2
+   ],
+   [
+    "instructed restart",
+    2
+   ],
+   [
+    "suggested restarting phone",
+    2
+   ],
+   [
+    "suggested resetting password",
+    2
+   ],
+   [
+    "flagged account",
+    1
+   ],
+   [
+    "sent code",
+    1
+   ],
+   [
+    "suggested cleaning mounts",
+    1
+   ],
+   [
+    "suggested reattaching phone",
+    1
+   ],
+   [
+    "offered replacement set",
+    1
+   ]
+  ],
+  "categories": [
+   [
+    "Apps & Software",
+    0.54
+   ],
+   [
+    "Devices & Hardware",
+    0.46
+   ],
+   [
+    "Data & Connectivity",
+    0.21
+   ],
+   [
+    "Account & Login",
+    0.19
+   ]
+  ]
+ },
+ {
+  "id": "discounts_promotions",
+  "name": "Discounts and promotions",
+  "groups": [
+   38,
+   36,
+   25
+  ],
+  "n_dialogs": 59,
+  "actions": [
+   [
+    "applied discount",
+    9
+   ],
+   [
+    "offered discount",
+    6
+   ],
+   [
+    "applied 10% discount",
+    3
+   ],
+   [
+    "adjusted data plan",
+    2
+   ],
+   [
+    "checked data usage",
+    2
+   ],
+   [
+    "switched 10gb plan",
+    2
+   ],
+   [
+    "scheduled delivery",
+    2
+   ],
+   [
+    "recommended xyz phone",
+    2
+   ],
+   [
+    "offered 10% discount",
+    2
+   ],
+   [
+    "applied promotion",
+    2
+   ],
+   [
+    "offered alternative plans",
+    2
+   ],
+   [
+    "checked network status",
+    2
+   ],
+   [
+    "guided use data tracking feature",
+    1
+   ],
+   [
+    "switched standard plan",
+    1
+   ],
+   [
+    "checked order",
+    1
+   ]
+  ],
+  "categories": [
+   [
+    "Plans & Subscriptions",
+    0.54
+   ],
+   [
+    "Data & Connectivity",
+    0.44
+   ],
+   [
+    "Promotions & Loyalty",
+    0.37
+   ],
+   [
+    "Devices & Hardware",
+    0.36
+   ]
+  ]
+ },
+ {
+  "id": "new_device_order",
+  "name": "New device order and trade-in",
+  "groups": [
+   28
+  ],
+  "n_dialogs": 32,
+  "actions": [
+   [
+    "processed order",
+    9
+   ],
+   [
+    "listed available devices",
+    3
+   ],
+   [
+    "offered discounted plan",
+    2
+   ],
+   [
+    "listed devices",
+    2
+   ],
+   [
+    "checked eligibility",
+    2
+   ],
+   [
+    "processed trade-in",
+    2
+   ],
+   [
+    "placed order",
+    2
+   ],
+   [
+    "listed available plans",
+    2
+   ],
+   [
+    "update billing information",
+    2
+   ],
+   [
+    "shipped device",
+    1
+   ],
+   [
+    "checked available promotions",
+    1
+   ],
+   [
+    "offered promotion",
+    1
+   ],
+   [
+    "applied discount code",
+    1
+   ],
+   [
+    "waived activation fee",
+    1
+   ],
+   [
+    "identified incompatible case",
+    1
+   ]
+  ],
+  "categories": [
+   [
+    "Devices & Hardware",
+    0.53
+   ],
+   [
+    "Billing & Payments",
+    0.38
+   ],
+   [
+    "Plans & Subscriptions",
+    0.28
+   ],
+   [
+    "Orders, Shipping & Returns",
+    0.28
+   ]
+  ]
+ },
+ {
+  "id": "network_compensation",
+  "name": "Compensation for network problems",
+  "groups": [
+   24
+  ],
+  "n_dialogs": 28,
+  "actions": [
+   [
+    "applied upgrade",
+    4
+   ],
+   [
+    "applied complimentary plan upgrade",
+    2
+   ],
+   [
+    "identified tower issue",
+    2
+   ],
+   [
+    "offered complimentary upgrade",
+    2
+   ],
+   [
+    "identified technical issue",
+    2
+   ],
+   [
+    "applied complimentary 1gb data add-on",
+    2
+   ],
+   [
+    "checked messaging service status",
+    1
+   ],
+   [
+    "applied complimentary month",
+    1
+   ],
+   [
+    "applied discount",
+    1
+   ],
+   [
+    "removed payee",
+    1
+   ],
+   [
+    "reviewed account",
+    1
+   ],
+   [
+    "identified plan setup error",
+    1
+   ],
+   [
+    "applied complimentary data package",
+    1
+   ],
+   [
+    "updated plan",
+    1
+   ],
+   [
+    "identified tower outage",
+    1
+   ]
+  ],
+  "categories": [
+   [
+    "Plans & Subscriptions",
+    0.46
+   ],
+   [
+    "Data & Connectivity",
+    0.43
+   ],
+   [
+    "Support & Service",
+    0.32
+   ],
+   [
+    "Calls & Messaging",
+    0.29
+   ]
+  ]
+ },
+ {
+  "id": "operator_app_setup",
+  "name": "Operator app setup",
+  "groups": [
+   6
+  ],
+  "n_dialogs": 15,
+  "actions": [
+   [
+    "download operator app",
+    2
+   ],
+   [
+    "guided download operator app",
+    1
+   ],
+   [
+    "provided web-based link",
+    1
+   ],
+   [
+    "guided create gmail account",
+    1
+   ],
+   [
+    "guided link operator email",
+    1
+   ],
+   [
+    "guided link union calendar account",
+    1
+   ],
+   [
+    "activated iot feature",
+    1
+   ],
+   [
+    "guided through app download",
+    1
+   ],
+   [
+    "guided open operator app",
+    1
+   ],
+   [
+    "select more tab",
+    1
+   ],
+   [
+    "choose mobile wallet",
+    1
+   ],
+   [
+    "click reset mobile wallet button",
+    1
+   ],
+   [
+    "identified missing add-on",
+    1
+   ],
+   [
+    "added mobile vpn service",
+    1
+   ],
+   [
+    "identified missing mobile vpn feature",
+    1
+   ]
+  ],
+  "categories": [
+   [
+    "Apps & Software",
+    0.67
+   ],
+   [
+    "Plans & Subscriptions",
+    0.2
+   ],
+   [
+    "Devices & Hardware",
+    0.13
+   ],
+   [
+    "IoT & Smart Home",
+    0.13
+   ]
+  ]
+ },
+ {
+  "id": "account_security",
+  "name": "Account security",
+  "groups": [
+   26
+  ],
+  "n_dialogs": 27,
+  "actions": [
+   [
+    "enabled two-factor authentication",
+    2
+   ],
+   [
+    "recommended changing password",
+    2
+   ],
+   [
+    "recommended enabling two-factor authentication",
+    2
+   ],
+   [
+    "identified high network traffic",
+    1
+   ],
+   [
+    "recommended switching wi-fi",
+    1
+   ],
+   [
+    "increased data limit",
+    1
+   ],
+   [
+    "offered international roaming package",
+    1
+   ],
+   [
+    "reset account",
+    1
+   ],
+   [
+    "suggested connecting different wi-fi network",
+    1
+   ],
+   [
+    "diagnosed hotspot device problem",
+    1
+   ],
+   [
+    "sent replacement hotspot",
+    1
+   ],
+   [
+    "offered complimentary 1gb data add-on",
+    1
+   ],
+   [
+    "recommended installing vpn app",
+    1
+   ],
+   [
+    "recommended installing data usage tracker app",
+    1
+   ],
+   [
+    "enabled wi-fi encryption",
+    1
+   ]
+  ],
+  "categories": [
+   [
+    "Data & Connectivity",
+    0.59
+   ],
+   [
+    "Security & Privacy",
+    0.33
+   ],
+   [
+    "Apps & Software",
+    0.33
+   ],
+   [
+    "Devices & Hardware",
+    0.3
+   ]
+  ]
+ }
+]

@@ -1,0 +1,19 @@
+label,f1,support,predicted
+Account & Login,0.437,72,47
+Apps & Software,0.633,113,108
+Billing & Payments,0.44,65,26
+Calls & Messaging,0.61,36,23
+Data & Connectivity,0.716,110,91
+Devices & Hardware,0.661,116,108
+Entertainment & Streaming,0.647,20,14
+IoT & Smart Home,0.118,13,4
+Navigation & Location,0.444,7,2
+"Orders, Shipping & Returns",0.522,16,7
+Other,0.086,52,18
+Plans & Subscriptions,0.606,91,64
+Promotions & Loyalty,0.0,18,0
+Repairs & Warranty,0.375,22,10
+Roaming & International,0.778,31,23
+Security & Privacy,0.623,36,25
+Support & Service,0.317,80,46
+Wearables & Health,0.0,2,0
