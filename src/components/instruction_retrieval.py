@@ -2,10 +2,16 @@ import json
 import re
 from collections import Counter, defaultdict
 from collections.abc import Sequence
+from pathlib import Path
 
 import numpy as np
+import pandas as pd
 from sklearn.cluster import KMeans
 from sklearn.feature_extraction.text import TfidfVectorizer
+
+from src.config import DATA_DIR
+
+KB_DIR = DATA_DIR / "notebook_assets" / "retrieval" / "01_knowledge_base"
 
 # действия, которые есть почти в каждом диалоге и тему не различают
 GENERIC_ACTIONS = [
@@ -127,3 +133,24 @@ def fuse(rankings: Sequence[Sequence[str]], k: int = 5, shift: int = 10) -> list
         for rank, topic in enumerate(ranking):
             score[topic] = score.get(topic, 0) + 1 / (shift + rank)
     return sorted(score, key=score.get, reverse=True)[:k]
+
+
+class ArticleFinder:
+    def __init__(self, kb_dir: Path = KB_DIR, k: int = 3):
+        with open(kb_dir / "knowledge_base.json", encoding="utf-8") as f:
+            articles = json.load(f)["articles"]
+        self._by_id = {a["id"]: a for a in articles}
+        self._by_text = TfidfRetriever(articles)
+        dialogs = pd.read_json(kb_dir / "dialogs.json").set_index("conversation_id")
+        train_topics = pd.read_csv(kb_dir / "train_topics.csv")
+        categories = train_topics.conversation_id.map(dialogs.cats)
+        categories = [[c for c in cats if c != "Other"] for cats in categories]
+        self._by_dict = DictRetriever(categories, train_topics.topic)
+        self._k = k
+
+    def find(self, text: str, intents: Sequence[str]) -> tuple[list[dict], float]:
+        # три статьи по intent и по тексту, и лучшая близость запроса к базе для порога отказа
+        n = len(self._by_id)
+        best_sim = float(self._by_text.scores(text).max())
+        found = fuse([self._by_dict.search(intents, n), self._by_text.search(text, n)], k=self._k)
+        return [self._by_id[i] for i in found], best_sim
