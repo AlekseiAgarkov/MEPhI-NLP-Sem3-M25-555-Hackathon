@@ -1,0 +1,2130 @@
+{
+ "cases": [
+  {
+   "id": "b13950ed7e914fec9973c0173b8da6f8",
+   "kind": "gold",
+   "query": "Hi Josephine, I'm calling about my security services. I'm concerned about the safety of my device and data.\nWell, I've been getting some strange texts and emails that seem fishy. And I'm not sure if my data is secure when I'm using public Wi-Fi.\nYes, please.",
+   "found": [
+    "account_security",
+    "basic_steps",
+    "software_update_restart"
+   ],
+   "gold": "account_security",
+   "sim": 0.17573366625570938
+  },
+  {
+   "id": "899600d7a0fa47b8aa862dcff924ad75",
+   "kind": "gold",
+   "query": "Hi Wynona, I'm having trouble trouble streaming videos on my mobile device. The video keeps buffering and it's really frustrating.\nYeah, I've tried restarting my device and checking my internet connection, but the problem persists. It's really annoying because I love watching videos on my phone during my commute.\nSure, I have an Android 12 Pro and it's running iOS 14.3.",
+   "found": [
+    "software_update_restart",
+    "reset_network_settings",
+    "plan_upgrade_data_limit"
+   ],
+   "gold": "reset_network_settings",
+   "sim": 0.16846427123235
+  },
+  {
+   "id": "097e724fe1dc46e8a5c2ef2b36edd8de",
+   "kind": "gold",
+   "query": "Hi Mariam, I'm calling about my account management. I'm having some issues with my plan and I was hoping you could help me resolve them.\nSure, my account number is #1234567890.\nYeah, I'm having trouble with my data usage. I feel like I'm running out of data too quickly and I'm not sure why. Can you help me figure out what's going on?",
+   "found": [
+    "discounts_promotions",
+    "international_plans",
+    "plan_upgrade_data_limit"
+   ],
+   "gold": "app_troubleshooting",
+   "sim": 0.16107009355267463
+  },
+  {
+   "id": "dd9cd654b9cd4f12bcf71d90f1a5e0dc",
+   "kind": "gold",
+   "query": "Hi Jacklyn, I'm calling about my smart thermostat. I'm having some issues with it.\nWell, it's not connecting on like it's supposed to. I've tried everything, but nothing seems to be working.\nIt's a Nest thermostat, and I noticed the problem a few days ago.",
+   "found": [
+    "basic_steps",
+    "reset_network_settings",
+    "software_update_restart"
+   ],
+   "gold": "app_troubleshooting",
+   "sim": 0.13619788133335128
+  },
+  {
+   "id": "4c021c16299747f4a45abfb03c3f90d3",
+   "kind": "gold",
+   "query": "Hi Joann, I'm calling because I have some questions about the video streaming services you offer. I'm not sure if it's compatible with my operating system or browser.\nI'm using a MacBook Pro with Chrome as my browser.\nYes, I've tried but it's not working properly. The video keeps buffering and it's really frustrating.",
+   "found": [
+    "basic_steps",
+    "app_troubleshooting",
+    "software_update_restart"
+   ],
+   "gold": "basic_steps",
+   "sim": 0.1675617896303976
+  },
+  {
+   "id": "66295bffdee249e298a6f9f345ffd371",
+   "kind": "gold",
+   "query": "Hi Samir, I'm having some trouble setting up my new device. I've tried following the instructions, but I'm just having issues.\nYeah, I've tried all that and it's still not working properly. I'm getting frustrated because I need to use my phone for work.\nSure, my account number is XX1234567890 and I have an iPhone 12 Pro.",
+   "found": [
+    "basic_steps",
+    "device_replacement",
+    "new_device_order"
+   ],
+   "gold": "basic_steps",
+   "sim": 0.17067502933463924
+  },
+  {
+   "id": "331e42d7007c4e2db611904efd4b2c02",
+   "kind": "gold",
+   "query": "Hi Cristina, I'm having some trouble understanding my IoT device's features and capabilities. Can you help me with that?\nSure. I just got this new IoT device and I'm not sure how to use all of the features. For example, I donm not sure how to set up the smart home integration or how to access the device's data analytics.\nSure, my account PIN is 1234.",
+   "found": [
+    "account_security",
+    "basic_steps",
+    "login_help"
+   ],
+   "gold": "basic_steps",
+   "sim": 0.11852868397011448
+  },
+  {
+   "id": "1923c9729fcc4f69b7b47005e690d5f8",
+   "kind": "gold",
+   "query": "Hi Dolores, thanks for picking up my call again. I was just talking to one else from Union Mobile, but we got disconnected. I'm having some issues with my content filtering.\nYeah, I'm not sure what's going on. I've tried to access certain websites and they're blocked, but then sometimes they're not. It's really inconsistent.\nSure, I'm using an iPhone 12 Pro with iOS 14.",
+   "found": [
+    "operator_app_setup",
+    "basic_steps",
+    "login_help"
+   ],
+   "gold": "software_update_restart",
+   "sim": 0.11656285079085486
+  },
+  {
+   "id": "239370a5c48a4def9e084a90e8d568ad",
+   "kind": "gold",
+   "query": "Hi Sanaa, my account number is 1234567890.\nYes, I've been charged for some international calls that I didn't make. I'd like to dispute those charges and request a refund.\nSure, here are the details of the calls:",
+   "found": [
+    "credit_reversed_charges",
+    "refund",
+    "roaming_settings"
+   ],
+   "gold": "credit_reversed_charges",
+   "sim": 0.27930552925526875
+  },
+  {
+   "id": "74d89dc646f04c679f28e6b7b7a0e4cd",
+   "kind": "gold",
+   "query": "Hi Heather, my name is Garnett and my account number is 1234567890.\nYeah, I'm looking to change my plan. I'm currently on the 5GB data, but I think I need more data. Can you tell me what my options are?\nHmm, I'm not sure. I'm really trying to avoid going over my data limit. Is there anything higher I can do to avoid that?",
+   "found": [
+    "plan_change",
+    "plan_upgrade_data_limit",
+    "data_addon"
+   ],
+   "gold": "credit_reversed_charges",
+   "sim": 0.38153441570131286
+  },
+  {
+   "id": "5585b99f651342fba4cb35d63604f6cf",
+   "kind": "gold",
+   "query": "Hi, I'm calling because I'm interested in switching to a different mobile service provider. Can you help me with that?\nSure, my phone number is 555-1234.\nYes, that's right.",
+   "found": [
+    "plan_change",
+    "operator_app_setup",
+    "discounts_promotions"
+   ],
+   "gold": "credit_reversed_charges",
+   "sim": 0.10330239900389666
+  },
+  {
+   "id": "c2a78dd300c34f40a6a6bb87df800b94",
+   "kind": "gold",
+   "query": "Hi, I'm calling about the bill alerts I've been receiving. I don't understand why my bill is so high this month. Can you help me figure out what's going on?\nSure, my account PIN is 1234.\nYeah, I went on a trip to Canada last week and I think that might have something to do with it. But I didn't realize it would cost so much extra.",
+   "found": [
+    "credit_reversed_charges",
+    "login_help",
+    "refund"
+   ],
+   "gold": "credit_reversed_charges",
+   "sim": 0.13297386695442132
+  },
+  {
+   "id": "bbb30abc1a9e448c90ca09fcb455d2a7",
+   "kind": "gold",
+   "query": "Hi Billy, thanks for picking up my call. Yeah'm interested in getting a new international data-only plan. I'm currently abroad and need a plan that will allow me to use data while I'm here. Can you tell me what options are available?\nSure, I'm in Germany right now.\nThat sounds good. Can you also tell me if there are any restrictions on the amount of data I can use? For example, can I use it for streaming videos or music?",
+   "found": [
+    "international_plans",
+    "discounts_promotions",
+    "plan_change"
+   ],
+   "gold": "international_plans",
+   "sim": 0.29578353968987076
+  },
+  {
+   "id": "84fb0b3bfbdd4653a913995cf405d66e",
+   "kind": "gold",
+   "query": "( rudely ) Yeah, it's Shelly. My account number is 1234567890. Now, can you tell me why I was charged for some stupid feature that I didn't even ask for? This is ridiculous!\n(skeptical) Oh, so? That's it it takes? Why didn't anyone do that when I called last time?\n(sighs) Fine. So, what do I need to do now?",
+   "found": [
+    "discounts_promotions",
+    "credit_reversed_charges",
+    "app_troubleshooting"
+   ],
+   "gold": "data_addon",
+   "sim": 0.08643643977414645
+  },
+  {
+   "id": "88831e557b66465088d929bfc2778a12",
+   "kind": "gold",
+   "query": "Hi Burton, I'm calling about my customized plan. I'm trying to upgrade more data to my plan but I'm having some trouble.\nSure. I'm currently on the 5GB plan, but I think a bit more data. I'm not sure if I should upgrade to the 10GB plan or if there's a way to add more data to my current plan.\nSure, it's 1234.",
+   "found": [
+    "plan_upgrade_data_limit",
+    "plan_change",
+    "data_addon"
+   ],
+   "gold": "data_addon",
+   "sim": 0.37869161644888627
+  },
+  {
+   "id": "b3d3d0c7f3ff4288acef4b56f481c73b",
+   "kind": "gold",
+   "query": "Hi Magdalene, I'm calling because I'm having some technical issues with my IoT devices. They seem to be malfunctioning and I'm not sure what's going on.\nSure. I have a few different devices connected to my industrial IoT network, but the main issue is with my temperature sensors. They're not sending accurate readings and I'm getting errors when I try to access the data remotely.\nYes, I've tried that already and it didn't solve the problem. I think it might be a software issue.",
+   "found": [
+    "software_update_restart",
+    "network_compensation",
+    "factory_reset"
+   ],
+   "gold": "device_compatibility",
+   "sim": 0.14181240741012976
+  },
+  {
+   "id": "35727e2d27a54b30b32572852b649d87",
+   "kind": "gold",
+   "query": "Yeah, hi. I have a problem with my phone. The screen is cracked and I think it might be damaged from water.\nUgh, I don't have time for this. Look, I just need to get my phone fixed. can you just help me with that?\nFine. My account PIN is 1234. Now, can you please just fix my phone?",
+   "found": [
+    "software_update_restart",
+    "login_help",
+    "technician_visit"
+   ],
+   "gold": "device_replacement",
+   "sim": 0.09767220837761512
+  },
+  {
+   "id": "81f4dc66efd44e1ebb2b77517dc48825",
+   "kind": "gold",
+   "query": "Hi Manuela, I'm calling about my health tracking device. I've having some issues with it and I was hoping you could help me resolve the problem.\nWell, the device isn't tracking my steps correctly. It's showing that I've only taken a few hundred steps today, but I know I've been walking a lot more than that.\nYes, I've tried both of those things and the issue persists. I'm worried that there might be something wrong with the device.",
+   "found": [
+    "software_update_restart",
+    "reset_network_settings",
+    "discounts_promotions"
+   ],
+   "gold": "device_replacement",
+   "sim": 0.1413913660224471
+  },
+  {
+   "id": "3e03acac39e24682b4729b330ffd0b33",
+   "kind": "gold",
+   "query": "Hi Carolyne, I'm calling because I need a replacement phone stand. My current one is broken and I'm unable to use it anymore.\nSure, I have an iPhone 12 Pro and the stand broke at the base. It just stopped working one day and now my phone won't stay upright when I try to use it.\nSure, my account PIN is 1234.",
+   "found": [
+    "device_replacement",
+    "basic_steps",
+    "discounts_promotions"
+   ],
+   "gold": "device_replacement",
+   "sim": 0.11614184697166215
+  },
+  {
+   "id": "267cbe4c6f84494e8eb4d8412803c03a",
+   "kind": "gold",
+   "query": "Hi Dora, I'm calling to cancel my mobile service. It's just too expensive for me.\nWell, I mostly use my phone for basic tasks like calling and texting. I don't really need all the extraells and whistles.\nThat sounds great! But what about a new device? My current phone is pretty old.",
+   "found": [
+    "new_device_order",
+    "device_replacement",
+    "discounts_promotions"
+   ],
+   "gold": "discounts_promotions",
+   "sim": 0.17506346507596487
+  },
+  {
+   "id": "c4f35acb77c949bea16b3085a8865398",
+   "kind": "gold",
+   "query": "Hi Penny, I'm having some issues with my phone's speed and coverage. Can you help me with that?\nYeah, it's been really slow and sometimes it says \"no service\" even when I'm in an area with good coverage.\nYeah, I've tried that already. It didn't work.",
+   "found": [
+    "software_update_restart",
+    "discounts_promotions",
+    "reset_network_settings"
+   ],
+   "gold": "discounts_promotions",
+   "sim": 0.1005107416370644
+  },
+  {
+   "id": "09203017022e4372a630f36a7529f34c",
+   "kind": "gold",
+   "query": "Hi Ara, I'm calling about my mobile device procurement. I'm having some issues with my current device and I'm looking to upgrade.\nWell, the battery life is really, and the touchscreen is not slow. It's also constantly freezing up on me.\nSure. My account number is 1234567890 and I'm using a iPhone 12 Pro.",
+   "found": [
+    "software_update_restart",
+    "basic_steps",
+    "device_replacement"
+   ],
+   "gold": "discounts_promotions",
+   "sim": 0.1203692170937181
+  },
+  {
+   "id": "fe9a3ca6bc2f4cb3a923c02081707c18",
+   "kind": "gold",
+   "query": "Hi Adeline, I'm calling about I'm experiencing really slow data speeds on my mobile hotspot. I've tried restarting it and checking my plan, but nothing seems to be working.\nSure, I have the Z2000 mobile hotspot device and I'm on the 5GBGB plan.\nYeah, I have three devices connected right now.",
+   "found": [
+    "plan_upgrade_data_limit",
+    "plan_change",
+    "data_addon"
+   ],
+   "gold": "discounts_promotions",
+   "sim": 0.1527318775584065
+  },
+  {
+   "id": "4bfc8430af764841b1f8b2b498b290a2",
+   "kind": "gold",
+   "query": "Hi Mel, I'm having some issues with my gaming controller. It's just not comfortable to use during long gaming sessions. Do you have any suggestions?\nWell, I've been using the same controller for a while now, and my hands start to cramp up after a few hours of playtime. I was hoping for something with better ergonomics or maybe a controller that's designed specifically for long gaming sessions.\nYes, please! That sounds exactly like what I need.",
+   "found": [
+    "discounts_promotions",
+    "basic_steps",
+    "reset_network_settings"
+   ],
+   "gold": "discounts_promotions",
+   "sim": 0.07776838023756008
+  },
+  {
+   "id": "27cc61b08b3d42e597198638883c857d",
+   "kind": "gold",
+   "query": "Hi, I'm calling about my security services. I'm having some issues with my account.\nSure, it's *******.\nYes, my address is ******* and my phone number is *******.",
+   "found": [
+    "basic_steps",
+    "login_help",
+    "factory_reset"
+   ],
+   "gold": "account_security",
+   "sim": 0.12410379370605175
+  },
+  {
+   "id": "89f90c2463c64bfe9b8ca8e30f4a88ff",
+   "kind": "gold",
+   "query": "Hi Bro I'm calling about my international data package. I'm going abroad next week and I want to make sure I have the right plan.\nUgh, really? Can't you just look it up?\nFine. My PIN is 1234.",
+   "found": [
+    "international_plans",
+    "plan_change",
+    "plan_upgrade_data_limit"
+   ],
+   "gold": "international_plans",
+   "sim": 0.28552490044194634
+  },
+  {
+   "id": "1fce306011924682b42f648610719e4c",
+   "kind": "gold",
+   "query": "Hi Jennifer, I'm calling about one of my add-ons. I'm having trouble figuring out how to use it and I was hoping you could help me.\nIt's the international calling add-on. I tried to use it last week to call my family in Mexico, but it didn't work.\nWell, I followed the instructions on the website, but when I tried to make the call, it said that my account wasn't set up for international calling. But I thought that was what the add-on was for?",
+   "found": [
+    "international_plans",
+    "basic_steps",
+    "data_addon"
+   ],
+   "gold": "international_plans",
+   "sim": 0.2643725401363047
+  },
+  {
+   "id": "31c17a4634604337afab8718b6540a1c",
+   "kind": "gold",
+   "query": "Hi Walter, I'm calling about my international SMS plan. I'm planning a trip abroad and want to make sure I have the best plan for my needs.\nSure, it's 1234.\nYes, that sounds good. Can you also tell me how countries are included in this plan-on package?",
+   "found": [
+    "roaming_settings",
+    "international_plans",
+    "plan_change"
+   ],
+   "gold": "international_plans",
+   "sim": 0.21751857855762785
+  },
+  {
+   "id": "ca2c3a34b89c4b19977b17d068ac4c8c",
+   "kind": "gold",
+   "query": "Hi Dickie! Yeah, hi! I'm just calling to inquire about any promotions or discounts that might be available for content partnerships. I'm currently in partner more about the options you have available.\nThat sounds great, thank you! Can you tell me a little bit more about the referral program?\nW's amazing, I love it! How you tell me a little bit more about the 20% off promotion? Is that available for new customers only?",
+   "found": [
+    "discounts_promotions",
+    "plan_change",
+    "international_plans"
+   ],
+   "gold": "discounts_promotions",
+   "sim": 0.20828784594098804
+  },
+  {
+   "id": "adcc479cecd84465b21a938e9ff587a7",
+   "kind": "gold",
+   "query": "Hi Nannie, I'm having some issues with my mobile service. I'm not able to access my data and I'm getting an error message.\nYeah, I've tried that and it's still not working. It's really frustrating because I need to access my data for work.\nSure, my account PIN is 1234.",
+   "found": [
+    "basic_steps",
+    "account_security",
+    "network_compensation"
+   ],
+   "gold": "payment_problem",
+   "sim": 0.13940173925248753
+  },
+  {
+   "id": "a7db33fa757e403ea39893952fa4a4d0",
+   "kind": "gold",
+   "query": "Hi Coy, I'm having some trouble accessing my cloud services from my phone. I've tried everything, but it just won't work.\nI'm using a Samsung Galaxy S21 and I'm trying to access my cloud services from my home in New York City.\nYes, I've tried that already. It's still not working.",
+   "found": [
+    "login_help",
+    "basic_steps",
+    "app_troubleshooting"
+   ],
+   "gold": "payment_problem",
+   "sim": 0.07360282151418286
+  },
+  {
+   "id": "9b5abf755a67433e98fd399d43412bc1",
+   "kind": "gold",
+   "query": "Hi Leslie, thanks for picking up my call again. I'm having some trouble accessing my account information and making changes to my plan. I tried calling earlier, but the call got disconnected.\nSure, my account PIN is 1234.\nYeah, I want to upgrade my data plan and add an international calling feature. But when I try to log in to my account, it keeps saying that my login credentials are incorrect.",
+   "found": [
+    "basic_steps",
+    "login_help",
+    "password_reset"
+   ],
+   "gold": "password_reset",
+   "sim": 0.331808223740719
+  },
+  {
+   "id": "25859deeecf04574846657363ffc6432",
+   "kind": "gold",
+   "query": "Hi Donell, I'm calling about my online community forum. I've been having some issues with it and I need some help.\nWell, I've been trying to access my forum account for the past few days, but I keep getting an error message saying that my username and password are incorrect. But I know I'm using the right credentials.\nSure, my username is \"glennsworld\" and my email address is [insert email address].",
+   "found": [
+    "password_reset",
+    "login_help",
+    "basic_steps"
+   ],
+   "gold": "password_reset",
+   "sim": 0.3460021097811023
+  },
+  {
+   "id": "d7c1bc892331442ebf96e09329debe37",
+   "kind": "gold",
+   "query": "Hi Donie! Yeah, I'm having trouble connecting my phone to my smartwatch and tablet. I've tried everything, but nothing seems to work. It's really frustrating because I need to be able to access my data on all my devices.\nWell, I've tried restarting my phone and watch, but that didn't work. And I'm not sure how to reset my passwords. Can you walk me through that process?\nOkay, that sounds easy enough. But what about my tablet? How do I connect that to my mobile account?",
+   "found": [
+    "reset_network_settings",
+    "factory_reset",
+    "new_device_order"
+   ],
+   "gold": "password_reset",
+   "sim": 0.15886988067842475
+  },
+  {
+   "id": "c8ab9f5fea84440386ea2e9c785f5e25",
+   "kind": "gold",
+   "query": "(angrily) Yes, I've been trying to log in to my account for hours, and it keeps saying \"invalid username or password.\" This is ridiculous!\n(sighs) Fine. (pauses) Okay, I've tried logging in again, but it's still not working.\n(hesitantly) My PIN? I don't feel comfortable sharing that over the phone.",
+   "found": [
+    "password_reset",
+    "basic_steps",
+    "account_security"
+   ],
+   "gold": "password_reset",
+   "sim": 0.20664787168091048
+  },
+  {
+   "id": "cf6bb9a5f53b4750935686ab68c94c0f",
+   "kind": "gold",
+   "query": "Hi Lonie, I'm having some issues with my content bundle billing. Can you help me resolve this problem?\nSure, my account number is 1234567890.\nOh, that's strange. I could have sworn I entered the correct details.",
+   "found": [
+    "credit_reversed_charges",
+    "payment_problem",
+    "basic_steps"
+   ],
+   "gold": "payment_problem",
+   "sim": 0.1210489660620626
+  },
+  {
+   "id": "cd5f3fb75bde430b80ac86a3255feb07",
+   "kind": "gold",
+   "query": "Hi Milissa, I'm having some issues with my phone. I was at the store earlier today and the representative told me that my phone was not eligible for an upgrade. But when I checked online, it said that it was eligible. Can you please clarify this for me?\nSure, my account number is 1234567890 and I'm looking to upgrade my iPhone 8 to the latest model.\nOh, great! Thank you so clarifying that for me, Milissa. What are the next steps to get the upgrade?",
+   "found": [
+    "basic_steps",
+    "software_update_restart",
+    "reset_network_settings"
+   ],
+   "gold": "payment_problem",
+   "sim": 0.13160612969218513
+  },
+  {
+   "id": "54a5b2119c04448783a44b0194b36631",
+   "kind": "gold",
+   "query": "Hi Preston, I'm calling about my business plan. I have some questions about billing and payment options.\nYes, I'm interested in setting up auto-pay. Can you walk me through the process?\nSure, that would be great.",
+   "found": [
+    "credit_reversed_charges",
+    "payment_problem",
+    "plan_change"
+   ],
+   "gold": "payment_problem",
+   "sim": 0.2917107936449461
+  },
+  {
+   "id": "e6d1af0e1211449b9ebb8e2dd51206ac",
+   "kind": "gold",
+   "query": "*sighs* I' help understanding my bill. I can't make sense of all these charges.\n*sighs again* Yeah, I guess so. I just don't understand why my bill is so high this month. I feel like I didn't use my phone that much.\n*pauses* Um, I think I used like 500 minutes and 2GB of data. And no, I don't have any international calls or texts.",
+   "found": [
+    "credit_reversed_charges",
+    "discounts_promotions",
+    "roaming_settings"
+   ],
+   "gold": "plan_change",
+   "sim": 0.1879879724714677
+  },
+  {
+   "id": "4e768b32b7744a7c9569d1e916395c55",
+   "kind": "gold",
+   "query": "Hi Magdalena, I'm calling because I want to check if I'm eligible for a plan upgrade. I've been a customer for a while now and I'm not sure if I'm due for an upgrade.\nSure, it's 1234.\nYes, my address is 123 Main Street.",
+   "found": [
+    "plan_change",
+    "plan_upgrade_data_limit",
+    "discounts_promotions"
+   ],
+   "gold": "plan_change",
+   "sim": 0.3132904738696811
+  },
+  {
+   "id": "6d79bb8a714c4dee85484dcd2464158d",
+   "kind": "gold",
+   "query": "Hi Eddie, I'm calling about my individual data plan. I'm not sure if I'm on the right plan for my needs.\nSure. I'm currently on the 5GB plan, but I find that I'm constantly out of data quite quickly. I mainly use my phone for social media, streaming music, and occasional video calls.\nYes, please. That sounds like it might work better for me.",
+   "found": [
+    "international_plans",
+    "plan_change",
+    "discounts_promotions"
+   ],
+   "gold": "plan_change",
+   "sim": 0.24909203446430456
+  },
+  {
+   "id": "e59d8e746c664ce8816a24a2abce8af5",
+   "kind": "gold",
+   "query": "Hi Salena, yeah I want to remove the international calling feature from my plan.\nUm, my account PIN is 1234.\nYeah, that sounds good. What are my options?",
+   "found": [
+    "plan_change",
+    "discounts_promotions",
+    "international_plans"
+   ],
+   "gold": "plan_change",
+   "sim": 0.21629101180470128
+  },
+  {
+   "id": "b67fd3c3e99841fe9615465c861571f0",
+   "kind": "gold",
+   "query": "Hi, I'm calling about my mobile account management. My name is Laura.\n(agitated) Oh, for crying out loud. I already gave you guys all of that information when I called earlier. Why do I have to keep repeating myself?\n(sighs) Fine. My account PIN is 1234.",
+   "found": [
+    "basic_steps",
+    "password_reset",
+    "credit_reversed_charges"
+   ],
+   "gold": "plan_change",
+   "sim": 0.1603346842202055
+  },
+  {
+   "id": "ae41c813ebf441beaea3f3b0d2c1b4d2",
+   "kind": "gold",
+   "query": "Hi Alton, thanks for picking up my call. My name is Blanch, and I'm calling about my student data plan. My account number is 1234567890.\nYeah, I'm actually looking to upgrade my plan. I need more data for my studies, but I'm not sure which plan would be best for me. Can you help me with that?\nThat sounds great! But what if I need even more data than that?",
+   "found": [
+    "plan_upgrade_data_limit",
+    "international_plans",
+    "plan_change"
+   ],
+   "gold": "plan_change",
+   "sim": 0.2885346962491495
+  },
+  {
+   "id": "a50fde9b1ec14aafbac9f92504cc7515",
+   "kind": "gold",
+   "query": "Hi, I'm calling about my voice and text messaging plans.\nSure, my account PIN is 1234.\nWell, I'm not sure. I just feel like I'm not getting the best deal for my money. Can you explain my current plan and what options are available to me?",
+   "found": [
+    "plan_change",
+    "international_plans",
+    "discounts_promotions"
+   ],
+   "gold": "plan_change",
+   "sim": 0.18932948685154993
+  },
+  {
+   "id": "f5e45d2642624b53aac4f5950632394e",
+   "kind": "gold",
+   "query": "Hi Nathan, I'm calling to cancel my mobile service. It's just too expensive for me.\nWell, I'm on the 5GB plan, but I never use all the data. And I barely make any calls. Mostly, I just use my phone for internet media and messaging.\nThat sounds good, but I'm not sure if I want to stay with Union Mobile. Can you give me a reason why I should?",
+   "found": [
+    "service_cancellation",
+    "network_compensation",
+    "technician_visit"
+   ],
+   "gold": "plan_change",
+   "sim": 0.14443525032317814
+  },
+  {
+   "id": "1edf56c79cef417297ea2b43c58736a3",
+   "kind": "gold",
+   "query": "Hi Evonne, I'm calling about my global data plan. I'm not sure if I havem getting the best deal and I wanted to check if there are any better options available.\nSure. My account number is 1234567890 and I'm on the 5GB international data plan.\nWell, I'm not sure. I just feel like I'm paying too much for what I'm getting. I mostly use my phone for social media and messaging when I', but I don't need a lot of data. But I also want to make sure I have enough data in case I need it.",
+   "found": [
+    "international_plans",
+    "discounts_promotions",
+    "plan_change"
+   ],
+   "gold": "plan_change",
+   "sim": 0.34831987432967565
+  },
+  {
+   "id": "a4257bccb49c4243bf4068436c1446ac",
+   "kind": "gold",
+   "query": "Hi, I'm calling to request assistance with canceling or changing my account or plan.\nSure, my account PIN is 1234.\nYes, I'd like to switch to a different plan that better suits my needs.",
+   "found": [
+    "plan_change",
+    "international_plans",
+    "data_addon"
+   ],
+   "gold": "plan_change",
+   "sim": 0.3181316424369536
+  },
+  {
+   "id": "9e3cdf2fbeb642bb9162a72808a6ad0c",
+   "kind": "gold",
+   "query": "Hi Otis, I'm calling about my bundled plans. I'm not sure if I'm getting the best deal and I wanted some questions.\nSure, I have the 5GB0MB data plan, 500 minutes, and unlimited texts. But I'm not sure if that's enough data for my usage. And I'm also wondering if there ares a better plan that includes more features.\nYes, please would be great.",
+   "found": [
+    "international_plans",
+    "discounts_promotions",
+    "plan_change"
+   ],
+   "gold": "plan_change",
+   "sim": 0.3090156240804232
+  },
+  {
+   "id": "4dfbc4cd745646ee84c897ff575d85d3",
+   "kind": "gold",
+   "query": "Hi, I'm calling about the helpdesk support I received last time. I didnm having the same issue again.\nYeah, my. My name is Lori Smith. My phone number is 555-1234.\nYeah, I was told that my issue would be fixed, but it's still not working properly I'm getting frustrated because I've been paying for a service that I'm not getting.",
+   "found": [
+    "service_cancellation",
+    "technician_visit",
+    "network_compensation"
+   ],
+   "gold": "plan_change",
+   "sim": 0.10604031484010691
+  },
+  {
+   "id": "0714c919da6f4b57bc9310df580950df",
+   "kind": "gold",
+   "query": "Hi Katie, I'm calling because I need a data plan that includes international data roaming.\nSure, I'll be traveling to Europe for two weeks.\nYes, please.",
+   "found": [
+    "roaming_settings",
+    "international_plans",
+    "data_addon"
+   ],
+   "gold": "plan_change",
+   "sim": 0.39388808183292656
+  },
+  {
+   "id": "dfcd455965e644af8adb1198ec5c980a",
+   "kind": "gold",
+   "query": "Hi, I'm calling about my data cap. I just got a notification that I've reached my limit and I'm fur sure why. Can you help me understand out what's going on?\nSure, my account PIN is 1234.\nYeah, I've been watching a lot of videos on YouTube and downloading some movies. But I thought my plan had unlimited data.",
+   "found": [
+    "plan_upgrade_data_limit",
+    "data_addon",
+    "plan_change"
+   ],
+   "gold": "plan_upgrade_data_limit",
+   "sim": 0.290825697963471
+  },
+  {
+   "id": "0f148d73554446f2a013b2fbaff6d3c9",
+   "kind": "gold",
+   "query": "Hi Cari, I'm calling about the call conferencing feature on my phone. I'm having some trouble with it.\nYeah, sure. I'm trying to set up a conference call with my team, but I'm having trouble connecting the calls. It keeps saying thatcall failed\" when I try to merge the calls.\nYes, I've tried both of those things and the problem persists.",
+   "found": [
+    "software_update_restart",
+    "basic_steps",
+    "network_compensation"
+   ],
+   "gold": "plan_upgrade_data_limit",
+   "sim": 0.14326890853579446
+  },
+  {
+   "id": "fd583d5ae2e74f72871809f3e99d76e9",
+   "kind": "gold",
+   "query": "Hi Suzanne, I'm calling because I'm having some issues with my streaming plan. I'm experiencing a lot of buffering and poor video quality when I try to watch videos online.\nI'm using a Samsung Galaxy S21 and I'm trying to stream videos from Netflix and Hulu.\nYes, I've tried both of those things and the problem persists.",
+   "found": [
+    "software_update_restart",
+    "plan_change",
+    "plan_upgrade_data_limit"
+   ],
+   "gold": "plan_upgrade_data_limit",
+   "sim": 0.13351561372968498
+  },
+  {
+   "id": "89f9c43f21a74004b34a90308a3978db",
+   "kind": "gold",
+   "query": "Hi Leana, thanks for picking up my call. I'm having some issues with my cloud gaming subscription. I'm not sure if it's been activated correctly, and I'm unable able to access some of the games that I should have access to.\nSure, my account number is 1234567890 and my email address is [ruth@email.com](mailto:ruth@example.com).\nOh, thank goodness! I was worried that I was going to have to wait for ages to get this sorted out.",
+   "found": [
+    "login_help",
+    "basic_steps",
+    "account_security"
+   ],
+   "gold": "plan_upgrade_data_limit",
+   "sim": 0.18166844193712703
+  },
+  {
+   "id": "7ff014595241459583b8a719d0ccf82a",
+   "kind": "gold",
+   "query": "Hi Audrey, I'm calling because my voice and text plans. I'm not trouble figuring out if my device is compatible with my plan.\nSure, I have an iPhone 12 Pro and I'm on the Unlimited Talk and Text plan. But when I try to use certain features like Wi-Fi calling, it doesn't seem to work properly.\nSure, it's 1234.",
+   "found": [
+    "plan_change",
+    "international_plans",
+    "discounts_promotions"
+   ],
+   "gold": "plan_upgrade_data_limit",
+   "sim": 0.20234966328117782
+  },
+  {
+   "id": "52688504098340beb7de6ac8b7c29e7a",
+   "kind": "gold",
+   "query": "Hi, I'm having trouble accessing certain apps and websites on my phone. Can you help me figure out what's going on?\nYeah, it's mostly slow loading times. It's really frustrating because I need to access these apps for work.\nI'm using an iPhone 12 Pro and it's running iOS 14.3.",
+   "found": [
+    "software_update_restart",
+    "basic_steps",
+    "login_help"
+   ],
+   "gold": "plan_upgrade_data_limit",
+   "sim": 0.09055199206924475
+  },
+  {
+   "id": "95bdd9372fee41ea8ebbb4f8734e64ba",
+   "kind": "gold",
+   "query": "Hi Gabrielle, thanks for picking up my call again. I'm having trouble accessing certain gaming platforms and services on my phone device. It keeps saying that my connection is unstable or that there's a server error.\nYeah, sure. I'm trying to play Fortnite and Minecraft, but I keep getting kicked out of the game. It's really frustrating.\nYeah, I've tried all of that. It's still not working.",
+   "found": [
+    "basic_steps",
+    "software_update_restart",
+    "app_troubleshooting"
+   ],
+   "gold": "plan_upgrade_data_limit",
+   "sim": 0.14928355680818975
+  },
+  {
+   "id": "c8bce3e727f042e989efa345b969fcaf",
+   "kind": "gold",
+   "query": "Hi, hi. I've been having a lot of problems with my calls lately. They keep dropping and the audio quality is really poor. It's like I'm talking into a tin can or something.\nSure, it's a Samsung Galaxy S21.\nYeah, I've tried that already. It didn't work.",
+   "found": [
+    "network_compensation",
+    "basic_steps",
+    "password_reset"
+   ],
+   "gold": "network_compensation",
+   "sim": 0.1164204473397366
+  },
+  {
+   "id": "56a2f3cc683a42c69c7dd52a9517ff1c",
+   "kind": "gold",
+   "query": "Hi Ada, I'm calling about my IoT connectivity solutions. I've been having some issues and I need them resolved now.\nYeah, I'm not getting the coverage I need for my devices. I've tried everything, but nothing seems to work.\nI have a few different devices, including a smart thermostat and some security cameras. I need them to be connected at all times, but the signal keeps dropping.",
+   "found": [
+    "software_update_restart",
+    "basic_steps",
+    "plan_change"
+   ],
+   "gold": "plan_upgrade_data_limit",
+   "sim": 0.18692583809895696
+  },
+  {
+   "id": "b4a51e584fc940caa92f5b9acd7e983e",
+   "kind": "gold",
+   "query": "Hi Dale, I'm calling about my IoT connectivity solutions. I'm having some issues with my devices connecting to the network.\nSure. I have a few smart home devices and a couple of wearables that aren't connecting to the network properly. Sometimes they connect fine, but other times they just won't connect at all.\nYes, I've tried that and it''t seem to be working. I think it might be an issue with my plan or the network.",
+   "found": [
+    "reset_network_settings",
+    "device_compatibility",
+    "basic_steps"
+   ],
+   "gold": "network_compensation",
+   "sim": 0.25651290365029583
+  },
+  {
+   "id": "ba37f54dc1cb4e2f8181cfeb02574fef",
+   "kind": "gold",
+   "query": "Hi, I just got a notification that I've exceeded my data limit and I'm wondering if I can get a data limit increase or upgrade my plan.\nSure, it's 1234.\nYeah, that sounds good. How much would that cost?",
+   "found": [
+    "plan_upgrade_data_limit",
+    "data_addon",
+    "plan_change"
+   ],
+   "gold": "plan_upgrade_data_limit",
+   "sim": 0.49180464601269613
+  },
+  {
+   "id": "ea18dc02e0f04a05b171187037147ee2",
+   "kind": "gold",
+   "query": "Hi, I'm calling because I need help optimizing my data plan. I feel like I'm using too much data and I want to make sure I'm on the best plan for my needs.\nSure. I'm currently on the 5GB plan, but I find that going over my limit quite often. I mostly use my phone for social media, streaming music, and browsing the internet.\nHmm, I'm not sure. How much does the 10GB plan cost?",
+   "found": [
+    "plan_upgrade_data_limit",
+    "plan_change",
+    "data_addon"
+   ],
+   "gold": "plan_upgrade_data_limit",
+   "sim": 0.23611901804349358
+  },
+  {
+   "id": "e2cdc23757d4493dba670bb2163ffbb8",
+   "kind": "gold",
+   "query": "Hi, I'm having some issues with my Mobile TV. I'm trying to watch a show, but it's not loading properly.\nSure, my account number is 1234567890.\nYes, like I said, I'm trying to watch a show, but it's not loading properly. It just keeps buffering and won't play.",
+   "found": [
+    "basic_steps",
+    "factory_reset",
+    "operator_app_setup"
+   ],
+   "gold": "plan_upgrade_data_limit",
+   "sim": 0.16895144443012133
+  },
+  {
+   "id": "3cc4ba73ea92452cbff38cf844898a13",
+   "kind": "gold",
+   "query": "Hi Marlene, I'm having some issues with my fitness tracker. It's not syncing properly, and I'm not sure what to do.\nWell, I've tried restarting the tracker and my phone, but that didn't work. And I've also checked the Bluetooth connection, but it seems won't sync.\nSure, my account number is 1234567890, and my password is password123.",
+   "found": [
+    "basic_steps",
+    "device_compatibility",
+    "software_update_restart"
+   ],
+   "gold": "plan_upgrade_data_limit",
+   "sim": 0.17675052457944107
+  },
+  {
+   "id": "a80ea9f7f36442f4bcebbb29f32a8d88",
+   "kind": "gold",
+   "query": "Hi Virginia, I'm having about my mobile cloud plan. I'm not sure if I'm getting the best deal and I wanted to check if there are any better options available.\nSure. I'm currently on the 5GB plan, but I feel like I'm running out of data too quickly. I'm not sure if I should upgrade to the 10GB plan or if there's a different plan that would be better suited for me.\nYes, that sounds great. Can you also tell me about any other features that I with the 10GB plan?",
+   "found": [
+    "plan_change",
+    "plan_upgrade_data_limit",
+    "international_plans"
+   ],
+   "gold": "plan_upgrade_data_limit",
+   "sim": 0.24072045724343713
+  },
+  {
+   "id": "bcc53358e6634e9a8a9b2dcca5fb4c89",
+   "kind": "gold",
+   "query": "Hi, I'm calling because I need to change my roaming plan or add-on.\nWell, I'm currently on the Prem5GB roaming plan, but I needm going to be traveling abroad for a few weeks and I think I'll need more data. Can I upgrade to the 10GB plan?\nSure, it's 1234.",
+   "found": [
+    "plan_change",
+    "international_plans",
+    "plan_upgrade_data_limit"
+   ],
+   "gold": "plan_upgrade_data_limit",
+   "sim": 0.27678787164162444
+  },
+  {
+   "id": "b910e43b4daa4d0aa39c323c9afa10ce",
+   "kind": "gold",
+   "query": "Hi Demario, I'm calling about my upgraded smartphone. I'm having some issues with it.\nWell, the battery life is really short and the touchscreen is not responding properly.\nYes, I've tried all of those things and they haven't worked.",
+   "found": [
+    "basic_steps",
+    "reset_network_settings",
+    "device_compatibility"
+   ],
+   "gold": "repair_appointment",
+   "sim": 0.16064720432185153
+  },
+  {
+   "id": "71adec2038744543aacc68e2255d3bdd",
+   "kind": "gold",
+   "query": "Hi Hulda, I'm calling because my device's battery life is draining really quickly and I'm not sure why. Can you help me figure out what's going on?\nSure. It's a Union Mobile device, and it's only a few months old. But over the past week or so, the battery has been draining really fast. Sometimes it goes from fully charged to almost dead in just a few hours, even when I'm not using it.\nIt's a Union Mobile X4, and no, nothing else out of the ordinary has been happening. Just the rapid battery drain.",
+   "found": [
+    "device_replacement",
+    "new_device_order",
+    "basic_steps"
+   ],
+   "gold": "repair_appointment",
+   "sim": 0.16115726266514718
+  },
+  {
+   "id": "f05f04247c9c43d4b9efa892fe9f0f1b",
+   "kind": "gold",
+   "query": "Hi Sharon, my apologies for not having that information readily available. I'm calling about my warranty and support options for my mobile device. Can you help me with that?\nSure, let serial number is F456789.\nYes, I've been having some trouble with my screen crack It's been cracked for a few weeks now, and I was wondering if it's still under warranty.",
+   "found": [
+    "warranty_claim",
+    "device_replacement",
+    "new_device_order"
+   ],
+   "gold": "repair_appointment",
+   "sim": 0.1866273820705698
+  },
+  {
+   "id": "80c3f693953f4718834fde4dbef66f72",
+   "kind": "gold",
+   "query": "Hi Barbara, my name is Ulysses, and my account number is 1234567890. I'm calling because my phone's battery is draining really quickly, and I'm not sure what's going on.\nYeah, my phone has been dying within fast, like within a few hours even when I'm not using it. And sometimes it shuts off completely. It's really frustrating because I need my phone for work.\nIt's a Galaxy S22, and I think it's running Android 11.",
+   "found": [
+    "reset_network_settings",
+    "software_update_restart",
+    "basic_steps"
+   ],
+   "gold": "repair_appointment",
+   "sim": 0.08324159595091195
+  },
+  {
+   "id": "531741c4e0fb41a9ac78893d01ee883d",
+   "kind": "gold",
+   "query": "Hi Dollie, I'm calling about my mobile phone battery. I tried replacing it myself, but it's not working properly.\nSure, my account number is XX1234567890.\nWell, it's just not holding its charge like it used to. It drains really quickly and sometimes shuts off unexpectedly.",
+   "found": [
+    "basic_steps",
+    "software_update_restart",
+    "credit_reversed_charges"
+   ],
+   "gold": "repair_appointment",
+   "sim": 0.13716397994557408
+  },
+  {
+   "id": "284236ab2fd440cb85552d570f65b748",
+   "kind": "gold",
+   "query": "Hi Daisy, I'm calling to inquire about the roaming rates for Spainzerbaijan. Can you please let me know the rates for voice calls, SMS, and data usage while I'm there?\nSure, my account PIN is 1234.\nWow, that's quite expensive. Is there anything else I can do to avoid high charges while roaming in Azerbaijan?",
+   "found": [
+    "roaming_settings",
+    "international_plans",
+    "credit_reversed_charges"
+   ],
+   "gold": "roaming_settings",
+   "sim": 0.3221385933513318
+  },
+  {
+   "id": "a1e263a68ae544dc890d65b3603f888f",
+   "kind": "gold",
+   "query": "Hi Daisy, I'm calling about my roaming management. I'm going abroad next week and I want to make sure my phone works properly.\nSure, my account PIN is 1234.\nI'll be going to Japan for a week.",
+   "found": [
+    "roaming_settings",
+    "device_compatibility",
+    "account_security"
+   ],
+   "gold": "roaming_settings",
+   "sim": 0.27916967116980324
+  },
+  {
+   "id": "8114be1dadce407585e437d23d16c54a",
+   "kind": "gold",
+   "query": "Hi Eldon, I'm calling to check if my phone will work in Japan. I'm planning a trip there soon.\nSure, I have an iPhone 12 Pro and I'm on the Premium Plan.\nThat's great to hear! How much will it cost me?",
+   "found": [
+    "international_plans",
+    "plan_change",
+    "discounts_promotions"
+   ],
+   "gold": "roaming_settings",
+   "sim": 0.18907035347400433
+  },
+  {
+   "id": "df3be57e518a40459c7d1c1cb029f1bb",
+   "kind": "gold",
+   "query": "Hi Jasmin, I'm calling about my international data-only plan. I want to check if my plan allows for international data roaming.\nSure, it's 1234567890.\nYes, please.",
+   "found": [
+    "roaming_settings",
+    "international_plans",
+    "plan_change"
+   ],
+   "gold": "roaming_settings",
+   "sim": 0.40312062864013365
+  },
+  {
+   "id": "46002b5737a1496595903ee574bdd1e8",
+   "kind": "gold",
+   "query": "Hi Nova, I'm calling about my international data passes. I'm planning a trip abroad and I want to make sure I have the right plan for my needs.\nSure, my account PIN is 1234.\nI'll be visiting France, Italy, and Spain for two weeks.",
+   "found": [
+    "roaming_settings",
+    "international_plans",
+    "plan_change"
+   ],
+   "gold": "roaming_settings",
+   "sim": 0.3750712205208829
+  },
+  {
+   "id": "845364d0f7ce4390b6214c571ab1b73f",
+   "kind": "gold",
+   "query": "Hi Fidel, I'm calling about my data roaming plan. I'm having some trouble understanding the rates and I was hoping you could help me out.\nWell, I was traveling abroad recently and I noticed that my data usage was much higher than I expected. I'm not sure why that is and I'm worried that I might have accidentally signed up for a plan that doesn't suit my needs.\nSure, my account number is 1234567890 and I believe I'm on the \"Global Traveler\" plan.",
+   "found": [
+    "roaming_settings",
+    "international_plans",
+    "plan_change"
+   ],
+   "gold": "roaming_settings",
+   "sim": 0.23634025884341958
+  },
+  {
+   "id": "d9491f97213e464ea94416daaef3d111",
+   "kind": "gold",
+   "query": "Hi, I'm calling about my roaming management. I've been trying to resolve this issue for weeks now, and I'm getting really frustrated.\n(sighs) Fine. My account number is 1234567890.\n(imppatiently) Yes, just fix it already.",
+   "found": [
+    "credit_reversed_charges",
+    "password_reset",
+    "basic_steps"
+   ],
+   "gold": "roaming_settings",
+   "sim": 0.3675030371189671
+  },
+  {
+   "id": "3f8fc0a1e3da4c89a14347be29332209",
+   "kind": "gold",
+   "query": "Hi Andrea, I'm calling about my roaming protection. I'm going to a trip soon and I want to make sure my phone is protected while I'm abroad.\nSure, my account PIN is 1234.\nYes, please. And can you also add an international calling plan?",
+   "found": [
+    "roaming_settings",
+    "international_plans",
+    "plan_change"
+   ],
+   "gold": "roaming_settings",
+   "sim": 0.32695129629930403
+  },
+  {
+   "id": "b926a364c9344b829cf1738385edd947",
+   "kind": "gold",
+   "query": "Hi, I'm calling to check my current balance and usage.\nSure, my account PIN is 1234.\nYes, that would be great.",
+   "found": [
+    "discounts_promotions",
+    "plan_change",
+    "international_plans"
+   ],
+   "gold": "roaming_settings",
+   "sim": 0.15201433470729467
+  },
+  {
+   "id": "4b85179b3c3c451fad7b750686a0ef27",
+   "kind": "gold",
+   "query": "Hi Benita, I'm calling about my international travel assistance. I'm planning a trip abroad and I want to make sure I have the proper coverage.\nSure, my account number is * (provides account number)\nI'll be traveling to Europe for two weeks.",
+   "found": [
+    "roaming_settings",
+    "international_plans",
+    "credit_reversed_charges"
+   ],
+   "gold": "roaming_settings",
+   "sim": 0.28130268080658183
+  },
+  {
+   "id": "1d17afc30468411ebd44311c4e7d174b",
+   "kind": "gold",
+   "query": "Hi Melanie, thanks for picking up my call. My account number is 1234567890.\nYes, that's right. I'm planning a trip abroad and want to make sure I have the best roaming package for my needs.\nThat sounds good, but I'm not sure if it's the best option for me. Can you tell me more about the other roaming bundles you offer?",
+   "found": [
+    "roaming_settings",
+    "international_plans",
+    "plan_change"
+   ],
+   "gold": "roaming_settings",
+   "sim": 0.29252123632323296
+  },
+  {
+   "id": "8400c19a83364e16b6690cd2bf8097c9",
+   "kind": "gold",
+   "query": "Hi Darrel, I'm calling to I need to activate international roaming on my account. I'll be traveling abroad soon and I want to make sure I have service while I'm there.\nSure, my account number is 1234567890 and I'll be traveling to Italy from June 1st to June 15th.\nYes, I have a compatible device and it's currently turned off.",
+   "found": [
+    "roaming_settings",
+    "international_plans",
+    "sim_replacement"
+   ],
+   "gold": "roaming_settings",
+   "sim": 0.4039110753910875
+  },
+  {
+   "id": "af33a138c9614f0eb5bdae251ed1cd19",
+   "kind": "gold",
+   "query": "Hi Dennis, I'm calling to cancel my mobile service. I'm not getting good coverage in my area and I'm tired up with it.\nSure, my account PIN is 1234.\nYes, I'm constantly dropping calls and my data speeds are really slow. It's really frustrating because I rely on my phone for work.",
+   "found": [
+    "service_cancellation",
+    "network_compensation",
+    "plan_change"
+   ],
+   "gold": "service_cancellation",
+   "sim": 0.17235495315124327
+  },
+  {
+   "id": "75a4e12f6b1c496f94f3579cc8056a21",
+   "kind": "gold",
+   "query": "Hi, I'm calling to cancel my mobile service. I'm not getting good coverage in my area and I'm fed not happy with the service.\nSure, my account PIN is 1234.\nYeah, I've been having trouble getting signal at my house and when I'm on the road. It's really frustrating.",
+   "found": [
+    "service_cancellation",
+    "technician_visit",
+    "network_compensation"
+   ],
+   "gold": "service_cancellation",
+   "sim": 0.2270059143006044
+  },
+  {
+   "id": "c8c03c8937be4bd4b070834b052c388e",
+   "kind": "gold",
+   "query": "Hi Iva, I'm calling to cancel my mobile service. I received a better offer from Mint Mobile and I want to switch to them.\nSure, my account number is 1234567890.\nYes, that's correct. I want to switch to Mint Mobile. They're offering me a free phone and a lower monthly rate of $30 for unlimited talk, text, and data.",
+   "found": [
+    "service_cancellation",
+    "network_compensation",
+    "technician_visit"
+   ],
+   "gold": "service_cancellation",
+   "sim": 0.12654016538809545
+  },
+  {
+   "id": "632f0b3b01da4a92b02ba56440886f0f",
+   "kind": "gold",
+   "query": "Hi Frank, yeah, I'm having some trouble with my data connection while travel'm abroad. I've tried turning it off and on, but it still isn't working.\nI'm in France right now.\nSure, that sounds good.",
+   "found": [
+    "basic_steps",
+    "discounts_promotions",
+    "plan_upgrade_data_limit"
+   ],
+   "gold": "sim_replacement",
+   "sim": 0.16582196967946697
+  },
+  {
+   "id": "19f6f43380d64f83a77b45b3b0289afd",
+   "kind": "gold",
+   "query": "Hi, I'm having some issues with my 4G LTE connectivity while abroad. I'm trying to use international roaming, but it's not working properly.\nYeah, I'm getting a message that says \"No Service\" even though I'm in an area with good coverage. It's really frustrating because I need to stay connected for work.\nI'm in Germany right now.",
+   "found": [
+    "roaming_settings",
+    "international_plans",
+    "discounts_promotions"
+   ],
+   "gold": "sim_replacement",
+   "sim": 0.35622606473584817
+  },
+  {
+   "id": "95a27718fc9a4e1990c89ce11b541a40",
+   "kind": "gold",
+   "query": "Hi Easter, I'm calling about the security software on my phone. I've been having some issues with it and I need help troubleshooting.\nYeah, I've tried restarting my phone and reinstalling the software, but nothing seems to be working. I'm wor a lot of pop-ups and errors.\nSure, my account number is 1234567890.",
+   "found": [
+    "software_update_restart",
+    "factory_reset",
+    "basic_steps"
+   ],
+   "gold": "sim_replacement",
+   "sim": 0.19347708931998325
+  },
+  {
+   "id": "e729b77bbcde404daabcfbfb46a5a162",
+   "kind": "gold",
+   "query": "Yeah, I'm having a lot of trouble activating my Global SIM card. I've tried multiple times, but it just doesn't seem to work.\nSure, my account number is 1234567890, and the SIM card number is 0123456789.\nNo, I haven't. Will that fix the problem?",
+   "found": [
+    "sim_replacement",
+    "basic_steps",
+    "software_update_restart"
+   ],
+   "gold": "sim_replacement",
+   "sim": 0.5220128524030699
+  },
+  {
+   "id": "13bdf1eabb6e41e998fade1042b30af2",
+   "kind": "gold",
+   "query": "Hi Jayson, I'm having some issues with my mobile identity protection. I tried to activate it on my phone, but it's not working properly.\nYes, I keep getting a message that says \"Invalid Sim Card\" when I try to activate the feature.\nSure, it's 1234.",
+   "found": [
+    "basic_steps",
+    "password_reset",
+    "reset_network_settings"
+   ],
+   "gold": "sim_replacement",
+   "sim": 0.3945355233533169
+  },
+  {
+   "id": "4a695785db2a481183b8e02b568043f3",
+   "kind": "gold",
+   "query": "Hi Maureen, I'm having some trouble setting up my mobile hotspot on my device. Can you help me with that?\nWell, I've tried to follow the instructions provided by Union Mobile, but I's just not working for I'm not sure what I'm doing wrong.\nSure, it's a Samsung Galaxy S21.",
+   "found": [
+    "basic_steps",
+    "device_replacement",
+    "warranty_claim"
+   ],
+   "gold": "software_update_restart",
+   "sim": 0.1492334486381786
+  },
+  {
+   "id": "79ceff176fb04e74b611da03b419d844",
+   "kind": "gold",
+   "query": "(in a rude tone) Yeah, whatever. My name is Andres, and I'm having problems with my gaming headset. It's not working properly, and I'm getting really frustrated.\n(sighing) The audio is cutting out and the mic isn't picking up my voice. It's like, super annoying.\n(sarcastically) Oh, wow. That's brilliant brilliant idea. Never thought of that before.",
+   "found": [
+    "basic_steps",
+    "international_plans",
+    "app_troubleshooting"
+   ],
+   "gold": "software_update_restart",
+   "sim": 0.08162602661770535
+  },
+  {
+   "id": "c6d42d0089924be1844039c38c157fab",
+   "kind": "gold",
+   "query": "Yeah, hi. I'm having some trouble getting my Agricultural IoT devices to work properly with my phone. I've tried everything I but nothing seems to be working.\nIt's a Samsung Galaxy S21 Ultra, and it's running Android 12.\nYeah, I've checked that already. It says that it's compatible, but it's still not working.",
+   "found": [
+    "basic_steps",
+    "new_device_order",
+    "software_update_restart"
+   ],
+   "gold": "software_update_restart",
+   "sim": 0.11346116534650023
+  },
+  {
+   "id": "602407e7d749494a9e47e55410003461",
+   "kind": "gold",
+   "query": "Hi, my name is April, and I'm calling about my Accessibility Support with Union Mobile. I'm having some trouble with my service.\nSure, my account PIN is 1234.\nYes, I've been having trouble accessing certain features on my phone. I have a visual impairment, and I need assistance use screen reader software to navigate my device. However, the software isn't working properly, and I'm unable to access certain apps and features.",
+   "found": [
+    "software_update_restart",
+    "service_cancellation",
+    "basic_steps"
+   ],
+   "gold": "software_update_restart",
+   "sim": 0.15413498509840926
+  },
+  {
+   "id": "fc8f32d48b6e4b348bde6a3190fd4b55",
+   "kind": "gold",
+   "query": "Hi Reuben, I'm having some issues with my VR and AR accessories. Can you help me troubleshoot?\nWell, I'm having trouble connecting my VR headset to my phone. It keeps saying that it's not compatible.\nSure, I have a Samsung Galaxy S21 and a Oculus Quest 2.",
+   "found": [
+    "basic_steps",
+    "reset_network_settings",
+    "software_update_restart"
+   ],
+   "gold": "software_update_restart",
+   "sim": 0.17871282798082305
+  },
+  {
+   "id": "782a371942ae4250bf3b7c4115f4af16",
+   "kind": "gold",
+   "query": "Hi, I'm having some trouble with my 5G streaming in certain locations. Can you help me with that?\nSure, my name is Joyce and my account number is 1234567890.\nYes, I've tried that already and it didn't work.",
+   "found": [
+    "basic_steps",
+    "account_security",
+    "credit_reversed_charges"
+   ],
+   "gold": "technician_visit",
+   "sim": 0.13297386695442132
+  },
+  {
+   "id": "2a87ef9a26e7449d84edd5272071d5ab",
+   "kind": "gold",
+   "query": "Hi Richard, my name is Serena, and my account number is 1234567890.\nYeah, I've been having some problems with my phone. The screen has been cracked for a few days now, and I'm not sure if it's covered under my insurance plan.\nSure, it's an iPhone 12 Pro, and the serial number is ABCXXXXX.",
+   "found": [
+    "warranty_claim",
+    "international_plans",
+    "device_replacement"
+   ],
+   "gold": "warranty_claim",
+   "sim": 0.13901504057862593
+  },
+  {
+   "id": "d3b2b1570cfa4cba905af467240d4a7e",
+   "kind": "gold",
+   "query": "Hi, I'm having some issues with my Mobile VPN. It keeps dropping connections and performing poorly.\nI'm using an iPhone 12 Pro and the latest software version. It just keeps disconnecting and it's really frustrating.\nYeah, I already checked. It's up to date.",
+   "found": [
+    "software_update_restart",
+    "basic_steps",
+    "app_troubleshooting"
+   ],
+   "gold": "weak_signal",
+   "sim": 0.14397987663200587
+  },
+  {
+   "id": "32ee559007ee441193d88d567a38593f",
+   "kind": "gold",
+   "query": "Hi Kianna, I'm having some issues with my smart thermostat. It's not connecting to my phone and I'm getting an error message. Can you help me troubleshoot the problem?\nYes, I've tried both of those things and the issue persists. It's really frustrating because I'm not able to control the temperature in my home remotely.\nSure, my account number is 1234567890 and the model of my thermostat is the Nest Learning Thermostat.",
+   "found": [
+    "software_update_restart",
+    "reset_network_settings",
+    "basic_steps"
+   ],
+   "gold": "weak_signal",
+   "sim": 0.23903441058520708
+  },
+  {
+   "id": "98d898084c8842df9d5f3da0e2bb336d",
+   "kind": "test_no_article",
+   "query": "Hi, I'm calling about my phone insurance. I have a damaged device and I'm not sure what to do.\nOh, um... let me see... (pauses) I think it's... (gives incorrect information)\nOh, sorry. (gives incorrect information again)",
+   "found": [
+    "warranty_claim",
+    "device_replacement",
+    "software_update_restart"
+   ],
+   "gold": NaN,
+   "sim": 0.19040701233511825
+  },
+  {
+   "id": "6ac51f7f0dad4721ac5ab94efda2e662",
+   "kind": "test_no_article",
+   "query": "Hi, I'm calling about my VPN for personal use. I havem having some issues with compatibility on my device.\n(sighing) Fine. I'm using an iPhone with iOS 14.\n(satience in her voice) Yes, I have the latest update. Can you just give the problem already?",
+   "found": [
+    "software_update_restart",
+    "app_troubleshooting",
+    "device_compatibility"
+   ],
+   "gold": NaN,
+   "sim": 0.1432723590868065
+  },
+  {
+   "id": "9ee94fd2a91243859706c50bc779e092",
+   "kind": "test_no_article",
+   "query": "Hi, I'm calling about my data security plan. I'm concerned about the safety of my personal information.\nSure, my account PIN is 1234.\nThat's good to hear. But what if my phone is lost or stolen?",
+   "found": [
+    "account_security",
+    "device_replacement",
+    "basic_steps"
+   ],
+   "gold": NaN,
+   "sim": 0.18647129557559408
+  },
+  {
+   "id": "54049e351e2b4fa0a744ee4679aaf95c",
+   "kind": "test_no_article",
+   "query": "Hi, I'm calling to check the status of my call forwarding request.\n*sighs* Fine. It's 555-1234.\nYes, that's right.",
+   "found": [
+    "reset_network_settings",
+    "network_compensation",
+    "basic_steps"
+   ],
+   "gold": NaN,
+   "sim": 0.14979403739379082
+  },
+  {
+   "id": "c04152b3747c40f7b82ee903fb0364f3",
+   "kind": "test_no_article",
+   "query": "Hi Ivan, I'm calling to cancel my mobile service. I received a better offer from Mint Mobile, and I want to switch to them.\nSure. They're offering a free phone and a lower $30 per month line charge for unlimited talk, text, and data.\nSure, no problem.",
+   "found": [
+    "service_cancellation",
+    "plan_change",
+    "credit_reversed_charges"
+   ],
+   "gold": NaN,
+   "sim": 0.11943129229664293
+  },
+  {
+   "id": "eeba9c38efac4847a6924cfaf68e47c9",
+   "kind": "test_no_article",
+   "query": "Hi Tai, I'm calling because I'm having some issues with my location-based advertising. I'm not receiving any ads even though I've enabled the feature on my phone.\nYes, I've tried both of those things and the issue persists. I'm also not receiving any notifications from Union Mobile about the ads.\nSure, it's 1234.",
+   "found": [
+    "software_update_restart",
+    "reset_network_settings",
+    "basic_steps"
+   ],
+   "gold": NaN,
+   "sim": 0.1800459317503783
+  },
+  {
+   "id": "2e2900711a8841a6a25aee8ad357e1a4",
+   "kind": "test_no_article",
+   "query": "Hi Waylon, thanks for picking up my call. I've been noticing some suspicious activity on my phone lately, and I'm worried that my personal information might have been compromised.\nWell, I've been getting a lot of spam calls and texts, and sometimes my phone seems to be running slow. I'm also getting notifications from apps that I didn't even download.\nSure, my account number is 1234567890.",
+   "found": [
+    "account_security",
+    "credit_reversed_charges",
+    "software_update_restart"
+   ],
+   "gold": NaN,
+   "sim": 0.15870495867901288
+  },
+  {
+   "id": "b11df0078ce442a2b373cca79fbc89fc",
+   "kind": "test_no_article",
+   "query": "Hi Regan, I'm calling because inquire about the availability of your home internet services in my area.\nI'm located 123 Main Street.\nYes, that would be great.",
+   "found": [
+    "technician_visit",
+    "network_compensation",
+    "basic_steps"
+   ],
+   "gold": NaN,
+   "sim": 0.1033199305748401
+  },
+  {
+   "id": "b3db08dec4984a7195f0a4b61a5549b6",
+   "kind": "test_no_article",
+   "query": "Hi, I'm calling about your language translation services. I need to get a translation of a document from English to Spanish.\nSure, it's a legal document that I need for my business. It's about 5 pages long.\nYes, that would be great. Thank you.",
+   "found": [
+    "network_compensation",
+    "basic_steps",
+    "service_cancellation"
+   ],
+   "gold": NaN,
+   "sim": 0.0
+  },
+  {
+   "id": "written_00",
+   "kind": "off_domain",
+   "query": "Hi, I was hoping you could tell me what the weather will be like in Chicago this weekend. I'm planning a barbecue.\nYes, Saturday afternoon mostly.\nOkay, and should I expect rain on Sunday too?",
+   "found": [
+    "password_reset",
+    "network_compensation",
+    "new_device_order"
+   ],
+   "gold": NaN,
+   "sim": 0.0
+  },
+  {
+   "id": "written_01",
+   "kind": "off_domain",
+   "query": "Hello, I'm calling because my washing machine stopped draining and there's water all over the floor.\nIt's a front loader, about four years old.\nI already cleaned the filter and it didn't help.",
+   "found": [
+    "login_help",
+    "password_reset",
+    "new_device_order"
+   ],
+   "gold": NaN,
+   "sim": 0.0884196511116115
+  },
+  {
+   "id": "written_02",
+   "kind": "off_domain",
+   "query": "Hi, I need some advice on filing my taxes. I started freelancing this year and I'm not sure which forms I need.\nI made around forty thousand.\nDo I have to pay quarterly estimates?",
+   "found": [
+    "warranty_claim",
+    "password_reset",
+    "network_compensation"
+   ],
+   "gold": NaN,
+   "sim": 0.12417808883332994
+  },
+  {
+   "id": "written_03",
+   "kind": "off_domain",
+   "query": "Good morning, I'd like to book a flight from Boston to Lisbon for next month.\nTwo adults, economy.\nIs there a direct option or do I have to connect?",
+   "found": [
+    "password_reset",
+    "plan_change",
+    "factory_reset"
+   ],
+   "gold": NaN,
+   "sim": 0.07613272713778123
+  },
+  {
+   "id": "written_04",
+   "kind": "off_domain",
+   "query": "Hi, can you recommend a good Italian restaurant near downtown for an anniversary dinner?\nSomething quiet, not too loud.\nDo they take reservations for Friday?",
+   "found": [
+    "account_security",
+    "network_compensation",
+    "new_device_order"
+   ],
+   "gold": NaN,
+   "sim": 0.14183909835346467
+  },
+  {
+   "id": "written_05",
+   "kind": "off_domain",
+   "query": "Hello, I got a parking ticket yesterday and I think it was issued by mistake. How do I contest it?\nThe sign was covered by a tree branch.\nDo I need to appear in court?",
+   "found": [
+    "password_reset",
+    "network_compensation",
+    "new_device_order"
+   ],
+   "gold": NaN,
+   "sim": 0.0
+  },
+  {
+   "id": "written_06",
+   "kind": "off_domain",
+   "query": "Hi, my landlord is refusing to return my security deposit and I want to know what my legal options are.\nI moved out six weeks ago.\nCan I take him to small claims court?",
+   "found": [
+    "service_cancellation",
+    "account_security",
+    "roaming_settings"
+   ],
+   "gold": NaN,
+   "sim": 0.07595033930069918
+  },
+  {
+   "id": "written_07",
+   "kind": "off_domain",
+   "query": "I'm calling about my dog, he has been limping since this morning and won't put weight on his back leg.\nHe's a seven year old labrador.\nShould I bring him in today or wait?",
+   "found": [
+    "password_reset",
+    "new_device_order",
+    "network_compensation"
+   ],
+   "gold": NaN,
+   "sim": 0.1328737298138041
+  },
+  {
+   "id": "written_08",
+   "kind": "off_domain",
+   "query": "Hi, I'd like to know the current price of gold and whether it's a good time to buy.\nI'm thinking about a small investment.\nWhat about silver instead?",
+   "found": [
+    "technician_visit",
+    "login_help",
+    "payment_problem"
+   ],
+   "gold": NaN,
+   "sim": 0.09827330351592294
+  },
+  {
+   "id": "written_09",
+   "kind": "off_domain",
+   "query": "Hello, I ordered a sofa from your furniture store and it arrived with a torn cushion.\nThe order was placed three weeks ago.\nI'd like someone to come and pick it up.",
+   "found": [
+    "new_device_order",
+    "technician_visit",
+    "operator_app_setup"
+   ],
+   "gold": NaN,
+   "sim": 0.11541307144445548
+  },
+  {
+   "id": "written_10",
+   "kind": "telecom_not_in_kb",
+   "query": "Hi, I want to move my number from my current carrier to you. How long does porting take?\nIt's a prepaid number.\nWill I lose service during the switch?",
+   "found": [
+    "plan_change",
+    "service_cancellation",
+    "technician_visit"
+   ],
+   "gold": NaN,
+   "sim": 0.1487730738496267
+  },
+  {
+   "id": "written_11",
+   "kind": "telecom_not_in_kb",
+   "query": "Hello, my father passed away last month and I need to close his account or move it into my name.\nI have the death certificate.\nWhat documents do you need from me?",
+   "found": [
+    "app_troubleshooting",
+    "account_security",
+    "credit_reversed_charges"
+   ],
+   "gold": NaN,
+   "sim": 0.14751617501041156
+  },
+  {
+   "id": "written_12",
+   "kind": "telecom_not_in_kb",
+   "query": "Hi, I keep getting spam calls every day from unknown numbers. Can you block them on your side?\nAround ten calls a day.\nIs there a do not call list I can join?",
+   "found": [
+    "new_device_order",
+    "international_plans",
+    "password_reset"
+   ],
+   "gold": NaN,
+   "sim": 0.12117928964989275
+  },
+  {
+   "id": "written_13",
+   "kind": "telecom_not_in_kb",
+   "query": "I'd like to set up parental controls so my kids can't use the phone after nine at night.\nThey are ten and twelve.\nCan I also limit which websites they open?",
+   "found": [
+    "plan_upgrade_data_limit",
+    "operator_app_setup",
+    "data_addon"
+   ],
+   "gold": NaN,
+   "sim": 0.11834649208431566
+  },
+  {
+   "id": "written_14",
+   "kind": "telecom_not_in_kb",
+   "query": "Hello, I run a company with sixty employees and we want a corporate contract with a dedicated account manager.\nWe need sixty lines and a fixed monthly invoice.\nWho can prepare a quote for us?",
+   "found": [
+    "repair_appointment",
+    "account_security",
+    "credit_reversed_charges"
+   ],
+   "gold": NaN,
+   "sim": 0.1561798109988474
+  },
+  {
+   "id": "written_15",
+   "kind": "telecom_not_in_kb",
+   "query": "Hi, I'm worried about the new cell tower near my house. Is the radiation from it safe for my family?\nIt's about fifty meters from my bedroom.\nCan you send me any official measurements?",
+   "found": [
+    "login_help",
+    "sim_replacement",
+    "factory_reset"
+   ],
+   "gold": NaN,
+   "sim": 0.13891405366170237
+  },
+  {
+   "id": "written_16",
+   "kind": "telecom_not_in_kb",
+   "query": "I need a certified record of all calls made from my number last March, it's for a court case.\nMy lawyer asked for it.\nHow do I request it officially?",
+   "found": [
+    "device_replacement",
+    "service_cancellation",
+    "plan_change"
+   ],
+   "gold": NaN,
+   "sim": 0.11987981836169337
+  },
+  {
+   "id": "written_17",
+   "kind": "telecom_not_in_kb",
+   "query": "Hello, I'm hard of hearing and I'd like to know what accessibility services you offer, like text relay.\nI use a hearing aid.\nIs there a video relay option too?",
+   "found": [
+    "discounts_promotions",
+    "login_help",
+    "password_reset"
+   ],
+   "gold": NaN,
+   "sim": 0.09071034367105774
+  },
+  {
+   "id": "written_18",
+   "kind": "telecom_not_in_kb",
+   "query": "Hi, I want to transfer ownership of my phone line to my daughter, she's turning eighteen.\nShe will pay the bill herself.\nDoes she need to come to a store?",
+   "found": [
+    "technician_visit",
+    "operator_app_setup",
+    "reset_network_settings"
+   ],
+   "gold": NaN,
+   "sim": 0.08783785150511417
+  },
+  {
+   "id": "written_19",
+   "kind": "telecom_not_in_kb",
+   "query": "I'd like to file a formal complaint about one of your store employees, he was rude and refused to help me.\nIt was the downtown store on Tuesday.\nWho reviews these complaints?",
+   "found": [
+    "operator_app_setup",
+    "warranty_claim",
+    "login_help"
+   ],
+   "gold": NaN,
+   "sim": 0.09621318297713193
+  }
+ ],
+ "articles": [
+  {
+   "id": "password_reset",
+   "topic": "Password reset",
+   "categories": [
+    "Account & Login",
+    "Apps & Software",
+    "Security & Privacy",
+    "Calls & Messaging"
+   ],
+   "n_dialogs": 25,
+   "title": "Reset Password",
+   "when_to_use": "The customer cannot log in or needs to change their password.",
+   "steps": [
+    "Validate the customer's old password to confirm identity.",
+    "Guide the customer through the password reset option in their account settings.",
+    "Ask the customer to enter and confirm their new password.",
+    "Verify that the customer can now log in successfully."
+   ],
+   "escalate_when": "The customer cannot complete the reset steps or continues to experience login issues."
+  },
+  {
+   "id": "login_help",
+   "topic": "Login help and reset links",
+   "categories": [
+    "Apps & Software",
+    "Account & Login",
+    "Support & Service",
+    "Devices & Hardware"
+   ],
+   "n_dialogs": 28,
+   "title": "Login help and reset links",
+   "when_to_use": "The customer cannot log in to their account or app.",
+   "steps": [
+    "Send a password reset link to the customer's registered email address.",
+    "If the email fails, send a one-time password reset link via text message.",
+    "Guide the customer to log in using the new credentials.",
+    "If login still fails, send the troubleshooting guide link for further assistance."
+   ],
+   "escalate_when": "The customer cannot complete the reset process after following all provided steps."
+  },
+  {
+   "id": "plan_change",
+   "topic": "Plan change",
+   "categories": [
+    "Plans & Subscriptions",
+    "Data & Connectivity",
+    "Billing & Payments",
+    "Promotions & Loyalty"
+   ],
+   "n_dialogs": 55,
+   "title": "Guide to Plan Change",
+   "when_to_use": "The customer wants to switch to a different plan or subscription.",
+   "steps": [
+    "Identify the customer's current plan details.",
+    "Review the plan details to confirm eligibility for the new option.",
+    "Process the plan change request in the system.",
+    "Restate the problem to confirm the new plan is active."
+   ],
+   "escalate_when": "The customer requires a refund, credit, or discount that cannot be verified for eligibility."
+  },
+  {
+   "id": "plan_upgrade_data_limit",
+   "topic": "Plan upgrade for data limit",
+   "categories": [
+    "Plans & Subscriptions",
+    "Data & Connectivity",
+    "Entertainment & Streaming",
+    "Account & Login"
+   ],
+   "n_dialogs": 29,
+   "title": "Plan upgrade for data limit",
+   "when_to_use": "Customer reports insufficient data or asks to increase their data allowance.",
+   "steps": [
+    "Identify the data limit issue by checking current plan details.",
+    "Offer a plan upgrade with a higher data limit.",
+    "Process the plan upgrade request in the system.",
+    "Confirm the new data allowance is active with the customer."
+   ],
+   "escalate_when": "The customer requires a refund, credit, or discount for the upgrade."
+  },
+  {
+   "id": "data_addon",
+   "topic": "Data add-ons",
+   "categories": [
+    "Plans & Subscriptions",
+    "Data & Connectivity",
+    "Billing & Payments",
+    "Roaming & International"
+   ],
+   "n_dialogs": 26,
+   "title": "Adding Data Add-ons",
+   "when_to_use": "The customer needs more data or has exceeded their plan limit.",
+   "steps": [
+    "Identify the customer's current plan.",
+    "Offer a data add-on or specific data pack.",
+    "Add the requested data pack to their plan.",
+    "Confirm data availability and activation status."
+   ],
+   "escalate_when": "The customer requires a repair appointment for device issues."
+  },
+  {
+   "id": "international_plans",
+   "topic": "International plans and add-ons",
+   "categories": [
+    "Plans & Subscriptions",
+    "Devices & Hardware",
+    "Data & Connectivity",
+    "Roaming & International"
+   ],
+   "n_dialogs": 28,
+   "title": "International Plan Add-ons",
+   "when_to_use": "Customer asks about adding international data or voice features to their plan.",
+   "steps": [
+    "List available international data plans and premium bundles.",
+    "Add an international data plan or add-on to the account.",
+    "Review usage patterns to confirm the new plan meets needs.",
+    "Check eligibility for discounts on bundling before finalizing."
+   ],
+   "escalate_when": "Customer requires a specific device repair or remote connection."
+  },
+  {
+   "id": "roaming_settings",
+   "topic": "Roaming settings",
+   "categories": [
+    "Roaming & International",
+    "Plans & Subscriptions",
+    "Calls & Messaging",
+    "Support & Service"
+   ],
+   "n_dialogs": 20,
+   "title": "Fix Roaming Settings",
+   "when_to_use": "Customer asks about roaming charges or data while abroad.",
+   "steps": [
+    "Identify the roaming settings issue on the account.",
+    "Correct the international roaming settings in the system.",
+    "Enable international data roaming for the customer.",
+    "Review international roaming options and coverage in travel countries."
+   ],
+   "escalate_when": "The customer cannot resolve the issue after settings are corrected."
+  },
+  {
+   "id": "service_cancellation",
+   "topic": "Service cancellation",
+   "categories": [
+    "Support & Service",
+    "Orders, Shipping & Returns",
+    "Billing & Payments",
+    "Plans & Subscriptions"
+   ],
+   "n_dialogs": 22,
+   "title": "Process Service Cancellation",
+   "when_to_use": "The customer wants to cancel their service or order.",
+   "steps": [
+    "Locate the customer's account in the system.",
+    "Process the service cancellation request.",
+    "Check eligibility for any applicable refunds.",
+    "Provide equipment return instructions if hardware was included."
+   ],
+   "escalate_when": "The customer refuses to return equipment or disputes the cancellation."
+  },
+  {
+   "id": "refund",
+   "topic": "Refund",
+   "categories": [
+    "Billing & Payments",
+    "Account & Login",
+    "Plans & Subscriptions",
+    "Data & Connectivity"
+   ],
+   "n_dialogs": 16,
+   "title": "Process Customer Refund Request",
+   "when_to_use": "The customer asks for a refund or wants to dispute a charge.",
+   "steps": [
+    "Investigate the specific charge to verify its accuracy.",
+    "Check the customer's eligibility for a refund or credit.",
+    "Process the refund if eligibility is confirmed.",
+    "Add an account note documenting the resolution."
+   ],
+   "escalate_when": "The customer refuses to provide necessary details or the charge cannot be verified."
+  },
+  {
+   "id": "credit_reversed_charges",
+   "topic": "Account credit and reversed charges",
+   "categories": [
+    "Billing & Payments",
+    "Data & Connectivity",
+    "Plans & Subscriptions",
+    "Account & Login"
+   ],
+   "n_dialogs": 37,
+   "title": "Account credit and reversed charges",
+   "when_to_use": "Customer asks about billing discrepancies, reversed charges, or account credits.",
+   "steps": [
+    "Identify the cause of the charge or usage issue.",
+    "Check for suspicious activity on the account.",
+    "Apply the appropriate credit or reversed charge in the system.",
+    "Inform the customer about the updated billing status."
+   ],
+   "escalate_when": "The customer requires a refund or credit that exceeds standard policy limits."
+  },
+  {
+   "id": "payment_problem",
+   "topic": "Payment problems",
+   "categories": [
+    "Billing & Payments",
+    "Account & Login",
+    "Devices & Hardware",
+    "Apps & Software"
+   ],
+   "n_dialogs": 16,
+   "title": "Resolving Payment Issues",
+   "when_to_use": "The customer reports problems with their payment or billing.",
+   "steps": [
+    "Identify if this is a known issue.",
+    "Check the current payment method details.",
+    "Process the payment or update the payment method.",
+    "Guide the customer through manual firmware update if needed."
+   ],
+   "escalate_when": "The payment fails repeatedly after multiple attempts."
+  },
+  {
+   "id": "repair_appointment",
+   "topic": "Repair appointment",
+   "categories": [
+    "Devices & Hardware",
+    "Repairs & Warranty",
+    "Support & Service",
+    "Account & Login"
+   ],
+   "n_dialogs": 14,
+   "title": "Schedule Repair Appointment",
+   "when_to_use": "Customer requests a repair appointment for their device.",
+   "steps": [
+    "Identify the hardware fault.",
+    "Offer a repair quote.",
+    "Schedule a repair appointment.",
+    "Submit the repair center."
+   ],
+   "escalate_when": "Customer refuses to schedule an appointment or requires immediate hardware repair."
+  },
+  {
+   "id": "technician_visit",
+   "topic": "Technician visit",
+   "categories": [
+    "Support & Service",
+    "Devices & Hardware",
+    "Data & Connectivity",
+    "Repairs & Warranty"
+   ],
+   "n_dialogs": 14,
+   "title": "Schedule Technician Visit",
+   "when_to_use": "Customer requests a technician to come to their home for device repair.",
+   "steps": [
+    "Offer a technician visit to the customer's location.",
+    "Schedule a technician appointment for a specific date and time.",
+    "Check if the customer is eligible for the service.",
+    "Confirm the appointment details with the customer."
+   ],
+   "escalate_when": "Customer refuses the technician visit or requests immediate remote repair."
+  },
+  {
+   "id": "device_replacement",
+   "topic": "Device replacement",
+   "categories": [
+    "Devices & Hardware",
+    "Repairs & Warranty",
+    "Billing & Payments",
+    "Orders, Shipping & Returns"
+   ],
+   "n_dialogs": 43,
+   "title": "Device Replacement Process",
+   "when_to_use": "Customer requests a new device due to damage or malfunction.",
+   "steps": [
+    "Check the customer's eligibility for a replacement or discount.",
+    "Process the replacement order in the system.",
+    "Confirm the shipping details and expected delivery date with the customer.",
+    "Offer a replacement case if the original device is lost or stolen."
+   ],
+   "escalate_when": "The customer requires a repair appointment or technician visit instead of a replacement."
+  },
+  {
+   "id": "warranty_claim",
+   "topic": "Warranty and insurance claim",
+   "categories": [
+    "Devices & Hardware",
+    "Repairs & Warranty",
+    "Support & Service",
+    "Apps & Software"
+   ],
+   "n_dialogs": 9,
+   "title": "Warranty and Insurance Claims",
+   "when_to_use": "The customer asks about warranty coverage or filing an insurance claim for their device.",
+   "steps": [
+    "Guide the customer to log in to their account.",
+    "Select the file sharing option to upload device details.",
+    "Instruct the customer to follow email instructions for the claim process.",
+    "Check eligibility for the warranty claim before proceeding.",
+    "File the claim in the system if all details are verified."
+   ],
+   "escalate_when": "The customer requires a technician visit for device repair."
+  },
+  {
+   "id": "sim_replacement",
+   "topic": "SIM replacement",
+   "categories": [
+    "Devices & Hardware",
+    "Plans & Subscriptions",
+    "Data & Connectivity",
+    "Roaming & International"
+   ],
+   "n_dialogs": 16,
+   "title": "SIM replacement process",
+   "when_to_use": "Customer requests a new SIM card or reports SIM issues.",
+   "steps": [
+    "Check network compatibility and restart the phone.",
+    "Process the replacement SIM card request in the system.",
+    "Send the new SIM card to the customer.",
+    "Activate the spare SIM card and verify connectivity."
+   ],
+   "escalate_when": "Customer cannot receive the SIM card or connectivity remains unavailable after activation."
+  },
+  {
+   "id": "reset_network_settings",
+   "topic": "Reset network settings",
+   "categories": [
+    "Data & Connectivity",
+    "Devices & Hardware",
+    "Apps & Software",
+    "Account & Login"
+   ],
+   "n_dialogs": 24,
+   "title": "Reset network settings",
+   "when_to_use": "Customer reports data connectivity issues or device not connecting to the network.",
+   "steps": [
+    "Ask the customer to reset network settings on their device.",
+    "If the issue persists, guide the customer to restart their phone.",
+    "Check the system status in the operator portal for known issues.",
+    "Suggest checking for known issues related to their device model."
+   ],
+   "escalate_when": "Connectivity problems remain unresolved after resetting network settings and restarting the device."
+  },
+  {
+   "id": "weak_signal",
+   "topic": "Weak signal and settings correction",
+   "categories": [
+    "Data & Connectivity",
+    "Apps & Software",
+    "Account & Login",
+    "Plans & Subscriptions"
+   ],
+   "n_dialogs": 15,
+   "title": "Weak signal troubleshooting",
+   "when_to_use": "Customer reports poor data connectivity or weak signal strength.",
+   "steps": [
+    "Check network coverage status.",
+    "Instruct turn device off and on.",
+    "Corrected device settings.",
+    "Sent signal boost."
+   ],
+   "escalate_when": "Issue persists after all troubleshooting steps."
+  },
+  {
+   "id": "device_compatibility",
+   "topic": "Device compatibility check",
+   "categories": [
+    "Devices & Hardware",
+    "Apps & Software",
+    "Account & Login",
+    "Data & Connectivity"
+   ],
+   "n_dialogs": 24,
+   "title": "Device Compatibility Check",
+   "when_to_use": "Customer asks if their device works with our network or apps.",
+   "steps": [
+    "Check device compatibility in the system.",
+    "Check device status to verify network registration.",
+    "Identify any compatibility issues found.",
+    "Instruct customer to retry the connection."
+   ],
+   "escalate_when": "Customer reports a confirmed incompatibility that cannot be resolved remotely."
+  },
+  {
+   "id": "app_troubleshooting",
+   "topic": "App troubleshooting",
+   "categories": [
+    "Apps & Software",
+    "Devices & Hardware",
+    "Data & Connectivity",
+    "Account & Login"
+   ],
+   "n_dialogs": 21,
+   "title": "Fixing App Issues",
+   "when_to_use": "The customer reports an app not working or crashing.",
+   "steps": [
+    "Ask the customer to close background apps.",
+    "Instruct the customer to download the latest version of the app.",
+    "Have the customer update their operating system.",
+    "Ask the customer to restart their device."
+   ],
+   "escalate_when": "The issue persists after completing all troubleshooting steps."
+  },
+  {
+   "id": "factory_reset",
+   "topic": "Factory reset and safe mode",
+   "categories": [
+    "Apps & Software",
+    "Devices & Hardware",
+    "Account & Login",
+    "Data & Connectivity"
+   ],
+   "n_dialogs": 19,
+   "title": "Factory reset and safe mode",
+   "when_to_use": "Customer reports app crashes, system errors, or connectivity issues.",
+   "steps": [
+    "Ask the customer to confirm they have backed up their data.",
+    "Instruct the customer to perform a factory data reset on their device.",
+    "If issues persist, guide the customer to restart the phone in safe mode.",
+    "Check for known issues and scan the device for malware.",
+    "Book a repair appointment if the problem continues after these steps."
+   ],
+   "escalate_when": "The issue remains unresolved after a factory reset and safe mode restart."
+  },
+  {
+   "id": "software_update_restart",
+   "topic": "Software update and restart",
+   "categories": [
+    "Apps & Software",
+    "Devices & Hardware",
+    "Data & Connectivity",
+    "Calls & Messaging"
+   ],
+   "n_dialogs": 70,
+   "title": "Software update and restart",
+   "when_to_use": "Customer reports app crashes, slow performance, or connectivity issues.",
+   "steps": [
+    "Ask the customer to check for software updates on their device.",
+    "If updates are found, instruct them to install the software updates.",
+    "Have the customer restart their phone to apply the changes.",
+    "If the issue persists, ask them to restart the device in safe mode.",
+    "If the problem remains unresolved, offer to book a repair appointment."
+   ],
+   "escalate_when": "The issue continues after a restart and software update has been applied."
+  },
+  {
+   "id": "basic_steps",
+   "topic": "Basic steps: restart, clear cache, log in",
+   "categories": [
+    "Apps & Software",
+    "Devices & Hardware",
+    "Data & Connectivity",
+    "Account & Login"
+   ],
+   "n_dialogs": 84,
+   "title": "Restart, Clear Cache, and Login",
+   "when_to_use": "Customer reports app not working or login issues.",
+   "steps": [
+    "Instruct the customer to restart their device.",
+    "Instruct the customer to log in to their account.",
+    "Instruct the customer to clear the app cache.",
+    "Instruct the customer to restart the specific app."
+   ],
+   "escalate_when": "Issue persists after completing all troubleshooting steps."
+  },
+  {
+   "id": "discounts_promotions",
+   "topic": "Discounts and promotions",
+   "categories": [
+    "Plans & Subscriptions",
+    "Data & Connectivity",
+    "Promotions & Loyalty",
+    "Devices & Hardware"
+   ],
+   "n_dialogs": 59,
+   "title": "Applying Discounts and Promotions",
+   "when_to_use": "The customer asks about available discounts, promotions, or plan changes.",
+   "steps": [
+    "Check the customer's eligibility for current promotions and loyalty offers.",
+    "Apply the approved discount or offer the alternative plans if eligible.",
+    "Confirm the updated plan details and any changes to data usage.",
+    "Schedule device delivery or book a repair appointment if hardware is needed.",
+    "Guide the customer to use the data tracking feature to monitor usage."
+   ],
+   "escalate_when": "The customer requires a specific discount code or the system cannot apply the promotion."
+  },
+  {
+   "id": "new_device_order",
+   "topic": "New device order and trade-in",
+   "categories": [
+    "Devices & Hardware",
+    "Billing & Payments",
+    "Plans & Subscriptions",
+    "Orders, Shipping & Returns"
+   ],
+   "n_dialogs": 32,
+   "title": "New device order and trade-in",
+   "when_to_use": "Customer wants to order a new device or trade in their old one.",
+   "steps": [
+    "Check the customer's eligibility for the trade-in offer.",
+    "List the available devices and check for any applicable promotions.",
+    "Process the trade-in and place the new device order.",
+    "Confirm the shipping status and activation details with the customer."
+   ],
+   "escalate_when": "The customer is unable to complete the order or has an incompatible case."
+  },
+  {
+   "id": "network_compensation",
+   "topic": "Compensation for network problems",
+   "categories": [
+    "Plans & Subscriptions",
+    "Data & Connectivity",
+    "Support & Service",
+    "Calls & Messaging"
+   ],
+   "n_dialogs": 28,
+   "title": "Compensation for Network Issues",
+   "when_to_use": "Customer reports service disruption or data loss due to network problems.",
+   "steps": [
+    "Identify the specific technical issue or tower outage affecting the customer.",
+    "Check eligibility for a complimentary plan upgrade or data add-on.",
+    "Apply the selected complimentary upgrade or data package in the system.",
+    "Review the account to confirm the changes have taken effect."
+   ],
+   "escalate_when": "The customer requires a repair appointment for their device or the issue persists after compensation is applied."
+  },
+  {
+   "id": "operator_app_setup",
+   "topic": "Operator app setup",
+   "categories": [
+    "Apps & Software",
+    "Plans & Subscriptions",
+    "Devices & Hardware",
+    "IoT & Smart Home"
+   ],
+   "n_dialogs": 15,
+   "title": "Operator App Setup Guide",
+   "when_to_use": "Customer needs to download and set up the operator app.",
+   "steps": [
+    "Download the operator app from the customer's device store.",
+    "Guide the customer through the app download process.",
+    "Select the more tab and choose the mobile wallet option.",
+    "Click the reset mobile wallet button to complete the setup."
+   ],
+   "escalate_when": "Customer cannot complete the app setup or requires additional services."
+  },
+  {
+   "id": "account_security",
+   "topic": "Account security",
+   "categories": [
+    "Data & Connectivity",
+    "Security & Privacy",
+    "Apps & Software",
+    "Devices & Hardware"
+   ],
+   "n_dialogs": 27,
+   "title": "Secure Account Access",
+   "when_to_use": "Customer reports suspicious activity or asks to improve account security.",
+   "steps": [
+    "Enable two-factor authentication on the account.",
+    "Recommend changing the password immediately.",
+    "Suggest installing a VPN app for additional privacy.",
+    "Check eligibility for a complimentary data add-on if needed."
+   ],
+   "escalate_when": "Customer cannot complete steps or reports ongoing unauthorized access."
+  }
+ ]
+}
