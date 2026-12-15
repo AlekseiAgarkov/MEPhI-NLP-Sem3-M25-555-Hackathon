@@ -146,9 +146,6 @@ def summarize_to_sankey(model, tokenizer, conversation_id: str, summary: str, pr
     return data
 
 
-
-
-
 def build_sankey_flows(sankey_records: list[dict]) -> pd.DataFrame:
     rows = []
     for rec in sankey_records:
