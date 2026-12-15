@@ -169,16 +169,16 @@ uv run jupyter notebook
 - С обобщениями, intent-ами, статусами и ключевыми словами можно работать дальше.
 - Рассчитали статусы обращений по категориям.
 
-![intent_resolution_stats.png](docs%2Fintent_resolution_stats.png)
+![selected_convo_resolutions.png](docs%2Fselected_convo_resolutions.png)
 
 - Определили частотность обращений. Самая частотная - это обращения по поводу устройств (треть - 600/1829).
 
-![selected_convo_resolutions.png](docs%2Fselected_convo_resolutions.png)
+![intent_resolution_stats.png](docs%2Fintent_resolution_stats.png)
 
 - Определили частотность пар обращений, например:
     - Devices & hardware наблюдаются в 72% обращений по поводу ремонта и гарантийного обслуживания (Repairs &
       Warranties);
-    - Devices & hardware наблюдаются в 72% обращений по поводу заказов, доставок и возвратов (Orders, Shipping &
+    - Devices & hardware наблюдаются в 56% обращений по поводу заказов, доставок и возвратов (Orders, Shipping &
       Returns);
     - Проблемы с передачей данных и устойчивостью соединений (Data & Connectivity) составляют 49% обращений касательно
       развлекательных сервисов и стриминга (Entertainment & Streaming).
@@ -223,7 +223,7 @@ uv run jupyter notebook
 | 5 |    0.427 |
 | 7 |    0.335 |
 
-### Как обучали Intent Inference?
+### Как обучали Sentiment Inference?
 
 ### Как обучали Urgency Inference?
 
