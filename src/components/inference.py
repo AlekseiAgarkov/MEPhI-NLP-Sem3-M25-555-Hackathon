@@ -4,10 +4,13 @@ import torch
 from datasets import Dataset, DatasetDict
 from huggingface_hub import hf_hub_download
 from peft import PeftModel
-from transformers import AutoModelForSequenceClassification, AutoTokenizer, BitsAndBytesConfig, TokenizersBackend, \
-    SentencePieceBackend
-from transformers import pipeline, Pipeline
+from transformers import (AutoModelForSequenceClassification,
+                          AutoTokenizer,
+                          BitsAndBytesConfig,
+                          TokenizersBackend,
+                          SentencePieceBackend)
 
+from src.components.ner import NERClassifier
 from src.components.sentiment import SentimentClassifier
 from src.components.urgency import UrgencyClassifier
 
@@ -84,10 +87,16 @@ def load_urgency_classifier_model() -> UrgencyClassifier:
 
 
 def load_ner_model() -> object:
-    return pipeline(
-        "token-classification",
-        model="prinstonsam/mephi-hackathon-ner-bert",
-        aggregation_strategy="first")
+    return NERClassifier(model_name="Qwen/Qwen3.5-4B",
+                         model_params=dict(quantization_config=BitsAndBytesConfig(
+                             load_in_4bit=True,
+                             bnb_4bit_quant_type="nf4",
+                             bnb_4bit_compute_dtype=torch.float16,
+                             bnb_4bit_use_double_quant=True),
+                             device_map="auto",
+                             trust_remote_code=True,
+                             torch_dtype=torch.float16,
+                             attn_implementation="eager"))
 
 
 class ClientTextProcessor:
@@ -97,7 +106,7 @@ class ClientTextProcessor:
                  intent_labels: List[str],
                  sentiment_classifier: SentimentClassifier,
                  urgency_classifier: UrgencyClassifier,
-                 ner_model: Pipeline):
+                 ner_model: NERClassifier):
         self._intent_classifier = intent_classifier
         self._intent_tokenizer = intent_tokenizer
         self._intent_labels = intent_labels
@@ -122,14 +131,9 @@ class ClientTextProcessor:
 
         urgency = self._urgency_classifier.predict(text)
 
-        named_entities = self._ner_model(text) or []
-        named_entities = [f"{ne['entity_group']}: {ne['word']}"
-                          for ne in named_entities
-                          if ne['score'] >= 0.5]
+        named_entities = self._ner_model.extract_named_entities(client_text=text)
 
-        return {
-            "intents": intents,
-            "sentiment": sentiment.get('label', 'neutral'),
-            "urgency": urgency.get('label', 'medium'),
-            "named_entities": named_entities
-        }
+        return {"intents": intents,
+                "sentiment": sentiment.get('label', 'neutral'),
+                "urgency": urgency.get('label', 'medium'),
+                "named_entities": named_entities}
