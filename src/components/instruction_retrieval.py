@@ -113,9 +113,11 @@ class TfidfRetriever:
         self.vec = TfidfVectorizer(ngram_range=(1, 2), sublinear_tf=True, stop_words="english")
         self.matrix = self.vec.fit_transform(docs)
 
+    def scores(self, query: str) -> np.ndarray:
+        return (self.vec.transform([query]) @ self.matrix.T).toarray()[0]
+
     def search(self, query: str, k: int = 5) -> list[str]:
-        sim = (self.vec.transform([query]) @ self.matrix.T).toarray()[0]
-        return [self.ids[i] for i in np.argsort(-sim)[:k]]
+        return [self.ids[i] for i in np.argsort(-self.scores(query))[:k]]
 
 
 def fuse(rankings: Sequence[Sequence[str]], k: int = 5, shift: int = 10) -> list[str]:

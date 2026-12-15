@@ -1,0 +1,5 @@
+kind,n,model,final
+gold,101,18,20
+off_domain,10,10,10
+telecom_not_in_kb,10,10,10
+test_no_article,9,4,4

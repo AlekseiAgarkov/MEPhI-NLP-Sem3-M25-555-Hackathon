@@ -2,6 +2,8 @@ import json
 import re
 
 import torch
+from transformers import (AutoModelForCausalLM,
+                          AutoTokenizer)
 
 ENTITY_TYPES = ["service", "device", "duration"]
 
@@ -112,3 +114,16 @@ def drop_general(record: dict) -> dict:
     for k in ENTITY_TYPES:
         out[k] = [v for v in record.get(k, []) if v.lower() not in STOP_WORDS[k]]
     return out
+
+
+class NERClassifier:
+    def __init__(self, model_name: str, model_params: dict):
+        self._model = AutoModelForCausalLM.from_pretrained(model_name, **model_params)
+        self._tokenizer = AutoTokenizer.from_pretrained(model_name, trust_remote_code=True)
+
+    def extract_named_entities(self, client_text: str):
+        named_entities = extract_entities(self._model,
+                                          self._tokenizer,
+                                          conversation_id="",
+                                          client_text=client_text)
+        return drop_general(keep_verbatim(record=named_entities, client_text=client_text))

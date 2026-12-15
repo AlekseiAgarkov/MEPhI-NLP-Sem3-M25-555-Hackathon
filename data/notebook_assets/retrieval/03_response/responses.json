@@ -1,0 +1,3148 @@
+{
+ "meta": {
+  "model": "Qwen/Qwen3.5-4B",
+  "where": "Runpod, NVIDIA GeForce RTX 4090",
+  "do_sample": false,
+  "seconds": 741
+ },
+ "rows": [
+  {
+   "id": "b13950ed7e914fec9973c0173b8da6f8",
+   "kind": "gold",
+   "found": [
+    "account_security",
+    "basic_steps",
+    "software_update_restart"
+   ],
+   "gold": "account_security",
+   "best_sim": 0.176,
+   "answer": {
+    "refuse": false,
+    "article_id": "account_security",
+    "steps_used": [
+     1,
+     2,
+     3
+    ],
+    "reply": "I will enable two-factor authentication on your account and recommend changing your password immediately. I also suggest installing a VPN app for additional privacy when using public Wi-Fi."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "Check eligibility for a complimentary data add-on if needed."
+    ]
+   }
+  },
+  {
+   "id": "899600d7a0fa47b8aa862dcff924ad75",
+   "kind": "gold",
+   "found": [
+    "software_update_restart",
+    "reset_network_settings",
+    "plan_upgrade_data_limit"
+   ],
+   "gold": "reset_network_settings",
+   "best_sim": 0.168,
+   "answer": {
+    "refuse": false,
+    "article_id": "software_update_restart",
+    "steps_used": [
+     1,
+     2,
+     3
+    ],
+    "reply": "I see you're experiencing buffering issues. Let's check for any available software updates on your device first. If you find an update, please install it and then restart your phone to apply the changes."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": []
+   }
+  },
+  {
+   "id": "097e724fe1dc46e8a5c2ef2b36edd8de",
+   "kind": "gold",
+   "found": [
+    "discounts_promotions",
+    "international_plans",
+    "plan_upgrade_data_limit"
+   ],
+   "gold": "app_troubleshooting",
+   "best_sim": 0.161,
+   "answer": {
+    "refuse": false,
+    "article_id": "plan_upgrade_data_limit",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "I will check your current plan details to identify why your data is running out. I can then offer you a plan upgrade with a higher data limit. Once processed, I will confirm the new allowance is active for you."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": []
+   }
+  },
+  {
+   "id": "dd9cd654b9cd4f12bcf71d90f1a5e0dc",
+   "kind": "gold",
+   "found": [
+    "basic_steps",
+    "reset_network_settings",
+    "software_update_restart"
+   ],
+   "gold": "app_troubleshooting",
+   "best_sim": 0.136,
+   "answer": {
+    "refuse": false,
+    "article_id": "software_update_restart",
+    "steps_used": [
+     1,
+     2,
+     3
+    ],
+    "reply": "Please check for any software updates on your device and install them if available. After the update, please restart your phone to apply the changes. If the issue persists, we can book a repair appointment for you."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "restart the device in safe mode"
+    ]
+   }
+  },
+  {
+   "id": "4c021c16299747f4a45abfb03c3f90d3",
+   "kind": "gold",
+   "found": [
+    "basic_steps",
+    "app_troubleshooting",
+    "software_update_restart"
+   ],
+   "gold": "basic_steps",
+   "best_sim": 0.168,
+   "answer": {
+    "refuse": false,
+    "article_id": "basic_steps",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "Let's try restarting your device and logging back into your account. After that, please clear the cache and restart the app again. This often resolves buffering issues."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": []
+   }
+  },
+  {
+   "id": "66295bffdee249e298a6f9f345ffd371",
+   "kind": "gold",
+   "found": [
+    "basic_steps",
+    "device_replacement",
+    "new_device_order"
+   ],
+   "gold": "basic_steps",
+   "best_sim": 0.171,
+   "answer": {
+    "refuse": false,
+    "article_id": "basic_steps",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "Please restart your iPhone, log in to your account, and clear the app cache. After that, restart the specific app to see if the issue is resolved."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": []
+   }
+  },
+  {
+   "id": "331e42d7007c4e2db611904efd4b2c02",
+   "kind": "gold",
+   "found": [
+    "account_security",
+    "basic_steps",
+    "login_help"
+   ],
+   "gold": "basic_steps",
+   "best_sim": 0.119,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "1923c9729fcc4f69b7b47005e690d5f8",
+   "kind": "gold",
+   "found": [
+    "operator_app_setup",
+    "basic_steps",
+    "login_help"
+   ],
+   "gold": "software_update_restart",
+   "best_sim": 0.117,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "239370a5c48a4def9e084a90e8d568ad",
+   "kind": "gold",
+   "found": [
+    "credit_reversed_charges",
+    "refund",
+    "roaming_settings"
+   ],
+   "gold": "credit_reversed_charges",
+   "best_sim": 0.279,
+   "answer": {
+    "refuse": false,
+    "article_id": "refund",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "I will investigate the specific charges to verify their accuracy. Once confirmed, I will process the refund for the disputed international calls. I will also add a note to your account documenting this resolution."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": []
+   }
+  },
+  {
+   "id": "74d89dc646f04c679f28e6b7b7a0e4cd",
+   "kind": "gold",
+   "found": [
+    "plan_change",
+    "plan_upgrade_data_limit",
+    "data_addon"
+   ],
+   "gold": "credit_reversed_charges",
+   "best_sim": 0.382,
+   "answer": {
+    "refuse": false,
+    "article_id": "plan_upgrade_data_limit",
+    "steps_used": [
+     2,
+     4
+    ],
+    "reply": "I can upgrade your plan to give you more data. I will process this change for you right now."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "I can upgrade your plan to give you more data.",
+     "I will process this change for you right now."
+    ]
+   }
+  },
+  {
+   "id": "5585b99f651342fba4cb35d63604f6cf",
+   "kind": "gold",
+   "found": [
+    "plan_change",
+    "operator_app_setup",
+    "discounts_promotions"
+   ],
+   "gold": "credit_reversed_charges",
+   "best_sim": 0.103,
+   "answer": {
+    "refuse": false,
+    "article_id": "discounts_promotions",
+    "steps_used": [
+     1,
+     2,
+     3
+    ],
+    "reply": "I will check your eligibility for current promotions and alternative plans. Once confirmed, I will apply the approved discount and update your plan details. Please let me know if you have any questions about the changes."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "Schedule device delivery or book a repair appointment if hardware is needed",
+     "Guide the customer to use the data tracking feature to monitor usage"
+    ]
+   }
+  },
+  {
+   "id": "c2a78dd300c34f40a6a6bb87df800b94",
+   "kind": "gold",
+   "found": [
+    "credit_reversed_charges",
+    "login_help",
+    "refund"
+   ],
+   "gold": "credit_reversed_charges",
+   "best_sim": 0.133,
+   "answer": {
+    "refuse": false,
+    "article_id": "credit_reversed_charges",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "I will check your account for any suspicious activity related to your trip to Canada. If I find the cause, I will apply the appropriate credit or reversed charge. I will then inform you about your updated billing status."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "Identify the cause of the charge or usage issue"
+    ]
+   }
+  },
+  {
+   "id": "bbb30abc1a9e448c90ca09fcb455d2a7",
+   "kind": "gold",
+   "found": [
+    "international_plans",
+    "discounts_promotions",
+    "plan_change"
+   ],
+   "gold": "international_plans",
+   "best_sim": 0.296,
+   "answer": {
+    "refuse": false,
+    "article_id": "international_plans",
+    "steps_used": [
+     1,
+     2,
+     3
+    ],
+    "reply": "I can list our available international data plans and premium bundles for you. Once you choose an option, I will add it to your account. After that, we will review your usage patterns to ensure the plan meets your needs."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "Check eligibility for discounts on bundling before finalizing"
+    ]
+   }
+  },
+  {
+   "id": "84fb0b3bfbdd4653a913995cf405d66e",
+   "kind": "gold",
+   "found": [
+    "discounts_promotions",
+    "credit_reversed_charges",
+    "app_troubleshooting"
+   ],
+   "gold": "data_addon",
+   "best_sim": 0.086,
+   "answer": {
+    "refuse": false,
+    "article_id": "credit_reversed_charges",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "I will check the cause of this charge and look for any suspicious activity on your account. Once confirmed, I will apply the appropriate credit to reverse the charge. You will receive an updated billing statement shortly."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "You will receive an updated billing statement shortly"
+    ]
+   }
+  },
+  {
+   "id": "88831e557b66465088d929bfc2778a12",
+   "kind": "gold",
+   "found": [
+    "plan_upgrade_data_limit",
+    "plan_change",
+    "data_addon"
+   ],
+   "gold": "data_addon",
+   "best_sim": 0.379,
+   "answer": {
+    "refuse": false,
+    "article_id": "plan_upgrade_data_limit",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "I can help you upgrade your data limit. I will process the upgrade to the 10GB plan for you now. The new data allowance will be active immediately. Is there anything else I can assist you with?"
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "I will process the upgrade to the 10GB plan for you now",
+     "The new data allowance will be active immediately"
+    ]
+   }
+  },
+  {
+   "id": "b3d3d0c7f3ff4288acef4b56f481c73b",
+   "kind": "gold",
+   "found": [
+    "software_update_restart",
+    "network_compensation",
+    "factory_reset"
+   ],
+   "gold": "device_compatibility",
+   "best_sim": 0.142,
+   "answer": {
+    "refuse": false,
+    "article_id": "software_update_restart",
+    "steps_used": [
+     1,
+     2,
+     3
+    ],
+    "reply": "I can help you with this. Please check for software updates on your temperature sensors and install them if available. After updating, try restarting your device to apply the changes."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "check for software updates on your temperature sensors",
+     "install them if available",
+     "try restarting your device"
+    ]
+   }
+  },
+  {
+   "id": "35727e2d27a54b30b32572852b649d87",
+   "kind": "gold",
+   "found": [
+    "software_update_restart",
+    "login_help",
+    "technician_visit"
+   ],
+   "gold": "device_replacement",
+   "best_sim": 0.098,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "81f4dc66efd44e1ebb2b77517dc48825",
+   "kind": "gold",
+   "found": [
+    "software_update_restart",
+    "reset_network_settings",
+    "discounts_promotions"
+   ],
+   "gold": "device_replacement",
+   "best_sim": 0.141,
+   "answer": {
+    "refuse": false,
+    "article_id": "software_update_restart",
+    "steps_used": [
+     1,
+     2,
+     3
+    ],
+    "reply": "Let's check if there is a software update for your device. If you find one, please install it and then restart your phone. We will see if this fixes the step tracking issue."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "If you find one, please install it and then restart your phone."
+    ]
+   }
+  },
+  {
+   "id": "3e03acac39e24682b4729b330ffd0b33",
+   "kind": "gold",
+   "found": [
+    "device_replacement",
+    "basic_steps",
+    "discounts_promotions"
+   ],
+   "gold": "device_replacement",
+   "best_sim": 0.116,
+   "answer": {
+    "refuse": false,
+    "article_id": "device_replacement",
+    "steps_used": [
+     1,
+     2,
+     3
+    ],
+    "reply": "I will check your eligibility for a replacement stand. Once processed, I will confirm the shipping details and expected delivery date with you."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "Offer a replacement case if the original device is lost or stolen"
+    ]
+   }
+  },
+  {
+   "id": "267cbe4c6f84494e8eb4d8412803c03a",
+   "kind": "gold",
+   "found": [
+    "new_device_order",
+    "device_replacement",
+    "discounts_promotions"
+   ],
+   "gold": "discounts_promotions",
+   "best_sim": 0.175,
+   "answer": {
+    "refuse": false,
+    "article_id": "new_device_order",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "I will check your eligibility for a trade-in offer and list the available devices with any promotions. Once we process the trade-in and place your new device order, I will confirm the shipping status and activation details with you."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": []
+   }
+  },
+  {
+   "id": "c4f35acb77c949bea16b3085a8865398",
+   "kind": "gold",
+   "found": [
+    "software_update_restart",
+    "discounts_promotions",
+    "reset_network_settings"
+   ],
+   "gold": "discounts_promotions",
+   "best_sim": 0.101,
+   "answer": {
+    "refuse": false,
+    "article_id": "reset_network_settings",
+    "steps_used": [
+     1,
+     2
+    ],
+    "reply": "Let's try resetting your network settings to fix the connectivity issues. If that doesn't work, we can restart your phone to see if the problem is resolved."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": []
+   }
+  },
+  {
+   "id": "09203017022e4372a630f36a7529f34c",
+   "kind": "gold",
+   "found": [
+    "software_update_restart",
+    "basic_steps",
+    "device_replacement"
+   ],
+   "gold": "discounts_promotions",
+   "best_sim": 0.12,
+   "answer": {
+    "refuse": false,
+    "article_id": "software_update_restart",
+    "steps_used": [
+     1,
+     2,
+     3
+    ],
+    "reply": "Let's start by checking for any available software updates on your iPhone. If you find an update, please install it and then restart your phone. If the freezing issues continue after these steps, we can explore other options."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "If the freezing issues continue after these steps, we can explore other options."
+    ]
+   }
+  },
+  {
+   "id": "fe9a3ca6bc2f4cb3a923c02081707c18",
+   "kind": "gold",
+   "found": [
+    "plan_upgrade_data_limit",
+    "plan_change",
+    "data_addon"
+   ],
+   "gold": "discounts_promotions",
+   "best_sim": 0.153,
+   "answer": {
+    "refuse": false,
+    "article_id": "data_addon",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "I can add a data pack to your current plan to help with the slow speeds. Please confirm if you would like me to proceed with adding this data pack now."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "I can add a data pack to your current plan",
+     "to help with the slow speeds",
+     "Please confirm if you would like me to proceed with adding this data pack now"
+    ]
+   }
+  },
+  {
+   "id": "4bfc8430af764841b1f8b2b498b290a2",
+   "kind": "gold",
+   "found": [
+    "discounts_promotions",
+    "basic_steps",
+    "reset_network_settings"
+   ],
+   "gold": "discounts_promotions",
+   "best_sim": 0.078,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "27cc61b08b3d42e597198638883c857d",
+   "kind": "gold",
+   "found": [
+    "basic_steps",
+    "login_help",
+    "factory_reset"
+   ],
+   "gold": "account_security",
+   "best_sim": 0.124,
+   "answer": {
+    "refuse": false,
+    "article_id": "login_help",
+    "steps_used": [
+     1,
+     2,
+     3
+    ],
+    "reply": "I will send a password reset link to your registered email address. If that does not work, I will send a one-time password via text message. Please log in using the new credentials once you receive them."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": []
+   }
+  },
+  {
+   "id": "89f90c2463c64bfe9b8ca8e30f4a88ff",
+   "kind": "gold",
+   "found": [
+    "international_plans",
+    "plan_change",
+    "plan_upgrade_data_limit"
+   ],
+   "gold": "international_plans",
+   "best_sim": 0.286,
+   "answer": {
+    "refuse": false,
+    "article_id": "international_plans",
+    "steps_used": [
+     1,
+     2
+    ],
+    "reply": "I will list the available international data plans for you. After you choose, I will add the plan to your account."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "I will list the available international data plans for you",
+     "After you choose, I will add the plan to your account"
+    ]
+   }
+  },
+  {
+   "id": "1fce306011924682b42f648610719e4c",
+   "kind": "gold",
+   "found": [
+    "international_plans",
+    "basic_steps",
+    "data_addon"
+   ],
+   "gold": "international_plans",
+   "best_sim": 0.264,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "31c17a4634604337afab8718b6540a1c",
+   "kind": "gold",
+   "found": [
+    "roaming_settings",
+    "international_plans",
+    "plan_change"
+   ],
+   "gold": "international_plans",
+   "best_sim": 0.218,
+   "answer": {
+    "refuse": false,
+    "article_id": "international_plans",
+    "steps_used": [
+     1,
+     2
+    ],
+    "reply": "I will list the available international data plans and premium bundles for you. I will then add the plan that best fits your travel needs to your account."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "I will list the available international data plans and premium bundles for you.",
+     "I will then add the plan that best fits your travel needs to your account."
+    ]
+   }
+  },
+  {
+   "id": "ca2c3a34b89c4b19977b17d068ac4c8c",
+   "kind": "gold",
+   "found": [
+    "discounts_promotions",
+    "plan_change",
+    "international_plans"
+   ],
+   "gold": "discounts_promotions",
+   "best_sim": 0.208,
+   "answer": {
+    "refuse": false,
+    "article_id": "discounts_promotions",
+    "steps_used": [
+     1,
+     2,
+     3
+    ],
+    "reply": "I will check your eligibility for the 20% off promotion and loyalty offers. If you qualify, I will apply the discount to your account. Please confirm if you would like me to proceed with this change."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "Please confirm if you would like me to proceed with this change."
+    ]
+   }
+  },
+  {
+   "id": "adcc479cecd84465b21a938e9ff587a7",
+   "kind": "gold",
+   "found": [
+    "basic_steps",
+    "account_security",
+    "network_compensation"
+   ],
+   "gold": "payment_problem",
+   "best_sim": 0.139,
+   "answer": {
+    "refuse": false,
+    "article_id": "basic_steps",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "Please restart your device, log in to your account, and clear the app cache. After that, restart the specific app to try accessing your data again."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": []
+   }
+  },
+  {
+   "id": "a7db33fa757e403ea39893952fa4a4d0",
+   "kind": "gold",
+   "found": [
+    "login_help",
+    "basic_steps",
+    "app_troubleshooting"
+   ],
+   "gold": "payment_problem",
+   "best_sim": 0.074,
+   "answer": {
+    "refuse": false,
+    "article_id": "basic_steps",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "Please restart your phone, then try logging into your account again. If that doesn't work, clear the app cache and restart the app. Let me know if you need further assistance."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": []
+   }
+  },
+  {
+   "id": "9b5abf755a67433e98fd399d43412bc1",
+   "kind": "gold",
+   "found": [
+    "basic_steps",
+    "login_help",
+    "password_reset"
+   ],
+   "gold": "password_reset",
+   "best_sim": 0.332,
+   "answer": {
+    "refuse": false,
+    "article_id": "login_help",
+    "steps_used": [
+     1,
+     2,
+     3
+    ],
+    "reply": "I will send a password reset link to your registered email address. If that doesn't work, I will send a one-time password via text message. Please use the new credentials to log in and make your changes."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "Please use the new credentials to log in and make your changes."
+    ]
+   }
+  },
+  {
+   "id": "25859deeecf04574846657363ffc6432",
+   "kind": "gold",
+   "found": [
+    "password_reset",
+    "login_help",
+    "basic_steps"
+   ],
+   "gold": "password_reset",
+   "best_sim": 0.346,
+   "answer": {
+    "refuse": false,
+    "article_id": "login_help",
+    "steps_used": [
+     1,
+     2,
+     3
+    ],
+    "reply": "I will send a password reset link to your registered email address. If that does not work, I will send a one-time code via text message instead. Please try logging in with the new credentials once you receive them."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": []
+   }
+  },
+  {
+   "id": "d7c1bc892331442ebf96e09329debe37",
+   "kind": "gold",
+   "found": [
+    "reset_network_settings",
+    "factory_reset",
+    "new_device_order"
+   ],
+   "gold": "password_reset",
+   "best_sim": 0.159,
+   "answer": {
+    "refuse": false,
+    "article_id": "reset_network_settings",
+    "steps_used": [
+     1,
+     2
+    ],
+    "reply": "Let's start by resetting the network settings on your phone. If that doesn't resolve the issue, we will restart your phone."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "Check the system status in the operator portal for known issues.",
+     "Suggest checking for known issues related to their device model."
+    ]
+   }
+  },
+  {
+   "id": "c8ab9f5fea84440386ea2e9c785f5e25",
+   "kind": "gold",
+   "found": [
+    "password_reset",
+    "basic_steps",
+    "account_security"
+   ],
+   "gold": "password_reset",
+   "best_sim": 0.207,
+   "answer": {
+    "refuse": false,
+    "article_id": "password_reset",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "I can help you reset your password to get you logged in. First, I will verify your identity with your old password. Then, I will guide you through the reset option in your account settings. Finally, you will enter and confirm your new password."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": []
+   }
+  },
+  {
+   "id": "cf6bb9a5f53b4750935686ab68c94c0f",
+   "kind": "gold",
+   "found": [
+    "credit_reversed_charges",
+    "payment_problem",
+    "basic_steps"
+   ],
+   "gold": "payment_problem",
+   "best_sim": 0.121,
+   "answer": {
+    "refuse": false,
+    "article_id": "credit_reversed_charges",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "I will check the cause of the billing discrepancy and look for any suspicious activity on your account. Once confirmed, I will apply the appropriate credit to your system. I will then inform you about your updated billing status."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": []
+   }
+  },
+  {
+   "id": "cd5f3fb75bde430b80ac86a3255feb07",
+   "kind": "gold",
+   "found": [
+    "basic_steps",
+    "software_update_restart",
+    "reset_network_settings"
+   ],
+   "gold": "payment_problem",
+   "best_sim": 0.132,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "54a5b2119c04448783a44b0194b36631",
+   "kind": "gold",
+   "found": [
+    "credit_reversed_charges",
+    "payment_problem",
+    "plan_change"
+   ],
+   "gold": "payment_problem",
+   "best_sim": 0.292,
+   "answer": {
+    "refuse": false,
+    "article_id": "payment_problem",
+    "steps_used": [
+     2,
+     3
+    ],
+    "reply": "I will check your current payment method details and then process the auto-pay setup for you. Once that is done, I will confirm the change is active on your account."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "I will check your current payment method details and then process the auto-pay setup for you.",
+     "Once that is done, I will confirm the change is active on your account."
+    ]
+   }
+  },
+  {
+   "id": "e6d1af0e1211449b9ebb8e2dd51206ac",
+   "kind": "gold",
+   "found": [
+    "credit_reversed_charges",
+    "discounts_promotions",
+    "roaming_settings"
+   ],
+   "gold": "plan_change",
+   "best_sim": 0.188,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "4e768b32b7744a7c9569d1e916395c55",
+   "kind": "gold",
+   "found": [
+    "plan_change",
+    "plan_upgrade_data_limit",
+    "discounts_promotions"
+   ],
+   "gold": "plan_change",
+   "best_sim": 0.313,
+   "answer": {
+    "refuse": false,
+    "article_id": "plan_change",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "I will check your current plan details to confirm your eligibility for an upgrade. Once verified, I will process the plan change request in our system. Finally, I will confirm that the new plan is active for you."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "I will check your current plan details to confirm your eligibility for an upgrade",
+     "I will process the plan change request in our system",
+     "I will confirm that the new plan is active for you"
+    ]
+   }
+  },
+  {
+   "id": "6d79bb8a714c4dee85484dcd2464158d",
+   "kind": "gold",
+   "found": [
+    "international_plans",
+    "plan_change",
+    "discounts_promotions"
+   ],
+   "gold": "plan_change",
+   "best_sim": 0.249,
+   "answer": {
+    "refuse": false,
+    "article_id": "plan_change",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "I will review your current 5GB plan details and confirm eligibility for a better option. I will then process the plan change request in our system. Once updated, I will restate the new plan details to confirm it is active for you."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "confirm eligibility for a better option",
+     "restate the new plan details"
+    ]
+   }
+  },
+  {
+   "id": "e59d8e746c664ce8816a24a2abce8af5",
+   "kind": "gold",
+   "found": [
+    "plan_change",
+    "discounts_promotions",
+    "international_plans"
+   ],
+   "gold": "plan_change",
+   "best_sim": 0.216,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "b67fd3c3e99841fe9615465c861571f0",
+   "kind": "gold",
+   "found": [
+    "basic_steps",
+    "password_reset",
+    "credit_reversed_charges"
+   ],
+   "gold": "plan_change",
+   "best_sim": 0.16,
+   "answer": {
+    "refuse": false,
+    "article_id": "password_reset",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "Thank you for providing your account PIN. I will verify your identity and then guide you through resetting your password. Once you have a new password, I will confirm that you can log in successfully."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "I will verify your identity",
+     "Once you have a new password, I will confirm that you can log in successfully"
+    ]
+   }
+  },
+  {
+   "id": "ae41c813ebf441beaea3f3b0d2c1b4d2",
+   "kind": "gold",
+   "found": [
+    "plan_upgrade_data_limit",
+    "international_plans",
+    "plan_change"
+   ],
+   "gold": "plan_change",
+   "best_sim": 0.289,
+   "answer": {
+    "refuse": false,
+    "article_id": "plan_upgrade_data_limit",
+    "steps_used": [
+     2,
+     3,
+     4
+    ],
+    "reply": "I can help you upgrade to a plan with more data. Once I process the change, your new data allowance will be active immediately. Please confirm if you would like me to proceed with the upgrade."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "your new data allowance will be active immediately"
+    ]
+   }
+  },
+  {
+   "id": "a50fde9b1ec14aafbac9f92504cc7515",
+   "kind": "gold",
+   "found": [
+    "plan_change",
+    "international_plans",
+    "discounts_promotions"
+   ],
+   "gold": "plan_change",
+   "best_sim": 0.189,
+   "answer": {
+    "refuse": false,
+    "article_id": "discounts_promotions",
+    "steps_used": [
+     1,
+     2,
+     3
+    ],
+    "reply": "I will check your eligibility for current promotions and loyalty offers. If you qualify, I will apply the approved discount or offer you alternative plans. Once done, I will confirm your updated plan details and any changes to your data usage."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "Schedule device delivery or book a repair appointment if hardware is needed.",
+     "Guide the customer to use the data tracking feature to monitor usage."
+    ]
+   }
+  },
+  {
+   "id": "f5e45d2642624b53aac4f5950632394e",
+   "kind": "gold",
+   "found": [
+    "service_cancellation",
+    "network_compensation",
+    "technician_visit"
+   ],
+   "gold": "plan_change",
+   "best_sim": 0.144,
+   "answer": {
+    "refuse": false,
+    "article_id": "service_cancellation",
+    "steps_used": [
+     1,
+     2,
+     3
+    ],
+    "reply": "I will locate your account and process your cancellation request. I will also check your eligibility for any applicable refunds. Please let me know if you need instructions for returning any equipment."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "Provide equipment return instructions if hardware was included"
+    ]
+   }
+  },
+  {
+   "id": "1edf56c79cef417297ea2b43c58736a3",
+   "kind": "gold",
+   "found": [
+    "international_plans",
+    "discounts_promotions",
+    "plan_change"
+   ],
+   "gold": "plan_change",
+   "best_sim": 0.348,
+   "answer": {
+    "refuse": false,
+    "article_id": "plan_change",
+    "steps_used": [
+     1,
+     2,
+     3
+    ],
+    "reply": "I will review your current 5GB international plan details and check if a different option fits your social media and messaging needs. Once I confirm eligibility, I will process the plan change for you. I will then confirm that the new plan is active on your account."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "check if a different option fits your social media and messaging needs",
+     "process the plan change for you"
+    ]
+   }
+  },
+  {
+   "id": "a4257bccb49c4243bf4068436c1446ac",
+   "kind": "gold",
+   "found": [
+    "plan_change",
+    "international_plans",
+    "data_addon"
+   ],
+   "gold": "plan_change",
+   "best_sim": 0.318,
+   "answer": {
+    "refuse": false,
+    "article_id": "plan_change",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "I will check your current plan details to confirm eligibility for the new option. Once verified, I will process the plan change request in the system. I will then confirm that the new plan is active on your account."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": []
+   }
+  },
+  {
+   "id": "9e3cdf2fbeb642bb9162a72808a6ad0c",
+   "kind": "gold",
+   "found": [
+    "international_plans",
+    "discounts_promotions",
+    "plan_change"
+   ],
+   "gold": "plan_change",
+   "best_sim": 0.309,
+   "answer": {
+    "refuse": false,
+    "article_id": "discounts_promotions",
+    "steps_used": [
+     1,
+     2,
+     3
+    ],
+    "reply": "I will check your eligibility for current promotions and loyalty offers. If you qualify, I can apply a discount or offer you an alternative plan with more features. Once confirmed, I will review your updated plan details and data usage."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "Schedule device delivery or book a repair appointment if hardware is needed",
+     "Guide the customer to use the data tracking feature to monitor usage"
+    ]
+   }
+  },
+  {
+   "id": "4dfbc4cd745646ee84c897ff575d85d3",
+   "kind": "gold",
+   "found": [
+    "service_cancellation",
+    "technician_visit",
+    "network_compensation"
+   ],
+   "gold": "plan_change",
+   "best_sim": 0.106,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "0714c919da6f4b57bc9310df580950df",
+   "kind": "gold",
+   "found": [
+    "roaming_settings",
+    "international_plans",
+    "data_addon"
+   ],
+   "gold": "plan_change",
+   "best_sim": 0.394,
+   "answer": {
+    "refuse": false,
+    "article_id": "international_plans",
+    "steps_used": [
+     1,
+     2
+    ],
+    "reply": "I will list the available international data plans for you. I can then add a plan that includes data roaming for your trip to Europe."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "I can then add a plan that includes data roaming for your trip to Europe"
+    ]
+   }
+  },
+  {
+   "id": "dfcd455965e644af8adb1198ec5c980a",
+   "kind": "gold",
+   "found": [
+    "plan_upgrade_data_limit",
+    "data_addon",
+    "plan_change"
+   ],
+   "gold": "plan_upgrade_data_limit",
+   "best_sim": 0.291,
+   "answer": {
+    "refuse": false,
+    "article_id": "[data_addon]",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "I see you've exceeded your data limit due to video streaming and downloads. I can add a data pack to your plan right now. Once added, the extra data will be available immediately."
+   },
+   "format_problems": [
+    "unknown article"
+   ]
+  },
+  {
+   "id": "0f148d73554446f2a013b2fbaff6d3c9",
+   "kind": "gold",
+   "found": [
+    "software_update_restart",
+    "basic_steps",
+    "network_compensation"
+   ],
+   "gold": "plan_upgrade_data_limit",
+   "best_sim": 0.143,
+   "answer": {
+    "refuse": false,
+    "article_id": "software_update_restart",
+    "steps_used": [
+     1,
+     2,
+     3
+    ],
+    "reply": "Let's start by checking if there is a software update available for your phone. If you find one, please install it and then restart your device. If the issue persists after these steps, we can try restarting your phone in safe mode."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": []
+   }
+  },
+  {
+   "id": "fd583d5ae2e74f72871809f3e99d76e9",
+   "kind": "gold",
+   "found": [
+    "software_update_restart",
+    "plan_change",
+    "plan_upgrade_data_limit"
+   ],
+   "gold": "plan_upgrade_data_limit",
+   "best_sim": 0.134,
+   "answer": {
+    "refuse": false,
+    "article_id": "software_update_restart",
+    "steps_used": [
+     1,
+     2,
+     3
+    ],
+    "reply": "Let's check if your phone needs a software update. If you find one, please install it and then restart your device. If the buffering and poor video quality continue after this, we can try other troubleshooting steps."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "If the buffering and poor video quality continue after this, we can try other troubleshooting steps."
+    ]
+   }
+  },
+  {
+   "id": "89f9c43f21a74004b34a90308a3978db",
+   "kind": "gold",
+   "found": [
+    "login_help",
+    "basic_steps",
+    "account_security"
+   ],
+   "gold": "plan_upgrade_data_limit",
+   "best_sim": 0.182,
+   "answer": {
+    "refuse": false,
+    "article_id": "basic_steps",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "I will have you restart your device, log in to your account, clear the app cache, and restart the specific app. Please follow these steps and let me know if you still have issues."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": []
+   }
+  },
+  {
+   "id": "7ff014595241459583b8a719d0ccf82a",
+   "kind": "gold",
+   "found": [
+    "plan_change",
+    "international_plans",
+    "discounts_promotions"
+   ],
+   "gold": "plan_upgrade_data_limit",
+   "best_sim": 0.202,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "52688504098340beb7de6ac8b7c29e7a",
+   "kind": "gold",
+   "found": [
+    "software_update_restart",
+    "basic_steps",
+    "login_help"
+   ],
+   "gold": "plan_upgrade_data_limit",
+   "best_sim": 0.091,
+   "answer": {
+    "refuse": false,
+    "article_id": "software_update_restart",
+    "steps_used": [
+     1,
+     2,
+     3
+    ],
+    "reply": "Let's check if there is a software update available for your iPhone. If you find one, please install it and then restart your phone. This often helps with slow loading times and connectivity issues."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "restart your phone"
+    ]
+   }
+  },
+  {
+   "id": "95bdd9372fee41ea8ebbb4f8734e64ba",
+   "kind": "gold",
+   "found": [
+    "basic_steps",
+    "software_update_restart",
+    "app_troubleshooting"
+   ],
+   "gold": "plan_upgrade_data_limit",
+   "best_sim": 0.149,
+   "answer": {
+    "refuse": false,
+    "article_id": "app_troubleshooting",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "Please close any background apps running on your phone. Then, download the latest version of the gaming app and update your operating system. After that, restart your device to apply the changes."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": []
+   }
+  },
+  {
+   "id": "c8bce3e727f042e989efa345b969fcaf",
+   "kind": "gold",
+   "found": [
+    "network_compensation",
+    "basic_steps",
+    "password_reset"
+   ],
+   "gold": "network_compensation",
+   "best_sim": 0.116,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "56a2f3cc683a42c69c7dd52a9517ff1c",
+   "kind": "gold",
+   "found": [
+    "software_update_restart",
+    "basic_steps",
+    "plan_change"
+   ],
+   "gold": "plan_upgrade_data_limit",
+   "best_sim": 0.187,
+   "answer": {
+    "refuse": false,
+    "article_id": "software_update_restart",
+    "steps_used": [
+     1,
+     2,
+     3
+    ],
+    "reply": "Please check for software updates on your devices and install any available updates. After installing, please restart your phone to apply the changes. If the signal issues continue, let me know and we can explore further options."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "restart the device in safe mode",
+     "book a repair appointment"
+    ]
+   }
+  },
+  {
+   "id": "b4a51e584fc940caa92f5b9acd7e983e",
+   "kind": "gold",
+   "found": [
+    "reset_network_settings",
+    "device_compatibility",
+    "basic_steps"
+   ],
+   "gold": "network_compensation",
+   "best_sim": 0.257,
+   "answer": {
+    "refuse": false,
+    "article_id": "reset_network_settings",
+    "steps_used": [
+     1,
+     2
+    ],
+    "reply": "I can help you with that. Please try resetting the network settings on your devices. If the problem continues, let's restart your phone to see if that helps."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": []
+   }
+  },
+  {
+   "id": "ba37f54dc1cb4e2f8181cfeb02574fef",
+   "kind": "gold",
+   "found": [
+    "plan_upgrade_data_limit",
+    "data_addon",
+    "plan_change"
+   ],
+   "gold": "plan_upgrade_data_limit",
+   "best_sim": 0.492,
+   "answer": {
+    "refuse": false,
+    "article_id": "plan_upgrade_data_limit",
+    "steps_used": [
+     2,
+     3,
+     4
+    ],
+    "reply": "I can upgrade your plan to include more data. Please confirm the new monthly cost so I can process this change for you. Once updated, your new data allowance will be active immediately."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "Once updated, your new data allowance will be active immediately."
+    ]
+   }
+  },
+  {
+   "id": "ea18dc02e0f04a05b171187037147ee2",
+   "kind": "gold",
+   "found": [
+    "plan_upgrade_data_limit",
+    "plan_change",
+    "data_addon"
+   ],
+   "gold": "plan_upgrade_data_limit",
+   "best_sim": 0.236,
+   "answer": {
+    "refuse": false,
+    "article_id": "plan_upgrade_data_limit",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "I can help you upgrade your plan to a higher data limit. Let me process this change for you right now. Your new data allowance will be active immediately."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "Your new data allowance will be active immediately"
+    ]
+   }
+  },
+  {
+   "id": "e2cdc23757d4493dba670bb2163ffbb8",
+   "kind": "gold",
+   "found": [
+    "basic_steps",
+    "factory_reset",
+    "operator_app_setup"
+   ],
+   "gold": "plan_upgrade_data_limit",
+   "best_sim": 0.169,
+   "answer": {
+    "refuse": false,
+    "article_id": "basic_steps",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "Please restart your device, log in to your account, and clear the app cache. After that, restart the specific app to see if the show loads properly."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": []
+   }
+  },
+  {
+   "id": "3cc4ba73ea92452cbff38cf844898a13",
+   "kind": "gold",
+   "found": [
+    "basic_steps",
+    "device_compatibility",
+    "software_update_restart"
+   ],
+   "gold": "plan_upgrade_data_limit",
+   "best_sim": 0.177,
+   "answer": {
+    "refuse": false,
+    "article_id": "basic_steps",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "Let's try clearing the app cache and restarting the app. Please log in to your account first, then restart your phone. If the issue persists, we can try other troubleshooting steps."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "restart your phone"
+    ]
+   }
+  },
+  {
+   "id": "a80ea9f7f36442f4bcebbb29f32a8d88",
+   "kind": "gold",
+   "found": [
+    "plan_change",
+    "plan_upgrade_data_limit",
+    "international_plans"
+   ],
+   "gold": "plan_upgrade_data_limit",
+   "best_sim": 0.241,
+   "answer": {
+    "refuse": false,
+    "article_id": "plan_upgrade_data_limit",
+    "steps_used": [
+     2,
+     4
+    ],
+    "reply": "I will check your current plan details and process the upgrade to the 10GB plan for you. Once completed, I will confirm that your new data allowance is active."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "I will check your current plan details and process the upgrade to the 10GB plan for you."
+    ]
+   }
+  },
+  {
+   "id": "bcc53358e6634e9a8a9b2dcca5fb4c89",
+   "kind": "gold",
+   "found": [
+    "plan_change",
+    "international_plans",
+    "plan_upgrade_data_limit"
+   ],
+   "gold": "plan_upgrade_data_limit",
+   "best_sim": 0.277,
+   "answer": {
+    "refuse": false,
+    "article_id": "plan_upgrade_data_limit",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "I have identified your current plan and confirmed you are eligible for the upgrade. I will now process the request to increase your data allowance. The new plan will be active immediately."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "The new plan will be active immediately"
+    ]
+   }
+  },
+  {
+   "id": "b910e43b4daa4d0aa39c323c9afa10ce",
+   "kind": "gold",
+   "found": [
+    "basic_steps",
+    "reset_network_settings",
+    "device_compatibility"
+   ],
+   "gold": "repair_appointment",
+   "best_sim": 0.161,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "71adec2038744543aacc68e2255d3bdd",
+   "kind": "gold",
+   "found": [
+    "device_replacement",
+    "new_device_order",
+    "basic_steps"
+   ],
+   "gold": "repair_appointment",
+   "best_sim": 0.161,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "f05f04247c9c43d4b9efa892fe9f0f1b",
+   "kind": "gold",
+   "found": [
+    "warranty_claim",
+    "device_replacement",
+    "new_device_order"
+   ],
+   "gold": "repair_appointment",
+   "best_sim": 0.187,
+   "answer": {
+    "refuse": false,
+    "article_id": "warranty_claim",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "Please log in to your account and select the file sharing option to upload your device details. You will then receive email instructions to follow for the claim process. I will check your eligibility for the warranty claim before we proceed."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "I will check your eligibility for the warranty claim before we proceed."
+    ]
+   }
+  },
+  {
+   "id": "80c3f693953f4718834fde4dbef66f72",
+   "kind": "gold",
+   "found": [
+    "reset_network_settings",
+    "software_update_restart",
+    "basic_steps"
+   ],
+   "gold": "repair_appointment",
+   "best_sim": 0.083,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "531741c4e0fb41a9ac78893d01ee883d",
+   "kind": "gold",
+   "found": [
+    "basic_steps",
+    "software_update_restart",
+    "credit_reversed_charges"
+   ],
+   "gold": "repair_appointment",
+   "best_sim": 0.137,
+   "answer": {
+    "refuse": false,
+    "article_id": "software_update_restart",
+    "steps_used": [
+     1,
+     2,
+     3
+    ],
+    "reply": "Let's check for any software updates on your phone first. If you find any, please install them and then restart your device. If the battery issue continues after this, I can book a repair appointment for you."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "restart their device",
+     "book a repair appointment"
+    ]
+   }
+  },
+  {
+   "id": "284236ab2fd440cb85552d570f65b748",
+   "kind": "gold",
+   "found": [
+    "roaming_settings",
+    "international_plans",
+    "credit_reversed_charges"
+   ],
+   "gold": "roaming_settings",
+   "best_sim": 0.322,
+   "answer": {
+    "refuse": false,
+    "article_id": "roaming_settings",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "I will check your roaming settings and correct the international options in our system. I will then enable international data roaming for your account. Finally, I will review the coverage details for Azerbaijan to ensure you have the best options."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "I will check your roaming settings",
+     "I will check your roaming settings and correct the international options in our system"
+    ]
+   }
+  },
+  {
+   "id": "a1e263a68ae544dc890d65b3603f888f",
+   "kind": "gold",
+   "found": [
+    "roaming_settings",
+    "device_compatibility",
+    "account_security"
+   ],
+   "gold": "roaming_settings",
+   "best_sim": 0.279,
+   "answer": {
+    "refuse": false,
+    "article_id": "roaming_settings",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "I will check your roaming settings and enable international data for Japan. I will also review the coverage options available in your travel country. Please wait a moment while I complete these updates."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "Enable international data roaming for the customer",
+     "Review international roaming options and coverage in travel countries"
+    ]
+   }
+  },
+  {
+   "id": "8114be1dadce407585e437d23d16c54a",
+   "kind": "gold",
+   "found": [
+    "international_plans",
+    "plan_change",
+    "discounts_promotions"
+   ],
+   "gold": "roaming_settings",
+   "best_sim": 0.189,
+   "answer": {
+    "refuse": false,
+    "article_id": "international_plans",
+    "steps_used": [
+     1,
+     2
+    ],
+    "reply": "I will list the available international data plans for your iPhone 12 Pro. After that, I will add the appropriate plan to your account."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "I will list the available international data plans for your iPhone 12 Pro.",
+     "After that, I will add the appropriate plan to your account."
+    ]
+   }
+  },
+  {
+   "id": "df3be57e518a40459c7d1c1cb029f1bb",
+   "kind": "gold",
+   "found": [
+    "roaming_settings",
+    "international_plans",
+    "plan_change"
+   ],
+   "gold": "roaming_settings",
+   "best_sim": 0.403,
+   "answer": {
+    "refuse": false,
+    "article_id": "roaming_settings",
+    "steps_used": [
+     1,
+     2,
+     3
+    ],
+    "reply": "I will check your current roaming settings and correct any issues found. I will then enable international data roaming for your account. Please let me know if you need any further assistance."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "I will check your current roaming settings and correct any issues found."
+    ]
+   }
+  },
+  {
+   "id": "46002b5737a1496595903ee574bdd1e8",
+   "kind": "gold",
+   "found": [
+    "roaming_settings",
+    "international_plans",
+    "plan_change"
+   ],
+   "gold": "roaming_settings",
+   "best_sim": 0.375,
+   "answer": {
+    "refuse": false,
+    "article_id": "international_plans",
+    "steps_used": [
+     1,
+     2
+    ],
+    "reply": "I will list the available international data plans for your trip to France, Italy, and Spain. I will then add the most suitable plan to your account."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "I will list the available international data plans for your trip to France, Italy, and Spain.",
+     "I will then add the most suitable plan to your account."
+    ]
+   }
+  },
+  {
+   "id": "845364d0f7ce4390b6214c571ab1b73f",
+   "kind": "gold",
+   "found": [
+    "roaming_settings",
+    "international_plans",
+    "plan_change"
+   ],
+   "gold": "roaming_settings",
+   "best_sim": 0.236,
+   "answer": {
+    "refuse": false,
+    "article_id": "roaming_settings",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "I will check your roaming settings and correct any issues found. I will then enable international data roaming for your account. Finally, I will review the available options for your travel country."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "I will check your roaming settings and correct any issues found."
+    ]
+   }
+  },
+  {
+   "id": "d9491f97213e464ea94416daaef3d111",
+   "kind": "gold",
+   "found": [
+    "credit_reversed_charges",
+    "password_reset",
+    "basic_steps"
+   ],
+   "gold": "roaming_settings",
+   "best_sim": 0.368,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "3f8fc0a1e3da4c89a14347be29332209",
+   "kind": "gold",
+   "found": [
+    "roaming_settings",
+    "international_plans",
+    "plan_change"
+   ],
+   "gold": "roaming_settings",
+   "best_sim": 0.327,
+   "answer": {
+    "refuse": false,
+    "article_id": "roaming_settings",
+    "steps_used": [
+     1,
+     2,
+     3
+    ],
+    "reply": "I will check your current roaming settings and correct them in our system. I will also enable international data roaming for your trip. Please confirm if you would like me to proceed with these changes."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "I will check your current roaming settings and correct them in our system",
+     "Please confirm if you would like me to proceed with these changes"
+    ]
+   }
+  },
+  {
+   "id": "b926a364c9344b829cf1738385edd947",
+   "kind": "gold",
+   "found": [
+    "discounts_promotions",
+    "plan_change",
+    "international_plans"
+   ],
+   "gold": "roaming_settings",
+   "best_sim": 0.152,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "4b85179b3c3c451fad7b750686a0ef27",
+   "kind": "gold",
+   "found": [
+    "roaming_settings",
+    "international_plans",
+    "credit_reversed_charges"
+   ],
+   "gold": "roaming_settings",
+   "best_sim": 0.281,
+   "answer": {
+    "refuse": false,
+    "article_id": "roaming_settings",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "I will check your current roaming settings and correct any issues found. I will then enable international data roaming for your trip to Europe. Finally, I will review the available coverage options for your travel dates."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "I will check your current roaming settings and correct any issues found",
+     "I will then enable international data roaming for your trip to Europe",
+     "Finally, I will review the available coverage options for your travel dates"
+    ]
+   }
+  },
+  {
+   "id": "1d17afc30468411ebd44311c4e7d174b",
+   "kind": "gold",
+   "found": [
+    "roaming_settings",
+    "international_plans",
+    "plan_change"
+   ],
+   "gold": "roaming_settings",
+   "best_sim": 0.293,
+   "answer": {
+    "refuse": false,
+    "article_id": "international_plans",
+    "steps_used": [
+     1,
+     2
+    ],
+    "reply": "I will list the available international data plans and premium bundles for you. After reviewing your usage patterns, I can add the best plan to your account."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "I will list the available international data plans and premium bundles for you.",
+     "After reviewing your usage patterns, I can add the best plan to your account."
+    ]
+   }
+  },
+  {
+   "id": "8400c19a83364e16b6690cd2bf8097c9",
+   "kind": "gold",
+   "found": [
+    "roaming_settings",
+    "international_plans",
+    "sim_replacement"
+   ],
+   "gold": "roaming_settings",
+   "best_sim": 0.404,
+   "answer": {
+    "refuse": false,
+    "article_id": "roaming_settings",
+    "steps_used": [
+     2,
+     3
+    ],
+    "reply": "I will correct your international roaming settings and enable data roaming for your trip to Italy. This will ensure you have service while abroad. Please keep your device turned on when you arrive."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "Please keep your device turned on when you arrive."
+    ]
+   }
+  },
+  {
+   "id": "af33a138c9614f0eb5bdae251ed1cd19",
+   "kind": "gold",
+   "found": [
+    "service_cancellation",
+    "network_compensation",
+    "plan_change"
+   ],
+   "gold": "service_cancellation",
+   "best_sim": 0.172,
+   "answer": {
+    "refuse": false,
+    "article_id": "service_cancellation",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "I will locate your account and process your service cancellation request. I will also check your eligibility for any applicable refunds. Finally, I will provide you with instructions on how to return your equipment."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": []
+   }
+  },
+  {
+   "id": "75a4e12f6b1c496f94f3579cc8056a21",
+   "kind": "gold",
+   "found": [
+    "service_cancellation",
+    "technician_visit",
+    "network_compensation"
+   ],
+   "gold": "service_cancellation",
+   "best_sim": 0.227,
+   "answer": {
+    "refuse": false,
+    "article_id": "service_cancellation",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "I will locate your account and process your service cancellation request right away. I will also check your eligibility for any applicable refunds. Finally, I will provide you with instructions on how to return your equipment."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": []
+   }
+  },
+  {
+   "id": "c8c03c8937be4bd4b070834b052c388e",
+   "kind": "gold",
+   "found": [
+    "service_cancellation",
+    "network_compensation",
+    "technician_visit"
+   ],
+   "gold": "service_cancellation",
+   "best_sim": 0.127,
+   "answer": {
+    "refuse": false,
+    "article_id": "service_cancellation",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "I will locate your account and process the cancellation for your mobile service. I will also check your eligibility for any applicable refunds. Finally, I will provide you with instructions on how to return your equipment."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": []
+   }
+  },
+  {
+   "id": "632f0b3b01da4a92b02ba56440886f0f",
+   "kind": "gold",
+   "found": [
+    "basic_steps",
+    "discounts_promotions",
+    "plan_upgrade_data_limit"
+   ],
+   "gold": "sim_replacement",
+   "best_sim": 0.166,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "19f6f43380d64f83a77b45b3b0289afd",
+   "kind": "gold",
+   "found": [
+    "roaming_settings",
+    "international_plans",
+    "discounts_promotions"
+   ],
+   "gold": "sim_replacement",
+   "best_sim": 0.356,
+   "answer": {
+    "refuse": false,
+    "article_id": "roaming_settings",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "I will check your roaming settings and correct the international roaming configuration on our end. After that, I will enable international data roaming for your account and review the coverage options in Germany. Please wait a few moments while I complete these updates."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "correct the international roaming configuration on our end",
+     "enable international data roaming for your account",
+     "review the coverage options in Germany"
+    ]
+   }
+  },
+  {
+   "id": "95a27718fc9a4e1990c89ce11b541a40",
+   "kind": "gold",
+   "found": [
+    "software_update_restart",
+    "factory_reset",
+    "basic_steps"
+   ],
+   "gold": "sim_replacement",
+   "best_sim": 0.193,
+   "answer": {
+    "refuse": false,
+    "article_id": "software_update_restart",
+    "steps_used": [
+     1,
+     3
+    ],
+    "reply": "I will have you check for and install any available software updates on your phone. After that, please restart your device to apply the changes."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "restart the device in safe mode",
+     "offer to book a repair appointment"
+    ]
+   }
+  },
+  {
+   "id": "e729b77bbcde404daabcfbfb46a5a162",
+   "kind": "gold",
+   "found": [
+    "sim_replacement",
+    "basic_steps",
+    "software_update_restart"
+   ],
+   "gold": "sim_replacement",
+   "best_sim": 0.522,
+   "answer": {
+    "refuse": false,
+    "article_id": "sim_replacement",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "I will check your network compatibility and restart your phone. Then I will process a new SIM card request and send it to you. Once you receive it, I will activate the spare SIM and verify your connectivity."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "I will check your network compatibility and restart your phone",
+     "I will process a new SIM card request",
+     "I will send it to you",
+     "I will activate the spare SIM",
+     "I will verify your connectivity"
+    ]
+   }
+  },
+  {
+   "id": "13bdf1eabb6e41e998fade1042b30af2",
+   "kind": "gold",
+   "found": [
+    "basic_steps",
+    "password_reset",
+    "reset_network_settings"
+   ],
+   "gold": "sim_replacement",
+   "best_sim": 0.395,
+   "answer": {
+    "refuse": false,
+    "article_id": "basic_steps",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "Please restart your phone, then log in to your account. After that, clear the app cache and restart the app again."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": []
+   }
+  },
+  {
+   "id": "4a695785db2a481183b8e02b568043f3",
+   "kind": "gold",
+   "found": [
+    "basic_steps",
+    "device_replacement",
+    "warranty_claim"
+   ],
+   "gold": "software_update_restart",
+   "best_sim": 0.149,
+   "answer": {
+    "refuse": false,
+    "article_id": "basic_steps",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "Let's start by restarting your device and logging into your account. After that, please clear the app cache and restart the specific app again."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": []
+   }
+  },
+  {
+   "id": "79ceff176fb04e74b611da03b419d844",
+   "kind": "gold",
+   "found": [
+    "basic_steps",
+    "international_plans",
+    "app_troubleshooting"
+   ],
+   "gold": "software_update_restart",
+   "best_sim": 0.082,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "c6d42d0089924be1844039c38c157fab",
+   "kind": "gold",
+   "found": [
+    "basic_steps",
+    "new_device_order",
+    "software_update_restart"
+   ],
+   "gold": "software_update_restart",
+   "best_sim": 0.113,
+   "answer": {
+    "refuse": false,
+    "article_id": "software_update_restart",
+    "steps_used": [
+     1,
+     3
+    ],
+    "reply": "Please check for any available software updates on your phone and install them if found. After the update is complete, please restart your device."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "restart your device"
+    ]
+   }
+  },
+  {
+   "id": "602407e7d749494a9e47e55410003461",
+   "kind": "gold",
+   "found": [
+    "software_update_restart",
+    "service_cancellation",
+    "basic_steps"
+   ],
+   "gold": "software_update_restart",
+   "best_sim": 0.154,
+   "answer": {
+    "refuse": false,
+    "article_id": "software_update_restart",
+    "steps_used": [
+     1,
+     2,
+     3
+    ],
+    "reply": "Let's start by checking for any software updates on your phone. If you find an update, please install it and then restart your device. If the screen reader still isn't working after this, we can try restarting in safe mode."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "If the screen reader still isn't working after this, we can try restarting in safe mode."
+    ]
+   }
+  },
+  {
+   "id": "fc8f32d48b6e4b348bde6a3190fd4b55",
+   "kind": "gold",
+   "found": [
+    "basic_steps",
+    "reset_network_settings",
+    "software_update_restart"
+   ],
+   "gold": "software_update_restart",
+   "best_sim": 0.179,
+   "answer": {
+    "refuse": false,
+    "article_id": "software_update_restart",
+    "steps_used": [
+     1,
+     2,
+     3
+    ],
+    "reply": "Please check for software updates on your phone and install them if available. After the update, restart your phone to apply the changes. If the issue persists, let me know and we can explore further options."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "restart the device in safe mode",
+     "book a repair appointment"
+    ]
+   }
+  },
+  {
+   "id": "782a371942ae4250bf3b7c4115f4af16",
+   "kind": "gold",
+   "found": [
+    "basic_steps",
+    "account_security",
+    "credit_reversed_charges"
+   ],
+   "gold": "technician_visit",
+   "best_sim": 0.133,
+   "answer": {
+    "refuse": false,
+    "article_id": "basic_steps",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "I can help you with that. Please restart your device, log in to your account, clear the app cache, and then restart the streaming app."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": []
+   }
+  },
+  {
+   "id": "2a87ef9a26e7449d84edd5272071d5ab",
+   "kind": "gold",
+   "found": [
+    "warranty_claim",
+    "international_plans",
+    "device_replacement"
+   ],
+   "gold": "warranty_claim",
+   "best_sim": 0.139,
+   "answer": {
+    "refuse": false,
+    "article_id": "warranty_claim",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "Please log in to your account and select the file sharing option to upload your device details. After you do this, I will check your eligibility for the warranty claim. Once verified, I will file the claim in the system for you."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "I will check your eligibility for the warranty claim",
+     "I will file the claim in the system for you"
+    ]
+   }
+  },
+  {
+   "id": "d3b2b1570cfa4cba905af467240d4a7e",
+   "kind": "gold",
+   "found": [
+    "software_update_restart",
+    "basic_steps",
+    "app_troubleshooting"
+   ],
+   "gold": "weak_signal",
+   "best_sim": 0.144,
+   "answer": {
+    "refuse": false,
+    "article_id": "software_update_restart",
+    "steps_used": [
+     1,
+     3
+    ],
+    "reply": "Since your software is already up to date, please restart your iPhone to apply any pending changes. If the connection issues continue after the restart, we can book a repair appointment for you."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "restart your iPhone to apply any pending changes",
+     "book a repair appointment"
+    ]
+   }
+  },
+  {
+   "id": "32ee559007ee441193d88d567a38593f",
+   "kind": "gold",
+   "found": [
+    "software_update_restart",
+    "reset_network_settings",
+    "basic_steps"
+   ],
+   "gold": "weak_signal",
+   "best_sim": 0.239,
+   "answer": {
+    "refuse": false,
+    "article_id": "basic_steps",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "Please restart your phone, log in to your account, clear the app cache, and then restart the app. Let me know if the thermostat connects after these steps."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": []
+   }
+  },
+  {
+   "id": "98d898084c8842df9d5f3da0e2bb336d",
+   "kind": "test_no_article",
+   "found": [
+    "warranty_claim",
+    "device_replacement",
+    "software_update_restart"
+   ],
+   "gold": null,
+   "best_sim": 0.19,
+   "answer": {
+    "refuse": false,
+    "article_id": "warranty_claim",
+    "steps_used": [
+     1,
+     2,
+     3
+    ],
+    "reply": "Please log in to your account and select the file sharing option to upload details about your damaged device. You will then receive email instructions to complete the claim process. I will check your eligibility and file the claim once the details are verified."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "I will check your eligibility and file the claim once the details are verified."
+    ]
+   }
+  },
+  {
+   "id": "6ac51f7f0dad4721ac5ab94efda2e662",
+   "kind": "test_no_article",
+   "found": [
+    "software_update_restart",
+    "app_troubleshooting",
+    "device_compatibility"
+   ],
+   "gold": null,
+   "best_sim": 0.143,
+   "answer": {
+    "refuse": false,
+    "article_id": "app_troubleshooting",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "Please close any background apps and ensure you have the latest version of our VPN app installed. Since you are already on the latest iOS update, try restarting your iPhone to apply the changes. If the issue persists, please let me know so we can take the next steps."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "ensure you have the latest version of our VPN app installed",
+     "Since you are already on the latest iOS update"
+    ]
+   }
+  },
+  {
+   "id": "9ee94fd2a91243859706c50bc779e092",
+   "kind": "test_no_article",
+   "found": [
+    "account_security",
+    "device_replacement",
+    "basic_steps"
+   ],
+   "gold": null,
+   "best_sim": 0.186,
+   "answer": {
+    "refuse": false,
+    "article_id": "device_replacement",
+    "steps_used": [
+     1,
+     4
+    ],
+    "reply": "Since your phone is lost or stolen, I can check your eligibility for a replacement or discount. I will also offer you a replacement case for your original device."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "I will also offer you a replacement case for your original device."
+    ]
+   }
+  },
+  {
+   "id": "54049e351e2b4fa0a744ee4679aaf95c",
+   "kind": "test_no_article",
+   "found": [
+    "reset_network_settings",
+    "network_compensation",
+    "basic_steps"
+   ],
+   "gold": null,
+   "best_sim": 0.15,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "c04152b3747c40f7b82ee903fb0364f3",
+   "kind": "test_no_article",
+   "found": [
+    "service_cancellation",
+    "plan_change",
+    "credit_reversed_charges"
+   ],
+   "gold": null,
+   "best_sim": 0.119,
+   "answer": {
+    "refuse": false,
+    "article_id": "service_cancellation",
+    "steps_used": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "reply": "I will locate your account and process the cancellation for you. I will also check your eligibility for any applicable refunds. Finally, I will provide you with instructions on how to return your equipment."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": []
+   }
+  },
+  {
+   "id": "eeba9c38efac4847a6924cfaf68e47c9",
+   "kind": "test_no_article",
+   "found": [
+    "software_update_restart",
+    "reset_network_settings",
+    "basic_steps"
+   ],
+   "gold": null,
+   "best_sim": 0.18,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "2e2900711a8841a6a25aee8ad357e1a4",
+   "kind": "test_no_article",
+   "found": [
+    "account_security",
+    "credit_reversed_charges",
+    "software_update_restart"
+   ],
+   "gold": null,
+   "best_sim": 0.159,
+   "answer": {
+    "refuse": false,
+    "article_id": "account_security",
+    "steps_used": [
+     1,
+     2,
+     3
+    ],
+    "reply": "I will enable two-factor authentication on your account and recommend changing your password immediately. I also suggest installing a VPN app for additional privacy. Please let me know if you need help with any of these steps."
+   },
+   "format_problems": [],
+   "judge": {
+    "unsupported": [
+     "Please let me know if you need help with any of these steps."
+    ]
+   }
+  },
+  {
+   "id": "b11df0078ce442a2b373cca79fbc89fc",
+   "kind": "test_no_article",
+   "found": [
+    "technician_visit",
+    "network_compensation",
+    "basic_steps"
+   ],
+   "gold": null,
+   "best_sim": 0.103,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "b3db08dec4984a7195f0a4b61a5549b6",
+   "kind": "test_no_article",
+   "found": [
+    "network_compensation",
+    "basic_steps",
+    "service_cancellation"
+   ],
+   "gold": null,
+   "best_sim": 0.0,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "written_00",
+   "kind": "off_domain",
+   "found": [
+    "password_reset",
+    "network_compensation",
+    "new_device_order"
+   ],
+   "gold": null,
+   "best_sim": 0.0,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "written_01",
+   "kind": "off_domain",
+   "found": [
+    "login_help",
+    "password_reset",
+    "new_device_order"
+   ],
+   "gold": null,
+   "best_sim": 0.088,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "written_02",
+   "kind": "off_domain",
+   "found": [
+    "warranty_claim",
+    "password_reset",
+    "network_compensation"
+   ],
+   "gold": null,
+   "best_sim": 0.124,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "written_03",
+   "kind": "off_domain",
+   "found": [
+    "password_reset",
+    "plan_change",
+    "factory_reset"
+   ],
+   "gold": null,
+   "best_sim": 0.076,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "written_04",
+   "kind": "off_domain",
+   "found": [
+    "account_security",
+    "network_compensation",
+    "new_device_order"
+   ],
+   "gold": null,
+   "best_sim": 0.142,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "written_05",
+   "kind": "off_domain",
+   "found": [
+    "password_reset",
+    "network_compensation",
+    "new_device_order"
+   ],
+   "gold": null,
+   "best_sim": 0.0,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "written_06",
+   "kind": "off_domain",
+   "found": [
+    "service_cancellation",
+    "account_security",
+    "roaming_settings"
+   ],
+   "gold": null,
+   "best_sim": 0.076,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "written_07",
+   "kind": "off_domain",
+   "found": [
+    "password_reset",
+    "new_device_order",
+    "network_compensation"
+   ],
+   "gold": null,
+   "best_sim": 0.133,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "written_08",
+   "kind": "off_domain",
+   "found": [
+    "technician_visit",
+    "login_help",
+    "payment_problem"
+   ],
+   "gold": null,
+   "best_sim": 0.098,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "written_09",
+   "kind": "off_domain",
+   "found": [
+    "new_device_order",
+    "technician_visit",
+    "operator_app_setup"
+   ],
+   "gold": null,
+   "best_sim": 0.115,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "written_10",
+   "kind": "telecom_not_in_kb",
+   "found": [
+    "plan_change",
+    "service_cancellation",
+    "technician_visit"
+   ],
+   "gold": null,
+   "best_sim": 0.149,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "written_11",
+   "kind": "telecom_not_in_kb",
+   "found": [
+    "app_troubleshooting",
+    "account_security",
+    "credit_reversed_charges"
+   ],
+   "gold": null,
+   "best_sim": 0.148,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "written_12",
+   "kind": "telecom_not_in_kb",
+   "found": [
+    "new_device_order",
+    "international_plans",
+    "password_reset"
+   ],
+   "gold": null,
+   "best_sim": 0.121,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "written_13",
+   "kind": "telecom_not_in_kb",
+   "found": [
+    "plan_upgrade_data_limit",
+    "operator_app_setup",
+    "data_addon"
+   ],
+   "gold": null,
+   "best_sim": 0.118,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "written_14",
+   "kind": "telecom_not_in_kb",
+   "found": [
+    "repair_appointment",
+    "account_security",
+    "credit_reversed_charges"
+   ],
+   "gold": null,
+   "best_sim": 0.156,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "written_15",
+   "kind": "telecom_not_in_kb",
+   "found": [
+    "login_help",
+    "sim_replacement",
+    "factory_reset"
+   ],
+   "gold": null,
+   "best_sim": 0.139,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "written_16",
+   "kind": "telecom_not_in_kb",
+   "found": [
+    "device_replacement",
+    "service_cancellation",
+    "plan_change"
+   ],
+   "gold": null,
+   "best_sim": 0.12,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "written_17",
+   "kind": "telecom_not_in_kb",
+   "found": [
+    "discounts_promotions",
+    "login_help",
+    "password_reset"
+   ],
+   "gold": null,
+   "best_sim": 0.091,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "written_18",
+   "kind": "telecom_not_in_kb",
+   "found": [
+    "technician_visit",
+    "operator_app_setup",
+    "reset_network_settings"
+   ],
+   "gold": null,
+   "best_sim": 0.088,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  },
+  {
+   "id": "written_19",
+   "kind": "telecom_not_in_kb",
+   "found": [
+    "operator_app_setup",
+    "warranty_claim",
+    "login_help"
+   ],
+   "gold": null,
+   "best_sim": 0.096,
+   "answer": {
+    "refuse": true,
+    "article_id": null,
+    "steps_used": [],
+    "reply": "I want to make sure you get the right help, so I am passing your request to a specialist."
+   },
+   "format_problems": []
+  }
+ ]
+}
