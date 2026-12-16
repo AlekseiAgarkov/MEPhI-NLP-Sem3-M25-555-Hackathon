@@ -571,7 +571,7 @@ Qwen3.5-4B получает реплики клиента и три найден
 
 ### Почему не делали маршрут по отделам?
 
-Маршрут по отделам мы не строим: отдел с заметным числом диалогов в данных один: техподдержка. 
+Маршрут по отделам мы не строим: отдел с заметным числом диалогов в данных один: техподдержка.
 
 Смотрели, куда агенты переводят клиентов, по разметке действий и по сырым репликам.
 
@@ -595,3 +595,46 @@ Qwen3.5-4B получает реплики клиента и три найден
 
 - расчёты проводились локально на MacBook, без GPU.
 
+### Как работает общий пайплайн?
+
+Общий пайплайн основан на двух центральных компонентах:
+
+- `ClientTextProcessor` - обработчик текста для генерации вывода о намерении клиента (Intent), тональности (Sentiment),
+  срочности запроса (Urgency) и упоминаемых сущностях (Named Entities).
+- `ResponseDrafter` - класс для подготовки черновика ответа.
+- `eval_text` - функция, применяемая к тексту. Возвращает информацию о намерении клиента, тональности,
+  срочности запроса и упоминаемых сущностях.
+
+Пример работы в [02_demo_evaluations.ipynb](notebooks%2Fintent_inference%2F02_demo_evaluations.ipynb).
+
+Пример вывода:
+
+> === Текст ===
+> Hi Mariam, I'm calling about my account management. I'm having some issues with my plan and I was hoping you could
+> help me resolve them.
+> Sure, my account number is #1234567890.
+> Yeah, I'm having trouble with my data usage. I feel like I'm running out of data too quickly and I'm not sure why. Can
+> you help me figure out what's going on?
+>
+> === Метки ===
+> Ожидаемые метки: ['Data & Connectivity', 'Plans & Subscriptions']
+> ✅ Верно присвоенные intent-метки: ['Data & Connectivity', 'Plans & Subscriptions']
+> ❌ Неверно присвоенные intent-метки: []
+> ❓️ Пропущенные ожидаемые метки: []
+>
+> === Характеристика текста клиента ===
+> Тональность: neutral
+> Срочность: medium
+> Ключевые слова: {'service': ['account management', 'data usage'], 'device': [], 'duration': [], '
+> conversation_id': '', 'not_in_text': []}
+>
+> === Черновик ответа ===
+> Черновик ответа: {
+> "refuse": false,
+> "article_id": "plan_upgrade_data_limit",
+> "steps_used": [ 1, 2, 3, 4 ],
+> "reply": "I will check your current plan details to identify why your data is running out. I can then offer you a plan
+> upgrade with a higher data limit. Once processed, I will confirm the new allowance is active for you.",
+> "removed": [],
+> "reason": null
+> }
