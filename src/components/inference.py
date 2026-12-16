@@ -10,7 +10,9 @@ from transformers import (AutoModelForSequenceClassification,
                           TokenizersBackend,
                           SentencePieceBackend)
 
+from src.components.instruction_retrieval import ArticleFinder
 from src.components.ner import NERClassifier
+from src.components.responses import draft_response
 from src.components.sentiment import SentimentClassifier
 from src.components.urgency import UrgencyClassifier
 
@@ -137,3 +139,66 @@ class ClientTextProcessor:
                 "sentiment": sentiment.get('label', 'neutral'),
                 "urgency": urgency.get('label', 'medium'),
                 "named_entities": named_entities}
+
+
+class ResponseDrafter:
+    def __init__(self,
+                 article_finder: ArticleFinder,
+                 model,
+                 tokenizer: TokenizersBackend | SentencePieceBackend):
+        self._article_finder = article_finder
+        self._model = model
+        self._tokenizer = tokenizer
+
+    def draft_response(self, text, intents, min_sim=0.08):
+        articles, best_sim = self._article_finder.find(text, intents)
+        return draft_response(self._model,
+                              self._tokenizer,
+                              text,
+                              articles,
+                              best_sim,
+                              min_sim=min_sim)
+
+
+def eval_text(text,
+              client_text_processor: ClientTextProcessor,
+              response_drafter: ResponseDrafter):
+    processed_entry = client_text_processor.process(text)
+    draft = response_drafter.draft_response(text, processed_entry['intents'], min_sim=0.08)
+
+    return processed_entry, draft
+
+
+def eval_and_show(dataset,
+                  entry_id: int,
+                  client_text_processor: ClientTextProcessor,
+                  response_drafter: ResponseDrafter,
+                  id2label):
+    entry = dataset[entry_id]
+    text = entry['text']
+    labels = [id2label[l] for l in entry['labels']]
+
+    processed_entry, draft = eval_text(text,
+                                       client_text_processor=client_text_processor,
+                                       response_drafter=response_drafter)
+
+    correct_labels = [i for i in processed_entry["intents"] if i in labels]
+    incorrect_labels = [i for i in processed_entry["intents"] if i not in labels]
+    missed_labels = [i for i in labels if i not in processed_entry["intents"]]
+
+    print("=== Текст и метки ===")
+    print(text)
+    print(f'Labels: {labels}')
+
+    print("=== Текст и метки ===")
+    print(f'✅ Верно присвоенные intent-метки: {correct_labels}')
+    print(f'❌ Неверно присвоенные intent-метки: {incorrect_labels}')
+    print(f'❓️ Пропущенные ожидаемые метки: {missed_labels}')
+
+    print("=== Характеристика текста клиента ===")
+    print(f'Тональность: {processed_entry["sentiment"]}')
+    print(f'Срочность: {processed_entry["urgency"]}')
+    print(f'Ключевые слова: {processed_entry["named_entities"]}')
+
+    print("=== Черновик ответа ===")
+    print(f"Черновик ответа:", draft)
