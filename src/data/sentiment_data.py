@@ -26,7 +26,7 @@ _LONG_NUMBER = re.compile(r"(?<!\w)\d{7,19}(?!\w)")
 
 
 def normalize_turn(text: str) -> str:
-    """Normalize transcript whitespace and mask common numeric credentials."""
+    # normalizes whitespace and masks common numeric credentials
     normalized = _CREDENTIAL.sub(r"\1[redacted]", " ".join(text.split()))
     return _LONG_NUMBER.sub("[redacted]", normalized)
 
@@ -55,7 +55,7 @@ def load_customer_dialogues(path: Path = CLIENTS_PATH) -> dict[str, tuple[str, .
 
 
 def sentiment_split(conversations: dict[str, tuple[str, ...]]) -> dict[str, str]:
-    """Freeze conversation IDs before obtaining or inspecting sentiment labels."""
+    # split is frozen before any sentiment labels are obtained or inspected
     ids = sorted(conversations)
     if len(ids) <= AUDIT_SIZE + VALIDATION_SIZE:
         raise ValueError(

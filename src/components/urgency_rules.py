@@ -126,7 +126,7 @@ _CLAUSE = re.compile(r"[.!?;]+|\b(?:but|however|and now)\b", re.IGNORECASE)
 
 
 def priority_evidence(turns: Sequence[str]) -> frozenset[str]:
-    """Track unresolved evidence across the available client turns."""
+    # tracks unresolved evidence across the available client turns
     evidence: set[str] = set()
     secondary_context = False
     for turn in turns:
