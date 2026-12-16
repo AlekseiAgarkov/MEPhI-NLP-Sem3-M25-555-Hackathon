@@ -132,18 +132,18 @@ uv run jupyter notebook
 
 ### Как размечали intents?
 
-- Intents извлекали в 2 этапа: 
-  - LLM summary;
-  - LLM классификация ключевых слов из summary в 18 групп.
+- Intents извлекали в 2 этапа:
+    - LLM summary;
+    - LLM классификация ключевых слов из summary в 18 групп.
 - LLM summary делали промптом с запросом создать краткое техническое обобщение на упрощённом техническом английском (
   ASD-STE100).
 - Дополнительно запрашивали статус (resolved, not resolve, escalated и т.п.)
 - LLM классификацию ключевых слов проводили руками с использованием похожего промпта.
 
 Пример запроса:
-> You are a telecom support analyst. 
-> Read the support agent answers below. 
-> The agent answers contain the customer request inside them. 
+> You are a telecom support analyst.
+> Read the support agent answers below.
+> The agent answers contain the customer request inside them.
 > The agent restates the customer problem before the agent gives the fix.
 > Write a technical summary in ASD-STE100 Simplified Technical English.
 > ...
@@ -157,27 +157,28 @@ uv run jupyter notebook
 > Agent provided a web-based ""Find My Device"" link via SMS.
 > Agent confirmed the link was delivered and offered further support if needed.
 > Agent closed the call after confirming no other issues existed.
-> 
+>
 > **Customer Intent:** Locate lost mobile device.
-> 
+>
 > **Keywords:** Union Mobile, mobile app, deviceFind My Device, Find My Device, link, locate, phone.
 
 Пример агрегации:
+
 ```json lines
 {
-    "conversation_id": "009dce5c31474c40b73330d22fff81b5",
-    "agent_processing_keywords": [
-      "identity verification",
-      "device tracking solution",
-      "Union Mobile app explanation",
-      "Find My Device link delivery",
-      "call closure"
-    ],
-    "resolved_keywords": [
-      "locate lost mobile device"
-    ],
-    "cancelled_keywords": []
-  }
+  "conversation_id": "009dce5c31474c40b73330d22fff81b5",
+  "agent_processing_keywords": [
+    "identity verification",
+    "device tracking solution",
+    "Union Mobile app explanation",
+    "Find My Device link delivery",
+    "call closure"
+  ],
+  "resolved_keywords": [
+    "locate lost mobile device"
+  ],
+  "cancelled_keywords": []
+}
 ```
 
 Полученные intents:
@@ -208,7 +209,8 @@ uv run jupyter notebook
 
 ### Что выяснили при проверке обобщений?
 
-- Тексты в [telecom-conversation-corpus](https://huggingface.co/datasets/talkmap/telecom-conversation-corpus) мало связаны с реальностью.
+- Тексты в [telecom-conversation-corpus](https://huggingface.co/datasets/talkmap/telecom-conversation-corpus) мало
+  связаны с реальностью.
 - Обобщения получились более адекватными, чем сами тексты.
 - С обобщениями, intent-ами, статусами и ключевыми словами можно работать дальше.
 - Рассчитали статусы обращений по категориям.
@@ -231,8 +233,8 @@ uv run jupyter notebook
 
 ### Насколько grounded является [telecom-conversation-corpus](https://huggingface.co/datasets/talkmap/telecom-conversation-corpus)?
 
-Имеет мало общего с реальностью. Он лишь заимствует терминологию предметной области, но реальных бизнес и технических
-практик не отражает. Примеры кейсов:
+Корпус имеет мало общего с реальностью. Он лишь заимствует терминологию предметной области, но реальных бизнес и
+технических практик не отражает. Примеры кейсов:
 
 - В 00e94a149658411ca6e1ae17f7654a99 советуют скрепкой вытащить из Samsung'а трэй симки, а оттуда уже достать батарею. В
   реальности, батареи в sim-tray, обычно не монтируют, а операции с батареей могут привести к потери гарантии продавца,
@@ -338,7 +340,14 @@ result = classifier.predict([
 
 Результат содержит `label`, `confidence`, `scores`, `n_turns`.
 
-Материалы: [ноутбук](notebooks/sentiment.ipynb), [описание экспериментов](docs/sentiment.md), [данные и разметка](data/sentiment/README.md), [отчёт экспериментов](data/sentiment/report.json), [ручной аудит](data/sentiment/manual_audit_report.json), [предсказания по окнам](data/sentiment/predictions.csv).
+Материалы:
+
+- [ноутбук](notebooks/sentiment.ipynb),
+- [описание экспериментов](docs/sentiment.md),
+- [данные и разметка](data/sentiment/README.md),
+- [отчёт экспериментов](data/sentiment/report.json),
+- [ручной аудит](data/sentiment/manual_audit_report.json),
+- [предсказания по окнам](data/sentiment/predictions.csv).
 
 ### Как обучали Urgency Inference?
 
@@ -419,7 +428,14 @@ result = classifier.predict(["My SIM was stolen this morning. I see transactions
 
 Результат содержит `label`, `model_scores`, `evidence`, `decision_source`, `n_turns`.
 
-Материалы: [ноутбук](notebooks/urgency.ipynb), [описание экспериментов](docs/urgency.md), [данные и разметка](data/urgency/README.md), [отчёт экспериментов](data/urgency/report.json), [ручной аудит](data/urgency/manual_audit_report.json), [предсказания по окнам](data/urgency/predictions.csv).
+Материалы:
+
+- [ноутбук](notebooks/urgency.ipynb),
+- [описание экспериментов](docs/urgency.md),
+- [данные и разметка](data/urgency/README.md),
+- [отчёт экспериментов](data/urgency/report.json),
+- [ручной аудит](data/urgency/manual_audit_report.json),
+- [предсказания по окнам](data/urgency/predictions.csv).
 
 ### Как обучали NER?
 
@@ -434,11 +450,19 @@ bert-base-cased на разметке Qwen.
 - ограничение: эталон правили поверх ответа Qwen, поэтому её точность завышена, лишних у неё 2 из 181 найденных;
   duration в эталоне всего 19
 
-Ноутбуки: `notebooks/ner/01_llm_labeling.ipynb`, `02_gold.ipynb`, `03_model.ipynb`, `04_speed.ipynb`. Веса
-bert: `prinstonsam/mephi-hackathon-ner-bert`
+Ноутбуки:
 
-Где считалось: разметка Qwen на Runpod, две RTX 4090; замер скорости Qwen на одной RTX 4090; обучение bert и остальное
-локально на MacBook, MPS
+- [01_llm_labeling.ipynb](notebooks%2Fner%2F01_llm_labeling.ipynb)
+- [02_gold.ipynb](notebooks%2Fner%2F02_gold.ipynb)
+- [03_model.ipynb](notebooks%2Fner%2F03_model.ipynb)
+- [04_speed.ipynb](notebooks%2Fner%2F04_speed.ipynb)
+
+Веса BERT: [prinstonsam/mephi-hackathon-ner-bert](https://huggingface.co/prinstonsam/mephi-hackathon-ner-bert).
+
+Инфраструктура:
+
+- разметка Qwen на Runpod, две RTX 4090 (замер скорости Qwen на одной RTX 4090);
+- обучение BERT и остальное локально на MacBook, MPS.
 
 ### Как готовили базу знаний?
 
@@ -483,10 +507,15 @@ bert: `prinstonsam/mephi-hackathon-ner-bert`
 Статьи короткие, агент на звонке длинное не читает: в 24 статьях по 4 шага, в 4 по 5. С категориями intent статья
 связана полем categories, по нему её и ищем, подробнее в разделе "Как искали статьи?".
 
-Ноутбук: `notebooks/retrieval/01_knowledge_base.ipynb`, база
-в `data/notebook_assets/retrieval/01_knowledge_base/knowledge_base.json`
+Материалы:
 
-Где считалось: тексты статей на Runpod, одна RTX 4090; группировка и остальное локально на MacBook, без GPU
+- ноутбук: [01_knowledge_base.ipynb](notebooks%2Fretrieval%2F01_knowledge_base.ipynb);
+- база знаний: [knowledge_base.json](data%2Fnotebook_assets%2Fretrieval%2F01_knowledge_base%2Fknowledge_base.json).
+
+Инфраструктура:
+
+- расчёты текстов статей на Runpod, одна RTX 4090;
+- группировка и остальное локально на MacBook, без GPU.
 
 ### Как искали статьи?
 
@@ -505,8 +534,10 @@ bert: `prinstonsam/mephi-hackathon-ner-bert`
 - ограничение: эталон не ручной и маленький, при k=3 способы различаются на пару диалогов. На эталоне без чистки, 214
   диалогов, отрыва объединения при k=1 нет: 0.220 у него и 0.220 у intent от модели
 
-Ноутбук: `notebooks/retrieval/02_retrieval.ipynb`. Для пайплайна `ArticleFinder`
-в `src/components/instruction_retrieval.py`
+Материалы:
+
+- Retrieval ноутбук: [02_retrieval.ipynb](notebooks%2Fretrieval%2F02_retrieval.ipynb);
+- Пайплайн `ArticleFinder`: [instruction_retrieval.py](src%2Fcomponents%2Finstruction_retrieval.py).
 
 Где считалось: предсказания intent-модели на тесте на Runpod, одна RTX 4090; поиск и Recall локально на MacBook, без GPU
 
@@ -528,14 +559,21 @@ Qwen3.5-4B получает реплики клиента и три найден
 - ограничение: где эталонной статьи среди найденных нет, 47 диалогов, модель отказала в 13 и в 34 ответила по другой
   статье. Подходили ли эти ответы, не проверяли. Список слов в правиле составлен по тем же размеченным предложениям
 
-Ноутбук: `notebooks/retrieval/03_response.ipynb`. Для пайплайна `draft_response` в `src/components/responses.py`
+Материалы:
 
-Где считалось: ответы Qwen и оба судьи на Runpod, одна RTX 4090; правило и подсчёты локально на MacBook, без GPU
+- Ноутбук: [03_response.ipynb](notebooks%2Fretrieval%2F03_response.ipynb);
+- Пайплайн `draft_response`: [responses.py](src%2Fcomponents%2Fresponses.py).
+
+Инфраструктура:
+
+- расчёты ответов Qwen и оба судьи на Runpod, одна RTX 4090;
+- правило и подсчёты локально на MacBook, без GPU.
 
 ### Почему не делали маршрут по отделам?
 
-Маршрут по отделам мы не строим: отдел с заметным числом диалогов в данных один, техподдержка. Смотрели, куда агенты
-переводят клиентов, по разметке действий и по сырым репликам.
+Маршрут по отделам мы не строим: отдел с заметным числом диалогов в данных один: техподдержка. 
+
+Смотрели, куда агенты переводят клиентов, по разметке действий и по сырым репликам.
 
 - данные: разметка действий агентов по 1829 диалогам, про перевод или эскалацию 365 действий в 363 диалогах, адресат
   назван в 209 диалогах
@@ -549,77 +587,11 @@ Qwen3.5-4B получает реплики клиента и три найден
 Срочность в пайплайне есть, раздел "Как обучали Urgency Inference?". Дальше можно предсказывать, понадобится ли перевод
 вообще: диалогов с переводом 363, 0.198 от всех, но метка шумная, в 155 действиях из 365 адресата нет.
 
-Ноутбук: `notebooks/routing/01_routing.ipynb`. Весов нет, модель не обучали.
+Материалы:
 
-Где считалось: локально на MacBook, без GPU
+- Ноутбук: [01_routing.ipynb](notebooks%2Frouting%2F01_routing.ipynb). Весов нет, модель не обучали.
 
-### Как собрали решение?
+Инфраструктура:
 
-## Описание ноутбуков
+- расчёты проводились локально на MacBook, без GPU.
 
-### 01_eda.ipynb
-
-EDA:
-
-- Агенты говорят больше и у них больше вокабуляр
-- Агенты повторяют запрос клиента, т.е. суть обращения зафиксирована
-- У клиентов текстом зафиксированы проявления эмоций
-- Можно начинать работать с выбранными текстами средней длины.
-- Добавлено 3 датасета: выбранные тексты средней длины, тексты агентов, тексты клиентов.
-
-Протокол отбора данных:
-
-- вычисляются количества текстов для каждого разговора;
-- вычисляются перцентили количества текстов;
-- производится оценка необходимого количества разговоров по каждой страте (количество текстов на разговор) для
-  перцентилей с 25го по 99й;
-- производится случайное сэмплирование в каждой страте;
-- выборка делится на подвыборки: все тексты, тексты агента, тексты клиента.
-
-Добавлены данные:
-
-- ngsl_words.csv - 2,809 words, ~92%+ coverage of general everyday English New General Service List Project, для
-  фильтрации корпусов;
-- selected_convos.csv - выбранные обсуждения
-- selected_convos_agents.csv - реплики агентов из выбранных обсуждений, содержат детали запроса клиента;
-- selected_convos_clients.csv - реплики клиентов из выбранных обсуждений, содержат описания эмоций.
-
-##### 02_summary_and_sankey
-
-02_summary_and_sankey.ipynb - запускается с GPU на Kaggle.
-
-Логика для извлечения "интентов":
-
-- берём сырой текст conversation;
-- делаем summary с ключевыми словами;
-- из summary строим json с данными для sankey diagram;
-- из json'а строим датасет для sankey diagram;
-- строим sankey diagram.
-
-##### hf_uploads/00_dataset_and_model_upload_template.ipynb
-
-Шаблон для загрузки датасетов и моделей.
-
-##### intent_extraction/intent_extraction_template.ipynb
-
-Шаблон для извлечения intent'ов.
-
-Подготовлены ноутбуки для членов команды для параллельного извлечения intent'ов:
-
-- intent_extraction_DmitryS.ipynb
-- intent_extraction_IgorS.ipynb
-- intent_extraction_IrinaS.ipynb
-- intent_extraction_template.ipynb
-- intent_extraction_VictoriaZ.ipynb
-
-##### 04_20260908_agent_summaries_splits.ipynb
-
-Разбиение выбранных разговоров на подмножества для параллельного извлечения intent'ов.
-
-### Демонстрация
-
-1. Система принимает сообщение
-2. Система классифицирует сообщение
-3. Система определяет срочность
-4. Система находит релевантную инструкцию
-5. Система формирует draft ответа
