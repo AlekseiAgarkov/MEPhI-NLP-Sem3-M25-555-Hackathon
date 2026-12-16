@@ -1,4 +1,5 @@
 from typing import Tuple, List
+import json
 
 import torch
 from datasets import Dataset, DatasetDict
@@ -186,19 +187,19 @@ def eval_and_show(dataset,
     incorrect_labels = [i for i in processed_entry["intents"] if i not in labels]
     missed_labels = [i for i in labels if i not in processed_entry["intents"]]
 
-    print("=== Текст и метки ===")
+    print("\n=== Текст ===")
     print(text)
-    print(f'Labels: {labels}')
 
-    print("=== Текст и метки ===")
+    print("\n=== Метки ===")
+    print(f'Ожидаемые метки: {labels}')
     print(f'✅ Верно присвоенные intent-метки: {correct_labels}')
     print(f'❌ Неверно присвоенные intent-метки: {incorrect_labels}')
     print(f'❓️ Пропущенные ожидаемые метки: {missed_labels}')
 
-    print("=== Характеристика текста клиента ===")
+    print("\n=== Характеристика текста клиента ===")
     print(f'Тональность: {processed_entry["sentiment"]}')
     print(f'Срочность: {processed_entry["urgency"]}')
     print(f'Ключевые слова: {processed_entry["named_entities"]}')
 
-    print("=== Черновик ответа ===")
-    print(f"Черновик ответа:", draft)
+    print("\n=== Черновик ответа ===")
+    print(f"Черновик ответа:", json.dumps(draft, indent=4))
