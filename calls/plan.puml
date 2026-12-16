@@ -38,54 +38,52 @@ wbsDiagram {
 *** [AA] Оценить покрытие датасета полученной разметкой итерация 2 <<done>>
 *** [AA] Сделать разметку для selected_convos_clients <<done>>
 
-** 3 Intent inference <<in_progress>>
+** 3 Intent inference  <<done>>
 *** [IgorS + AA + VZ] Определить протокол обучения <<done>>
-*** [IgorS + AA] Обучить модель
-*** [IgorS + AA] Выбрать k
+*** [IgorS + AA] Обучить модель <<done>>
+*** [IgorS + AA] Выбрать k <<done>>
 
-** 4 NER <<in_progress>>
+** 4 NER <<done>>
 *** [AA + IgorS] Решить про duration <<done>>
 *** [IgorS] Проход LLM по репликам клиента: service, device, duration <<done>>
 *** [IgorS] Чистка общих слов <<done>>
-*** [IgorS] Эталон: 100 диалогов руками <<in_progress>>
-*** [IgorS] Entity-level F1 разметки LLM на эталоне
-*** [??] Дообучить NER модель
-*** [??] Entity-level F1 модели на эталоне
+*** [IgorS] Эталон: подготовить диалоги руками <<done>>
+*** [IgorS] Entity-level F1 разметки LLM на эталоне <<done>>
+*** [IgorS] Дообучить NER модель <<done>>
+*** [IgorS] Entity-level F1 модели на эталоне <<done>>
 
-** 5 Sentiment analysis <<in_progress>>
+** 5 Sentiment analysis <<done>>
 *** [VZ] Выбрать подходящую LLM <<done>>
-*** [VZ + IgorS + AA] Определить контракт sentiment analysis <<in_progress>>
+*** [VZ + IgorS + AA] Определить контракт sentiment analysis <<done>>
 *** [VZ] Разработать sentiment inference <<done>>
 *** [VZ] Провести оценку <<done>>
 
-** 6 Urgency analysis <<in_progress>>
-*** [??] поизучать тему
-*** [??] выбрать подходящую LLM
-*** [??] построить пайплайн \n для анализа срочности \n на основе текста клиента
+** 6 Urgency analysis <<done>>
+*** [VZ + IgorS] поизучать тему <<done>>
+*** [VZ + IgorS] выбрать подходящую LLM <<done>>
+*** [VZ + IgorS] построить пайплайн \n для анализа срочности \n на основе текста клиента <<done>>
 
-** 7 Retrieval компонент
-*** [AA] Простроить intent -> resolution paths по ключевым словам
-*** [AA] Отобрать высокочастотные resolution paths для базы знаний
-*** [AA] Сгенерировать базу знаний
-*** [AA] Разработать retrieval компонент
+** 7 Retrieval компонент <<done>>
+*** [IgorS] Простроить intent -> resolution paths по ключевым словам <<done>>
+*** [IgorS] Отобрать высокочастотные resolution paths для базы знаний <<done>>
+*** [IgorS] Сгенерировать базу знаний <<done>>
+*** [IgorS] Разработать retrieval компонент <<done>>
 
-** 8 Собрать решение <<in_progress>>
+** 8 Собрать решение <<done>>
 *** [AA] Разработать шаблон для загрузки моделей и датасетов <<done>>
 *** [AA] Подготовить датасеты и карточки <<done>>
-*** [AA] Подготовить модели и карточки <<in_progress>>
+*** [AA + IgorS] Подготовить модели и карточки <<done>>
 *** [AA] Загрузить датасеты и карточки <<done>>
-*** [AA] Загрузить модели и карточки <<in_progress>>
-*** AA + IgorS] Определить контракт inference пайплайна
-*** [AA + IgorS] Разработать логику сборки inference пайплайна
-*** [AA + IgorS] Протестировать inference
+*** [IgorS] Загрузить модели и карточки <<done>>
+*** [AA + IgorS] Определить контракт inference пайплайна <<done>>
+*** [AA + IgorS] Разработать логику сборки inference пайплайна <<done>>
+*** [AA + IgorS] Протестировать inference <<done>>
 
-** 9 Submission
-*** [AA] Подготовить шаблон презентации
-*** [AA, IgorS, VZ] Определить слайды
-*** [AA, IgorS, VZ] Решить, кто какой слайд делает
-*** [AA, IgorS, VZ] Подготовить слайд n
+** 9 Submission <<in_progress>>
+*** [AA] Подготовить шаблон презентации <<done>>
+*** [AA, IgorS, VZ] Определить слайды <<done>>
+*** [AA, IgorS, VZ] Подготовить слайды <<in_progress>>
 *** Провести демо внутри команды
-
 
 
 @endwbs
