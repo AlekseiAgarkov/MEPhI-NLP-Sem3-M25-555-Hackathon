@@ -55,7 +55,7 @@ def feature_text(turns: Sequence[str], feature: str) -> str:
 
 
 class SentimentClassifier:
-    """Load once and call predict as a conversation progresses."""
+    # load once and call predict as the conversation progresses
 
     def __init__(self, path: str | Path = MODEL_PATH):
         with gzip.open(path, "rt", encoding="utf-8") as file:
@@ -71,7 +71,7 @@ class SentimentClassifier:
         self._intercept = np.array(model["intercept"])
 
     def predict(self, customer_turns: str | Sequence[str]) -> SentimentPrediction:
-        """Return the label and uncalibrated scores using the latest 1–10 client turns."""
+        # label and uncalibrated scores from the latest 1 to 10 client turns
         if isinstance(customer_turns, str):
             customer_turns = [customer_turns]
         turns = [text for turn in customer_turns if (text := normalize_turn(turn))]

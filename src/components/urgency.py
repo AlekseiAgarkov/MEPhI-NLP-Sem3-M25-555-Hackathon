@@ -63,7 +63,7 @@ def apply_policy(
 
 
 class UrgencyClassifier:
-    """Load once. Pass only chronological customer turns, or a single message."""
+    # load once; pass only chronological customer turns or a single message
 
     def __init__(self, path: str | Path = MODEL_PATH):
         with gzip.open(path, "rt", encoding="utf-8") as file:
